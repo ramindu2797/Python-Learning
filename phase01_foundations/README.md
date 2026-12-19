@@ -6,16 +6,16 @@ Goal: every basic building block becomes something you can *produce* from a blan
 
 | # | Lesson | Practice | Sessions |
 |---|---|---|---|
-| 1.01 | [Values, variables and types](lessons/1.01_values_and_types.md) | [practice](practice/1.01_values_and_types.ipynb) | 2 |
-| 1.02 | [Functions — the minimum](lessons/1.02_functions_basics.md) | [practice](practice/1.02_functions_basics.ipynb) | 1 |
-| 1.03 | [Conditionals](lessons/1.03_conditionals.md) | [practice](practice/1.03_conditionals.ipynb) | 2 |
-| 1.04 | [Strings](lessons/1.04_strings.md) | [practice](practice/1.04_strings.ipynb) | 3 |
-| 1.05 | [Loops](lessons/1.05_loops.md) | [practice](practice/1.05_loops.ipynb) | 4 |
-| 1.06 | [Lists](lessons/1.06_lists.md) | [practice](practice/1.06_lists.ipynb) | 4 |
-| 1.07 | [Dictionaries](lessons/1.07_dictionaries.md) | [practice](practice/1.07_dictionaries.ipynb) | 4 |
-| 1.08 | [Tuples and sets](lessons/1.08_tuples_and_sets.md) | [practice](practice/1.08_tuples_and_sets.ipynb) | 2 |
-| 1.09 | [Functions in depth](lessons/1.09_functions_in_depth.md) | [practice](practice/1.09_functions_in_depth.ipynb) | 3 |
-| 1.10 | [Comprehensions](lessons/1.10_comprehensions.md) | [practice](practice/1.10_comprehensions.ipynb) | 2 |
+| 1.01 | [Values, variables and types](1.01_values_and_types/1.01_values_and_types_lesson.ipynb) | [practice](1.01_values_and_types/1.01_values_and_types_practice.ipynb) | 2 |
+| 1.02 | [Functions — the minimum](1.02_functions_basics/1.02_functions_basics_lesson.ipynb) | [practice](1.02_functions_basics/1.02_functions_basics_practice.ipynb) | 1 |
+| 1.03 | [Conditionals](1.03_conditionals/1.03_conditionals_lesson.ipynb) | [practice](1.03_conditionals/1.03_conditionals_practice.ipynb) | 2 |
+| 1.04 | [Strings](1.04_strings/1.04_strings_lesson.ipynb) | [practice](1.04_strings/1.04_strings_practice.ipynb) | 3 |
+| 1.05 | [Loops](1.05_loops/1.05_loops_lesson.ipynb) | [practice](1.05_loops/1.05_loops_practice.ipynb) | 4 |
+| 1.06 | [Lists](1.06_lists/1.06_lists_lesson.ipynb) | [practice](1.06_lists/1.06_lists_practice.ipynb) | 4 |
+| 1.07 | [Dictionaries](1.07_dictionaries/1.07_dictionaries_lesson.ipynb) | [practice](1.07_dictionaries/1.07_dictionaries_practice.ipynb) | 4 |
+| 1.08 | [Tuples and sets](1.08_tuples_and_sets/1.08_tuples_and_sets_lesson.ipynb) | [practice](1.08_tuples_and_sets/1.08_tuples_and_sets_practice.ipynb) | 2 |
+| 1.09 | [Functions in depth](1.09_functions_in_depth/1.09_functions_in_depth_lesson.ipynb) | [practice](1.09_functions_in_depth/1.09_functions_in_depth_practice.ipynb) | 3 |
+| 1.10 | [Comprehensions](1.10_comprehensions/1.10_comprehensions_lesson.ipynb) | [practice](1.10_comprehensions/1.10_comprehensions_practice.ipynb) | 2 |
 | ✔ | Checkpoint 1 — spending report | [checkpoint/checkpoint1_spending_report.ipynb](checkpoint/checkpoint1_spending_report.ipynb) | 3 |
 
 ## How to work this phase

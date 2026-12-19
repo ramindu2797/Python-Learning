@@ -1,0 +1,339 @@
+date,merchant,category,amount
+2026-01-01,Cargills Food City,Groceries,6040.0
+2026-01-02,SLT Mobitel,Utilities,14540.0
+2026-01-03,Cargills Food City,Groceries,5110.0
+2026-01-04,Ministry of Crab,Dining,6950.0
+2026-01-04,Daraz,Shopping,8870.5
+2026-01-04,Ministry of Crab,Dining,3960.0
+2026-01-05,Coffee Bean,Dining,5790.0
+2026-01-06,Abans,Shopping,33380.0
+2026-01-06,Cargills Food City,Groceries,6340.0
+2026-01-07,Keells,Groceries,5260.0
+2026-01-08,Nawaloka Lab,Health,5060.5
+2026-01-09,Keells,Groceries,7360.0
+2026-01-09,Uber,Transport,1830.0
+2026-01-10,Pizza Hut,Dining,13870.0
+2026-01-10,Asiri Pharmacy,Health,9490.0
+2026-01-11,Barefoot Cafe,Dining,2050.0
+2026-01-11,Uber,Transport,3770.5
+2026-01-12,Laugfs Super,Groceries,13790.0
+2026-01-12,Scope Cinemas,Entertainment,2390.0
+2026-01-13,Uber,Transport,6890.0
+2026-01-13,PickMe,Transport,7200.5
+2026-01-13,Coffee Bean,Dining,8830.5
+2026-01-14,Power World Gym,Fitness,13330.0
+2026-01-14,Dialog Broadband,Utilities,9750.0
+2026-01-15,Pizza Hut,Dining,3220.0
+2026-01-16,Daraz,Shopping,23830.0
+2026-01-16,Asiri Pharmacy,Health,6490.0
+2026-01-16,Coffee Bean,Dining,3270.0
+2026-01-17,Ceypetco Fuel,Transport,1320.0
+2026-01-17,Keells,Groceries,5470.0
+2026-01-18,House of Fashion,Shopping,44050.0
+2026-01-18,Ceypetco Fuel,Transport,8540.0
+2026-01-19,Nawaloka Lab,Health,5540.0
+2026-01-19,Abans,Shopping,31660.0
+2026-01-19,Decathlon,Fitness,10800.5
+2026-01-20,Coffee Bean,Dining,2020.0
+2026-01-21,Keells,Groceries,5130.0
+2026-01-21,Keells,Groceries,16440.0
+2026-01-21,Uber,Transport,2760.5
+2026-01-22,Cargills Food City,Groceries,16940.5
+2026-01-22,Odel,Shopping,36720.0
+2026-01-22,Laugfs Super,Groceries,8610.5
+2026-01-23,Asiri Pharmacy,Health,1410.0
+2026-01-23,Barefoot Cafe,Dining,5540.0
+2026-01-24,Cargills Food City,Groceries,8900.5
+2026-01-25,Lanka IOC Fuel,Transport,7910.0
+2026-01-25,Odel,Shopping,38810.0
+2026-01-26,Asiri Pharmacy,Health,11650.0
+2026-01-26,Ministry of Crab,Dining,7360.5
+2026-01-26,Arpico Supercentre,Groceries,1540.5
+2026-01-27,Barefoot Cafe,Dining,10120.5
+2026-01-27,Keells,Groceries,5090.0
+2026-01-28,Keells,Groceries,11140.0
+2026-01-28,Scope Cinemas,Entertainment,1270.0
+2026-01-29,Keells,Groceries,15720.5
+2026-01-29,Spotify,Entertainment,2990.0
+2026-01-29,Arpico Supercentre,Groceries,12350.0
+2026-01-30,SLT Mobitel,Utilities,6740.0
+2026-01-31,CEB Electricity,Utilities,6550.0
+2026-02-01,PickMe,Transport,8990.0
+2026-02-02,Keells,Groceries,5880.0
+2026-02-02,Healthguard,Health,4940.0
+2026-02-02,Nawaloka Lab,Health,8680.0
+2026-02-03,Pizza Hut,Dining,9690.0
+2026-02-03,Arpico Supercentre,Groceries,3270.0
+2026-02-03,Barefoot Cafe,Dining,3900.0
+2026-02-04,PickMe,Transport,2520.0
+2026-02-04,PickMe,Transport,7520.0
+2026-02-05,House of Fashion,Shopping,29400.0
+2026-02-05,Odel,Shopping,25720.5
+2026-02-06,Keells,Groceries,16070.0
+2026-02-07,PickMe,Transport,1630.0
+2026-02-07,Pizza Hut,Dining,12710.0
+2026-02-08,SLT Mobitel,Utilities,11500.0
+2026-02-09,House of Fashion,Shopping,41810.0
+2026-02-09,Power World Gym,Fitness,12730.5
+2026-02-09,Cargills Food City,Groceries,16750.5
+2026-02-10,Keells,Groceries,13070.5
+2026-02-10,Healthguard,Health,3290.5
+2026-02-11,Odel,Shopping,39470.0
+2026-02-11,PickMe,Transport,3800.0
+2026-02-12,Ministry of Crab,Dining,7720.0
+2026-02-12,Arpico Supercentre,Groceries,17510.0
+2026-02-13,Laugfs Super,Groceries,8670.0
+2026-02-14,Decathlon,Fitness,4390.0
+2026-02-14,Arpico Supercentre,Groceries,8690.0
+2026-02-14,Ceypetco Fuel,Transport,8560.0
+2026-02-15,SLT Mobitel,Utilities,6550.0
+2026-02-16,Barefoot Cafe,Dining,4980.0
+2026-02-16,Coffee Bean,Dining,13240.0
+2026-02-17,Pizza Hut,Dining,8210.0
+2026-02-17,Chinese Dragon Cafe,Dining,6700.0
+2026-02-17,Uber,Transport,6190.5
+2026-02-18,Ministry of Crab,Dining,9700.0
+2026-02-19,Water Board,Utilities,5530.0
+2026-02-20,Laugfs Super,Groceries,17730.0
+2026-02-21,Healthguard,Health,7250.5
+2026-02-21,Ministry of Crab,Dining,3090.0
+2026-02-22,Keells,Groceries,14770.5
+2026-02-22,Lanka IOC Fuel,Transport,8290.0
+2026-02-23,Abans,Shopping,30710.0
+2026-02-24,Abans,Shopping,40360.5
+2026-02-24,Netflix,Entertainment,3600.5
+2026-02-24,Coffee Bean,Dining,4360.0
+2026-02-25,Ceypetco Fuel,Transport,2730.0
+2026-02-25,Cargills Food City,Groceries,7040.0
+2026-02-26,Keells,Groceries,12950.0
+2026-02-27,Ministry of Crab,Dining,8150.5
+2026-02-27,Laugfs Super,Groceries,8430.0
+2026-02-28,Laugfs Super,Groceries,7300.5
+2026-02-28,Lanka IOC Fuel,Transport,6700.0
+2026-03-01,Pizza Hut,Dining,7420.5
+2026-03-02,CEB Electricity,Utilities,13850.0
+2026-03-02,Scope Cinemas,Entertainment,3070.0
+2026-03-03,Arpico Supercentre,Groceries,9120.0
+2026-03-03,Pizza Hut,Dining,3910.0
+2026-03-04,Pizza Hut,Dining,13380.5
+2026-03-04,Healthguard,Health,6070.0
+2026-03-05,PickMe,Transport,7110.0
+2026-03-06,Cargills Food City,Groceries,1840.0
+2026-03-07,Lanka IOC Fuel,Transport,1340.0
+2026-03-08,House of Fashion,Shopping,9210.0
+2026-03-08,Netflix,Entertainment,1370.0
+2026-03-09,Water Board,Utilities,15440.5
+2026-03-09,Keells,Groceries,12900.0
+2026-03-09,CEB Electricity,Utilities,6570.0
+2026-03-10,Ceypetco Fuel,Transport,6070.0
+2026-03-10,Keells,Groceries,8430.5
+2026-03-11,Spotify,Entertainment,3220.5
+2026-03-11,Laugfs Super,Groceries,4410.0
+2026-03-12,Ceypetco Fuel,Transport,6670.0
+2026-03-12,Healthguard,Health,10100.0
+2026-03-13,Arpico Supercentre,Groceries,9170.5
+2026-03-13,Laugfs Super,Groceries,15540.0
+2026-03-14,Coffee Bean,Dining,4510.0
+2026-03-15,PickMe,Transport,4820.0
+2026-03-15,Laugfs Super,Groceries,8210.0
+2026-03-16,Uber,Transport,500.0
+2026-03-16,Chinese Dragon Cafe,Dining,4310.0
+2026-03-17,Ceypetco Fuel,Transport,4030.0
+2026-03-17,Water Board,Utilities,6160.0
+2026-03-17,Cargills Food City,Groceries,4680.0
+2026-03-18,Keells,Groceries,9490.0
+2026-03-19,Ministry of Crab,Dining,5820.0
+2026-03-20,Arpico Supercentre,Groceries,2250.0
+2026-03-20,CEB Electricity,Utilities,4200.5
+2026-03-20,Healthguard,Health,7230.5
+2026-03-21,Chinese Dragon Cafe,Dining,13560.0
+2026-03-21,Keells,Groceries,2580.5
+2026-03-22,Ceypetco Fuel,Transport,810.0
+2026-03-22,Cargills Food City,Groceries,5600.5
+2026-03-22,Daraz,Shopping,18360.5
+2026-03-23,Power World Gym,Fitness,6660.0
+2026-03-23,Netflix,Entertainment,1720.0
+2026-03-23,PickMe,Transport,1710.0
+2026-03-24,Arpico Supercentre,Groceries,8930.5
+2026-03-25,Keells,Groceries,13160.5
+2026-03-26,Netflix,Entertainment,3760.0
+2026-03-27,Uber,Transport,5950.0
+2026-03-28,Laugfs Super,Groceries,14580.0
+2026-03-29,Ceypetco Fuel,Transport,2980.5
+2026-03-30,Lanka IOC Fuel,Transport,4140.0
+2026-03-30,Odel,Shopping,27960.0
+2026-03-30,Arpico Supercentre,Groceries,12630.0
+2026-03-31,Laugfs Super,Groceries,13980.5
+2026-03-31,Spotify,Entertainment,1630.5
+2026-03-31,Daraz,Shopping,43670.5
+2026-04-01,Pizza Hut,Dining,9780.0
+2026-04-01,Coffee Bean,Dining,7540.5
+2026-04-02,PickMe,Transport,3070.0
+2026-04-03,Nawaloka Lab,Health,10040.0
+2026-04-03,Asiri Pharmacy,Health,5970.0
+2026-04-04,Ministry of Crab,Dining,10880.5
+2026-04-04,Laugfs Super,Groceries,10560.0
+2026-04-04,Nawaloka Lab,Health,6230.0
+2026-04-05,Odel,Shopping,32520.0
+2026-04-05,Lanka IOC Fuel,Transport,1160.0
+2026-04-05,Netflix,Entertainment,3260.0
+2026-04-06,Lanka IOC Fuel,Transport,2720.5
+2026-04-06,Cargills Food City,Groceries,10600.5
+2026-04-07,Ceypetco Fuel,Transport,7960.0
+2026-04-07,Daraz,Shopping,38740.0
+2026-04-07,Abans,Shopping,14160.0
+2026-04-08,Lanka IOC Fuel,Transport,4540.0
+2026-04-09,Spotify,Entertainment,4040.0
+2026-04-09,Ministry of Crab,Dining,12160.5
+2026-04-10,Abans,Shopping,32320.5
+2026-04-10,Decathlon,Fitness,12510.0
+2026-04-11,Keells,Groceries,17430.0
+2026-04-12,Cargills Food City,Groceries,16520.0
+2026-04-12,Ministry of Crab,Dining,9580.0
+2026-04-13,Odel,Shopping,13400.5
+2026-04-13,Healthguard,Health,10350.5
+2026-04-14,Asiri Pharmacy,Health,1200.0
+2026-04-14,PickMe,Transport,8320.0
+2026-04-15,Decathlon,Fitness,12120.0
+2026-04-15,Keells,Groceries,6440.0
+2026-04-16,Abans,Shopping,14610.0
+2026-04-16,Cargills Food City,Groceries,10260.0
+2026-04-17,Laugfs Super,Groceries,15870.0
+2026-04-18,Laugfs Super,Groceries,9110.0
+2026-04-18,Pizza Hut,Dining,1320.5
+2026-04-18,Dialog Broadband,Utilities,4630.5
+2026-04-19,Chinese Dragon Cafe,Dining,13510.0
+2026-04-19,Healthguard,Health,3030.5
+2026-04-19,Arpico Supercentre,Groceries,7790.0
+2026-04-20,Arpico Supercentre,Groceries,15200.5
+2026-04-20,Laugfs Super,Groceries,15770.0
+2026-04-21,House of Fashion,Shopping,11900.0
+2026-04-21,PickMe,Transport,5720.0
+2026-04-22,Barefoot Cafe,Dining,6840.0
+2026-04-23,Scope Cinemas,Entertainment,2140.5
+2026-04-24,Arpico Supercentre,Groceries,10400.0
+2026-04-25,Pizza Hut,Dining,11760.5
+2026-04-26,House of Fashion,Shopping,22140.0
+2026-04-26,Daraz,Shopping,11700.5
+2026-04-27,Abans,Shopping,2600.0
+2026-04-28,Dialog Broadband,Utilities,11580.5
+2026-04-28,Arpico Supercentre,Groceries,5360.0
+2026-04-29,Arpico Supercentre,Groceries,2540.5
+2026-04-29,PickMe,Transport,1360.0
+2026-04-29,Barefoot Cafe,Dining,7510.0
+2026-04-30,Cargills Food City,Groceries,8990.5
+2026-04-30,Nawaloka Lab,Health,8140.5
+2026-04-30,Pizza Hut,Dining,13380.0
+2026-05-01,PickMe,Transport,8570.0
+2026-05-02,PickMe,Transport,8810.0
+2026-05-02,Chinese Dragon Cafe,Dining,3630.0
+2026-05-03,PickMe,Transport,5900.0
+2026-05-04,Keells,Groceries,3580.0
+2026-05-04,House of Fashion,Shopping,25830.0
+2026-05-05,Daraz,Shopping,35910.0
+2026-05-05,Nawaloka Lab,Health,2420.0
+2026-05-06,House of Fashion,Shopping,6730.0
+2026-05-06,Arpico Supercentre,Groceries,14530.0
+2026-05-07,Keells,Groceries,2360.5
+2026-05-08,Lanka IOC Fuel,Transport,7080.0
+2026-05-09,Laugfs Super,Groceries,11650.0
+2026-05-09,Lanka IOC Fuel,Transport,620.5
+2026-05-09,PickMe,Transport,1280.5
+2026-05-10,Pizza Hut,Dining,3100.0
+2026-05-11,Lanka IOC Fuel,Transport,5090.0
+2026-05-11,Decathlon,Fitness,9370.5
+2026-05-11,Laugfs Super,Groceries,13080.0
+2026-05-12,Healthguard,Health,5430.5
+2026-05-12,Pizza Hut,Dining,2420.5
+2026-05-13,Ministry of Crab,Dining,3150.5
+2026-05-13,Keells,Groceries,2910.5
+2026-05-14,Odel,Shopping,25920.0
+2026-05-14,Ministry of Crab,Dining,12380.5
+2026-05-15,Uber,Transport,3390.0
+2026-05-15,Ceypetco Fuel,Transport,2290.0
+2026-05-16,Chinese Dragon Cafe,Dining,10960.0
+2026-05-16,Nawaloka Lab,Health,11710.0
+2026-05-16,Scope Cinemas,Entertainment,3900.0
+2026-05-17,Pizza Hut,Dining,10960.0
+2026-05-18,Keells,Groceries,3860.5
+2026-05-19,House of Fashion,Shopping,43790.0
+2026-05-20,Pizza Hut,Dining,5560.0
+2026-05-20,CEB Electricity,Utilities,12990.0
+2026-05-21,Arpico Supercentre,Groceries,11690.0
+2026-05-22,Lanka IOC Fuel,Transport,4550.5
+2026-05-22,Pizza Hut,Dining,10860.0
+2026-05-23,Arpico Supercentre,Groceries,12690.5
+2026-05-23,Keells,Groceries,8020.0
+2026-05-24,Pizza Hut,Dining,3900.0
+2026-05-25,Barefoot Cafe,Dining,1300.5
+2026-05-25,Arpico Supercentre,Groceries,10290.0
+2026-05-26,Ministry of Crab,Dining,10700.5
+2026-05-27,Spotify,Entertainment,4020.5
+2026-05-27,Ministry of Crab,Dining,9390.0
+2026-05-28,Arpico Supercentre,Groceries,6860.5
+2026-05-28,Laugfs Super,Groceries,15430.0
+2026-05-29,Pizza Hut,Dining,2210.0
+2026-05-29,Keells,Groceries,14360.0
+2026-05-29,Ceypetco Fuel,Transport,2030.0
+2026-05-30,Cargills Food City,Groceries,3920.0
+2026-05-31,Cargills Food City,Groceries,14030.0
+2026-05-31,Spotify,Entertainment,3190.5
+2026-05-31,Daraz,Shopping,21300.0
+2026-06-01,Ceypetco Fuel,Transport,4410.0
+2026-06-02,Laugfs Super,Groceries,9870.0
+2026-06-02,PickMe,Transport,840.0
+2026-06-02,Lanka IOC Fuel,Transport,8800.0
+2026-06-03,Lanka IOC Fuel,Transport,8600.0
+2026-06-03,Netflix,Entertainment,3000.0
+2026-06-04,Lanka IOC Fuel,Transport,1650.0
+2026-06-04,Keells,Groceries,16340.0
+2026-06-04,Lanka IOC Fuel,Transport,1840.0
+2026-06-05,Ceypetco Fuel,Transport,5620.0
+2026-06-05,Spotify,Entertainment,2350.0
+2026-06-06,Keells,Groceries,11910.0
+2026-06-06,Pizza Hut,Dining,8340.5
+2026-06-06,Pizza Hut,Dining,12100.0
+2026-06-07,Ceypetco Fuel,Transport,1570.0
+2026-06-08,Arpico Supercentre,Groceries,13200.0
+2026-06-08,Uber,Transport,5920.0
+2026-06-09,Keells,Groceries,12560.0
+2026-06-09,Pizza Hut,Dining,3510.0
+2026-06-09,Scope Cinemas,Entertainment,2700.0
+2026-06-10,Keells,Groceries,15430.0
+2026-06-11,Asiri Pharmacy,Health,7720.5
+2026-06-11,Laugfs Super,Groceries,15220.0
+2026-06-12,Chinese Dragon Cafe,Dining,9860.0
+2026-06-13,Barefoot Cafe,Dining,10780.5
+2026-06-13,Uber,Transport,3030.5
+2026-06-13,Chinese Dragon Cafe,Dining,13320.5
+2026-06-14,House of Fashion,Shopping,23620.5
+2026-06-14,Daraz,Shopping,36450.0
+2026-06-15,PickMe,Transport,7910.0
+2026-06-16,Cargills Food City,Groceries,4150.5
+2026-06-16,Abans,Shopping,5940.0
+2026-06-17,Spotify,Entertainment,2450.5
+2026-06-17,Pizza Hut,Dining,6140.0
+2026-06-18,Cargills Food City,Groceries,16860.0
+2026-06-19,Cargills Food City,Groceries,16640.5
+2026-06-20,PickMe,Transport,400.0
+2026-06-20,Ministry of Crab,Dining,11890.5
+2026-06-21,Laugfs Super,Groceries,3510.0
+2026-06-21,PickMe,Transport,5740.0
+2026-06-22,Uber,Transport,490.0
+2026-06-22,Barefoot Cafe,Dining,1220.0
+2026-06-23,Coffee Bean,Dining,9700.0
+2026-06-23,Decathlon,Fitness,3810.0
+2026-06-23,Healthguard,Health,1290.5
+2026-06-24,Daraz,Shopping,17360.0
+2026-06-24,Arpico Supercentre,Groceries,12340.0
+2026-06-25,Laugfs Super,Groceries,10510.0
+2026-06-26,Lanka IOC Fuel,Transport,7370.0
+2026-06-26,Keells,Groceries,4830.0
+2026-06-27,Netflix,Entertainment,2800.5
+2026-06-27,Arpico Supercentre,Groceries,12170.0
+2026-06-28,Healthguard,Health,4520.0
+2026-06-29,Netflix,Entertainment,3600.5
+2026-06-29,Decathlon,Fitness,8950.5
+2026-06-30,Ministry of Crab,Dining,2260.5
+2026-06-30,Ceypetco Fuel,Transport,8960.0
+2026-06-30,Pizza Hut,Dining,2220.0

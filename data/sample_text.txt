@@ -1,0 +1,12 @@
+Data rarely arrives clean. A spreadsheet from finance uses commas inside numbers, a bank export
+mixes three date formats, and a vendor file quietly changes its column order every quarter. The work
+of an analyst is less about clever models and more about patient cleaning, checking, and explaining.
+
+A good pipeline reads the raw data, validates it, and fails loudly when something is wrong. It logs
+what it skipped and why. It writes outputs that another person can trust without re-running every step.
+The model at the end matters, but the checks along the way matter more.
+
+Agents change the shape of the work but not its core. An agent can call tools, read documents, and draft
+reports, yet it still needs clean inputs, clear instructions, and tests that catch mistakes early.
+The engineer who understands the data, the code, and the model can review an agent's output with
+confidence. The engineer who does not can only hope.

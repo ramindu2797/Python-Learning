@@ -1,0 +1,8 @@
+# pip install -r requirements/phase08_dl.txt
+# CPU build is fine for this course. For an NVIDIA GPU, use the install command from
+# https://pytorch.org/get-started/locally/ instead of the torch lines below.
+torch
+torchvision
+transformers
+datasets
+sentence-transformers

@@ -1,0 +1,47 @@
+{
+  "Groceries": [
+    "KEELLS",
+    "CARGILLS",
+    "ARPICO",
+    "LAUGFS"
+  ],
+  "Dining": [
+    "MINISTRY",
+    "BAREFOOT",
+    "PIZZA",
+    "CHINESE",
+    "COFFEE"
+  ],
+  "Transport": [
+    "PICKME",
+    "UBER",
+    "CEYPETCO",
+    "LANKA"
+  ],
+  "Utilities": [
+    "CEB",
+    "WATER",
+    "DIALOG",
+    "SLT"
+  ],
+  "Shopping": [
+    "ODEL",
+    "HOUSE",
+    "DARAZ",
+    "ABANS"
+  ],
+  "Health": [
+    "ASIRI",
+    "HEALTHGUARD",
+    "NAWALOKA"
+  ],
+  "Entertainment": [
+    "SCOPE",
+    "NETFLIX",
+    "SPOTIFY"
+  ],
+  "Fitness": [
+    "POWER",
+    "DECATHLON"
+  ]
+}
