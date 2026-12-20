@@ -62,6 +62,15 @@ def run_evals(system_fn, cases=EVAL_CASES, log_path: Path | None = None) -> pd.D
     return pd.DataFrame(rows)
 
 
+def run_trials(system_fn, cases=EVAL_CASES, trials: int = 3) -> dict:
+    """Run every case `trials` times. pass@1 = share of all runs that passed; pass^k = share passing every time."""
+    per_trial = [run_evals(system_fn, cases)["passed"].tolist() for _ in range(trials)]
+    runs = [p for trial in per_trial for p in trial]
+    every = [all(trial[i] for trial in per_trial) for i in range(len(cases))]
+    return {"trials": trials, "pass_at_1": round(sum(runs) / len(runs), 4),
+            "pass_hat_k": round(sum(every) / len(every), 4)}
+
+
 if __name__ == "__main__":   # python -m analyst_agent.evals   (needs an API key)
     from .agent import run_agent
     from .config import get_client

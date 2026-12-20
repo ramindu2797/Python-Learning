@@ -108,6 +108,7 @@ CONCEPTS: list[tuple[str, str, str]] = [
     ("mcp", "9.14", _imports("mcp")),
     ("langgraph", "9.15", _imports("langgraph")),
     ("fastapi", "9.18", _imports("fastapi")),
+    ("base64 content blocks", "9.20", r"\bbase64\.(standard_)?b64"),
 ]
 
 # Decorators that are taught before 4.07 (where decorators are explained in general).

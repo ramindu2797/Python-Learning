@@ -149,6 +149,10 @@ Tick a module when its practice notebook passes **Restart → Run All** with you
 - [ ] 9.16 Multi-agent systems — date: 
 - [ ] 9.17 Observability, cost and latency — date: 
 - [ ] 9.18 Serving agents with FastAPI — date: 
+- [ ] 9.19 Reasoning models and context engineering — date: 
+- [ ] 9.20 ★ Multimodal inputs: images and PDFs (optional) — date: 
+- [ ] 9.21 ★ Agents that act (optional) — date: 
+- [ ] 9.22 Evaluating agents — date: 
 - [ ] Checkpoint 9 — a financial analyst agent — date: 
 
 ## Phase 10 — Capstone
