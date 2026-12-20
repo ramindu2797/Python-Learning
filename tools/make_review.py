@@ -37,7 +37,8 @@ REDO = REPO / "tracking" / "redo.md"
 OUT_DIR = REPO / "review"
 # problems that need files on disk or the phase folder can't move into review/
 NOT_PORTABLE = re.compile(r"workspace/|\bWORK\b|\bPKG\b|\bTARGET\b|Path\.cwd\(\)\.parent|\[needs-internet\]")
-DEF = re.compile(r"^(?:def|class)\s+(\w+)", re.MULTILINE)
+# functions, classes and UPPER_CASE constants a problem defines at the top level
+DEF = re.compile(r"^(?:def|class)\s+(\w+)|^([A-Z][A-Z0-9_]*)\s*=(?!=)", re.MULTILINE)
 
 
 @dataclass
@@ -65,7 +66,7 @@ def split_notebook(path: Path):
         raw.append(cells[s:end])
 
     # names each problem defines, to drop problems whose checks need another problem's function
-    defs = [set(DEF.findall("\n".join(c.source for c in p if c.cell_type == "code"))) for p in raw]
+    defs = [{a or b for a, b in DEF.findall("\n".join(c.source for c in p if c.cell_type == "code"))} for p in raw]
     problems = []
     for k, pcells in enumerate(raw):
         text = "\n".join(c.source for c in pcells)

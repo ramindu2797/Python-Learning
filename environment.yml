@@ -19,3 +19,4 @@ dependencies:
       - pydantic
       - httpx
       - python-dotenv
+      - pyyaml               # reading YAML (5.06)

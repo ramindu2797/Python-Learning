@@ -53,6 +53,7 @@ Tick a module when its practice notebook passes **Restart → Run All** with you
 - [ ] 3.05 Standard library tour — date: 
 - [ ] 3.06 Debugging and logging — date: 
 - [ ] 3.07 Command-line scripts — date: 
+- [ ] 3.08 Regular expressions — date: 
 - [ ] Checkpoint 3 — expense report CLI — date: 
 
 ## Phase 4 — OOP and modern Python
@@ -65,6 +66,7 @@ Tick a module when its practice notebook passes **Restart → Run All** with you
 - [ ] 4.06 Iterators and generators — date: 
 - [ ] 4.07 Closures and decorators — date: 
 - [ ] 4.08 Context managers — date: 
+- [ ] 4.09 Modern Python: pattern matching, enums, protocols, generics — date: 
 - [ ] Checkpoint 4 — a mini tool framework — date: 
 
 ## Phase 5 — Engineering habits
@@ -74,6 +76,8 @@ Tick a module when its practice notebook passes **Restart → Run All** with you
 - [ ] 5.03 Code quality tools — date: 
 - [ ] 5.04 Git for teams — date: 
 - [ ] 5.05 Reading and reviewing code you didn't write — date: 
+- [ ] 5.06 CI and shipping code — date: 
+- [ ] 5.07 Working with coding agents — date: 
 - [ ] Checkpoint 5 — ship your expense tool properly — date: 
 
 ## Phase 6 — The data stack: NumPy, pandas, plotting and SQL from Python

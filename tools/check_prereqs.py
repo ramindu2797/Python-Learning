@@ -83,6 +83,11 @@ CONCEPTS: list[tuple[str, str, str]] = [
     ("generators (yield)", "4.06", r"\byield\b"),
     ("decorators (general)", "4.07", None),  # handled by _decorator_module
     ("context managers (writing)", "4.08", r"__enter__|@contextmanager|\bcontextlib\b"),
+    ("match statement", "4.09", r"^\s*match\s+[^=]+:\s*$"),
+    ("enum", "4.09", _imports("enum")),
+    ("Protocol", "4.09", r"\bProtocol\b"),
+    ("PEP 695 generics", "4.09", r"^\s*(def|class) \w+\[|^\s*type \w+(\[[^\]]*\])?\s*="),
+    ("yaml", "5.06", _imports("yaml")),
     # Phase 5+
     ("pytest", "5.02", _imports("pytest") + r"|\bpytest\.(raises|fixture|mark|approx)"),
     ("numpy", "6.01", _imports("numpy")),
