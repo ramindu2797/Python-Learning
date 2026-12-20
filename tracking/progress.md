@@ -127,6 +127,11 @@ Tick a module when its practice notebook passes **Restart → Run All** with you
 - [ ] 8.10 Tokenisation and embeddings — date: 
 - [ ] 8.11 Transfer learning with Hugging Face — date: 
 - [ ] 8.12 Experiment hygiene — date: 
+- [ ] 8.13 ★ Modern transformer architecture and inference (optional) — date: 
+- [ ] 8.14 ★ Scaling laws and data (optional) — date: 
+- [ ] 8.15 ★ Post-training: SFT, LoRA, preferences, quantization (optional) — date: 
+- [ ] 8.16 ★ Self-supervised and contrastive learning (optional) — date: 
+- [ ] 8.17 ★ Generative models: VAEs and diffusion (optional) — date: 
 - [ ] Checkpoint 8 — from scratch to trained models — date: 
 
 ## Phase 9 — Building AI agents

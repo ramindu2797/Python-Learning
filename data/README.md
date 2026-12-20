@@ -17,6 +17,7 @@ In every notebook, the first cell defines `DATA`, the path to this folder, so yo
 | `company_financials.csv` | 40 | Phases 6, 9 | Four years of income-statement and balance-sheet lines for 10 fictional companies |
 | `docs/` | 8 docs | Phase 9 | Policy documents of a fictional lender, *Kelani Credit*, for retrieval (RAG) exercises |
 | `statements/statement_2026_03.{png,pdf,json}` | 1 statement | Phase 9 (9.20 ★) | A synthetic one-page bank statement as an image and a PDF, plus its true values as JSON |
+| `scaling_runs.csv` | 12 rows | Phase 8 (8.14 ★) | Synthetic training runs: model size and final loss, generated from the power law L = 26·N^-0.15 with 1% noise |
 
 ### `credit_default.csv` columns
 
