@@ -72,7 +72,7 @@ The code is just the plan with the English replaced. If you can write the plan, 
 | Phase | Folder | Weeks* | Sessions | By the end you can… |
 |---|---|---|---|---|
 | 0 | `phase00_setup` | 0 | 4 | Run code in VS Code notebooks and scripts, read tracebacks, use the debugger and git |
-| 1 | `phase01_foundations` | 1–6 | ~30 | Write small functions with conditionals, loops, strings, lists, dicts, sets and comprehensions |
+| 1 | `phase01_foundations` | 1–6 | ~31 | Write small functions with conditionals, loops, strings, lists, dicts, sets and comprehensions; raise and catch basic errors |
 | 2 | `phase02_patterns` | 7–11 | ~25 | Recognise the dozen common problem patterns and solve interview-style *Easy* problems unaided |
 | 3 | `phase03_real_programs` | 12–16 | ~24 | Write multi-file programs that read files, handle errors and use the standard library |
 | 4 | `phase04_oop_modern` | 17–22 | ~29 | Write classes, dataclasses, Pydantic models, generators, decorators and context managers |
@@ -106,7 +106,7 @@ python-zero-to-fluent/
 ├── .vscode/settings.json    ← turns off AI inline suggestions for this folder
 ├── requirements/            ← extra packages per phase (ML, DL, agents)
 ├── tracking/                ← progress.md, redo.md, patterns.md
-├── tools/                   ← progress.py, make_review.py, run_checks.py (see below)
+├── tools/                   ← progress.py, make_review.py, run_checks.py, check_prereqs.py (see below)
 ├── templates/               ← blank 5-step problem notebook
 ├── data/                    ← synthetic datasets used across phases (see data/README.md)
 └── phaseNN_name/
@@ -130,6 +130,7 @@ python-zero-to-fluent/
 | `python tools/progress.py` | Runs your practice notebooks fresh (like Restart → Run All, without changing them) and ticks every module whose checked problems all pass in `tracking/progress.md`. `--dry-run` only reports. |
 | `python tools/make_review.py` | Writes `review/review_<date>.ipynb`: 6 problems from modules you've finished and your redo list, mixed together, with blank stubs and their checks. `--phase 1` works before anything is ticked. |
 | `python tools/run_checks.py --kind solutions --phase 8` | Checks that a phase's reference solutions pass their own checks — run it once when you install a new phase's packages. |
+| `python tools/check_prereqs.py` | Checks the course order: nothing in a lesson or answer key uses a concept before the module that teaches it. Run it after editing course content. |
 
 ## 8. Progress signals
 
