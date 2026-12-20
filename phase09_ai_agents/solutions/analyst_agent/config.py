@@ -21,7 +21,7 @@ try:
 except ImportError:
     pass
 
-MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-4-5")
+MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
 MAX_STEPS = 8
 
 

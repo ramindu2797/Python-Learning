@@ -11,3 +11,4 @@ __pycache__/
 runs/
 downloads/
 review/
+mcp_server.log

@@ -7,5 +7,5 @@ python-dotenv
 rank-bm25
 fastapi
 uvicorn[standard]
-mcp
+mcp>=2,<3        # v2 renamed FastMCP to MCPServer - see lesson 9.14
 langgraph
