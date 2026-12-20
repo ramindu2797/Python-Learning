@@ -1,6 +1,6 @@
 # Phase 6 — The data stack: NumPy, pandas, plotting and SQL from Python
 
-**Weeks 26–30 · ~29 sessions** · install first: `pip install -r requirements/phase06_data.txt` (needed for 6.07 and for the Snowflake part of 6.06)
+**Weeks 31–36 · ~29 sessions** · install first: `pip install -r requirements/phase06_data.txt` (needed for 6.07 and for the Snowflake part of 6.06)
 
 You already know the maths and SQL; this phase makes you fluent in expressing it in Python. Notebooks are the right tool again for exploring — but anything reusable still goes into a `.py` module with tests.
 

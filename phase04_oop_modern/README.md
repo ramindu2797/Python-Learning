@@ -1,6 +1,6 @@
 # Phase 4 — OOP and modern Python
 
-**Weeks 17–22 · ~32 sessions**
+**Weeks 20–26 · ~32 sessions**
 
 This is the phase that makes agent-framework code readable. LangChain, LangGraph, the Anthropic and OpenAI SDKs, Pydantic and scikit-learn are built almost entirely from the ideas here: classes, dataclasses, type hints, generators, decorators and context managers.
 

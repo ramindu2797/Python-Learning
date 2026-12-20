@@ -1,6 +1,6 @@
 # Phase 10 — Capstone
 
-**Weeks 65–68 · ~20 sessions** · no new packages
+**Weeks 72–75 · ~20 sessions** · no new packages
 
 One project, designed and built by you from a blank folder, the way you'd build it at work: a short design doc, a tested codebase, an eval suite that proves it works, guardrails, tracing, an HTTP API, and a demo. Nothing in this phase is new — the point is doing all of it **without a lesson telling you the next step**.
 

@@ -1,6 +1,6 @@
 # Phase 3 — Writing real programs
 
-**Weeks 12–16 · ~27 sessions**
+**Weeks 15–19 · ~27 sessions**
 
 Puzzles are done. Now: code that touches files, fails in messy ways, and spans several modules — which is what real scripts and agent codebases look like.
 

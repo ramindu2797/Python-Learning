@@ -1,6 +1,6 @@
 # Phase 2 — Problem-solving patterns
 
-**Weeks 7–11 · ~39 sessions**
+**Weeks 7–14 · ~39 sessions**
 
 This phase targets your core gap directly: *looking at a problem and knowing how to start*. Experienced programmers rarely invent solutions from nothing — they recognise which of a dozen patterns a problem is, then adapt a template. Each lesson gives you:
 

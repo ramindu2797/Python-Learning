@@ -1,6 +1,6 @@
 # Phase 5 — Engineering habits
 
-**Weeks 23–25 · ~22 sessions**
+**Weeks 27–30 · ~22 sessions**
 
 The difference between code that works on your laptop and code a team can trust — and the phase that makes you a sharper **reviewer** of what your coding agent produces.
 
