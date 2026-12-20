@@ -1,6 +1,6 @@
 # Phase 2 — Problem-solving patterns
 
-**Weeks 7–11 · ~25 sessions**
+**Weeks 7–11 · ~39 sessions**
 
 This phase targets your core gap directly: *looking at a problem and knowing how to start*. Experienced programmers rarely invent solutions from nothing — they recognise which of a dozen patterns a problem is, then adapt a template. Each lesson gives you:
 
@@ -22,7 +22,11 @@ Every time you solve a problem, add the pattern to `tracking/patterns.md` in you
 | 2.07 | [Recursion](2.07_recursion/2.07_recursion_lesson.ipynb) | [practice](2.07_recursion/2.07_recursion_practice.ipynb) | 3 |
 | 2.08 | [Binary search](2.08_binary_search/2.08_binary_search_lesson.ipynb) | [practice](2.08_binary_search/2.08_binary_search_practice.ipynb) | 2 |
 | 2.09 | [Simulation and state](2.09_simulation_and_state/2.09_simulation_and_state_lesson.ipynb) | [practice](2.09_simulation_and_state/2.09_simulation_and_state_practice.ipynb) | 2 |
-| ✔ | Checkpoint 2 — unseen problems | [checkpoint/checkpoint2_unseen_problems.ipynb](checkpoint/checkpoint2_unseen_problems.ipynb) | 3 |
+| 2.10 | [Heaps and priority queues](2.10_heaps_and_priority_queues/2.10_heaps_and_priority_queues_lesson.ipynb) | [practice](2.10_heaps_and_priority_queues/2.10_heaps_and_priority_queues_practice.ipynb) | 2 |
+| 2.11 | [Trees](2.11_trees/2.11_trees_lesson.ipynb) | [practice](2.11_trees/2.11_trees_practice.ipynb) | 3 |
+| 2.12 | [Graphs](2.12_graphs/2.12_graphs_lesson.ipynb) | [practice](2.12_graphs/2.12_graphs_practice.ipynb) | 4 |
+| 2.13 | [Dynamic programming](2.13_dynamic_programming/2.13_dynamic_programming_lesson.ipynb) | [practice](2.13_dynamic_programming/2.13_dynamic_programming_practice.ipynb) | 4 |
+| ✔ | Checkpoint 2 — unseen problems | [checkpoint/checkpoint2_unseen_problems.ipynb](checkpoint/checkpoint2_unseen_problems.ipynb) | 4 |
 
 ## How to work this phase
 
@@ -32,4 +36,4 @@ Every time you solve a problem, add the pattern to `tracking/patterns.md` in you
 
 ## Done when
 
-In Checkpoint 2 you solve at least 3 of the 5 unseen problems, each within 20 minutes, without hints.
+In Checkpoint 2 you solve at least 4 of the 7 unseen problems, each within 20 minutes, without hints.

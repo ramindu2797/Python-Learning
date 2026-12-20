@@ -38,6 +38,10 @@ Tick a module when its practice notebook passes **Restart → Run All** with you
 - [ ] 2.07 Recursion — date: 
 - [ ] 2.08 Binary search — date: 
 - [ ] 2.09 Simulation and state — date: 
+- [ ] 2.10 Heaps and priority queues — date: 
+- [ ] 2.11 Trees — date: 
+- [ ] 2.12 Graphs — date: 
+- [ ] 2.13 Dynamic programming — date: 
 - [ ] Checkpoint 2 — unseen problems — date: 
 
 ## Phase 3 — Writing real programs
