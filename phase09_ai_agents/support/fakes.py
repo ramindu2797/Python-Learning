@@ -6,10 +6,10 @@ Code written against `FakeClient` works unchanged with `anthropic.Anthropic()`, 
 objects have the same attribute names:
 
     response.content            -> list of blocks
-    block.type                  -> "text" or "tool_use"
+    block.type                  -> "text", "tool_use" or "thinking"
     block.text                  -> for text blocks
     block.id / .name / .input   -> for tool_use blocks
-    response.stop_reason        -> "end_turn" | "tool_use" | "max_tokens"
+    response.stop_reason        -> "end_turn" | "tool_use" | "max_tokens" | "refusal"
     response.usage.input_tokens / .output_tokens
 
 Usage:
@@ -37,6 +37,14 @@ class TextBlock:
 
 
 @dataclass
+class ThinkingBlock:
+    """Current models think before answering. By default the text comes back empty; pass the block back unchanged."""
+    thinking: str = ""
+    signature: str = field(default_factory=lambda: f"sig_fake_{next(_ids):04d}")
+    type: str = "thinking"
+
+
+@dataclass
 class ToolUseBlock:
     name: str
     input: dict
@@ -48,6 +56,8 @@ class ToolUseBlock:
 class Usage:
     input_tokens: int
     output_tokens: int
+    cache_creation_input_tokens: int = 0
+    cache_read_input_tokens: int = 0
 
 
 @dataclass
@@ -58,6 +68,7 @@ class Message:
     model: str = "fake-model"
     role: str = "assistant"
     id: str = field(default_factory=lambda: f"msg_fake_{next(_ids):04d}")
+    stop_details: dict | None = None      # set only when stop_reason == "refusal"
 
 
 def estimate_tokens(obj: Any) -> int:
@@ -72,6 +83,18 @@ def estimate_tokens(obj: Any) -> int:
 
 def text_reply(text: str) -> Message:
     return Message(content=[TextBlock(text)], stop_reason="end_turn", usage=Usage(0, estimate_tokens(text)))
+
+
+def thinking_reply(text: str, thinking: str = "") -> Message:
+    """A reply that starts with a thinking block, as current models' replies do."""
+    return Message(content=[ThinkingBlock(thinking), TextBlock(text)], stop_reason="end_turn",
+                   usage=Usage(0, estimate_tokens(text) + estimate_tokens(thinking or " ")))
+
+
+def refusal_reply(category: str = "general_harms") -> Message:
+    """A declined request: HTTP 200, no content, stop_reason "refusal"."""
+    return Message(content=[], stop_reason="refusal", usage=Usage(0, 0),
+                   stop_details={"type": "refusal", "category": category, "explanation": None})
 
 
 def tool_reply(name: str, arguments: dict, preamble: str | None = None) -> Message:

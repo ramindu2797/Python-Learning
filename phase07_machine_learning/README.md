@@ -1,6 +1,6 @@
 # Phase 7 — Machine learning
 
-**Weeks 31–42 · ~55 sessions** · install first: `pip install -r requirements/phase07_ml.txt`
+**Weeks 31–42 · ~61 sessions** · install first: `pip install -r requirements/phase07_ml.txt`
 
 You know the theory. This phase is about turning it into fluent, correct code: implementing the core algorithms from scratch in NumPy (so nothing in scikit-learn is a black box), then using scikit-learn properly — pipelines, honest validation, tuning, interpretation — the way production ML code is written.
 
@@ -24,6 +24,8 @@ Every module follows the same rhythm: **a short recap of the idea → build it f
 | 7.14 | [Time-series forecasting with ML](7.14_time_series/7.14_time_series_lesson.ipynb) | [practice](7.14_time_series/7.14_time_series_practice.ipynb) | 3 |
 | 7.15 | [Gaussian processes](7.15_gaussian_processes/7.15_gaussian_processes_lesson.ipynb) | [practice](7.15_gaussian_processes/7.15_gaussian_processes_practice.ipynb) | 3 |
 | 7.16 | [Saving, serving and documenting models](7.16_persistence_serving/7.16_persistence_serving_lesson.ipynb) | [practice](7.16_persistence_serving/7.16_persistence_serving_practice.ipynb) | 1 |
+| 7.17 | [Calibration and conformal prediction](7.17_calibration_and_conformal/7.17_calibration_and_conformal_lesson.ipynb) | [practice](7.17_calibration_and_conformal/7.17_calibration_and_conformal_practice.ipynb) | 3 |
+| 7.18 | [Fairness and responsible ML](7.18_fairness_and_responsible_ml/7.18_fairness_and_responsible_ml_lesson.ipynb) | [practice](7.18_fairness_and_responsible_ml/7.18_fairness_and_responsible_ml_practice.ipynb) | 3 |
 | ✔ | [Checkpoint 7 — a credit default model, end to end](checkpoint/checkpoint7_credit_model.md) | [checkpoint/checkpoint7_check.ipynb](checkpoint/checkpoint7_check.ipynb) | 5 |
 
 Datasets: `credit_default.csv` (classification), `property_prices.csv` (regression), `daily_sales.csv` (forecasting).

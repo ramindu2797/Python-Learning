@@ -1,6 +1,6 @@
 # Phase 9 — Building AI agents
 
-**Weeks 52–64 · ~65 sessions** · install first: `pip install -r requirements/phase09_agents.txt`
+**Weeks 52–64 · ~71 sessions (+7 optional ★)** · install first: `pip install -r requirements/phase09_agents.txt`
 
 This is the phase your job is about. You'll build LLM applications and agents **from scratch first** — the API calls, the tool-calling loop, memory, retrieval, evals and guardrails — and only then map what you built onto frameworks and protocols (LangGraph, MCP). After this, agent code written by you, your team or a coding agent will read like ordinary Python.
 
@@ -35,6 +35,10 @@ Every practice notebook runs **offline** using `support/fakes.py`: a fake LLM cl
 | 9.16 | [Multi-agent systems](9.16_multi_agent/9.16_multi_agent_lesson.ipynb) | [practice](9.16_multi_agent/9.16_multi_agent_practice.ipynb) | 3 |
 | 9.17 | [Observability, cost and latency](9.17_observability_cost/9.17_observability_cost_lesson.ipynb) | [practice](9.17_observability_cost/9.17_observability_cost_practice.ipynb) | 3 |
 | 9.18 | [Serving agents with FastAPI](9.18_serving_fastapi/9.18_serving_fastapi_lesson.ipynb) | [practice](9.18_serving_fastapi/9.18_serving_fastapi_practice.ipynb) | 3 |
+| 9.19 | [Reasoning models and context engineering](9.19_reasoning_and_context_engineering/9.19_reasoning_and_context_engineering_lesson.ipynb) | [practice](9.19_reasoning_and_context_engineering/9.19_reasoning_and_context_engineering_practice.ipynb) | 3 |
+| 9.20 | [Multimodal inputs: images and PDFs ★](9.20_multimodal_inputs/9.20_multimodal_inputs_lesson.ipynb) | [practice](9.20_multimodal_inputs/9.20_multimodal_inputs_practice.ipynb) | 3 |
+| 9.21 | [Agents that act: code execution, computer and browser use ★](9.21_agents_that_act/9.21_agents_that_act_lesson.ipynb) | [practice](9.21_agents_that_act/9.21_agents_that_act_practice.ipynb) | 4 |
+| 9.22 | [Evaluating agents](9.22_evaluating_agents/9.22_evaluating_agents_lesson.ipynb) | [practice](9.22_evaluating_agents/9.22_evaluating_agents_practice.ipynb) | 3 |
 | ✔ | [Checkpoint 9 — a financial analyst agent](checkpoint/checkpoint9_analyst_agent.md) | [checkpoint/checkpoint9_check.ipynb](checkpoint/checkpoint9_check.ipynb) | 6 |
 
 Data used: `company_financials.csv`, and `data/docs/` — eight policy documents of a fictional lender, *Kelani Credit*, with a labelled question set for retrieval evals.

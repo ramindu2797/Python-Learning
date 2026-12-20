@@ -10,12 +10,13 @@ dependencies:
       - ipykernel
       - jupyter
       - numpy
-      - pandas
+      - pandas>=3            # the lessons teach pandas 3 (copy-on-write, str dtype) - see lesson 6.02
       - matplotlib
       - seaborn
-      - scikit-learn
+      - scikit-learn>=1.10   # LogisticRegression uses alpha (C is deprecated) - see lesson 7.04
       - pytest
       - ruff
       - pydantic
       - httpx
       - python-dotenv
+      - pyyaml               # reading YAML (5.06)

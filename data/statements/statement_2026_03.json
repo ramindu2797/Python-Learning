@@ -1,0 +1,44 @@
+{
+  "account": "****4821",
+  "period": "2026-03",
+  "opening_balance": 250000.0,
+  "closing_balance": 363609.5,
+  "transactions": [
+    {
+      "date": "2026-03-02",
+      "description": "KEELLS SUPER COLOMBO 07",
+      "debit": 8450.0,
+      "credit": null
+    },
+    {
+      "date": "2026-03-05",
+      "description": "SALARY KELANI CREDIT PLC",
+      "debit": null,
+      "credit": 185000.0
+    },
+    {
+      "date": "2026-03-09",
+      "description": "CEB ELECTRICITY BILL",
+      "debit": 12600.0,
+      "credit": null
+    },
+    {
+      "date": "2026-03-14",
+      "description": "PICKME TRIP",
+      "debit": 1350.5,
+      "credit": null
+    },
+    {
+      "date": "2026-03-21",
+      "description": "DIALOG AXIATA MOBILE",
+      "debit": 3990.0,
+      "credit": null
+    },
+    {
+      "date": "2026-03-27",
+      "description": "LOAN INSTALMENT 00123",
+      "debit": 45000.0,
+      "credit": null
+    }
+  ]
+}

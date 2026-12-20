@@ -2,7 +2,7 @@
 import json
 import re
 
-from .config import MAX_STEPS, MODEL
+from .config import MAX_STEPS, MAX_TOOL_RESULT_CHARS, MODEL
 from .guardrails import check_reply, redact
 from .tools import REGISTRY, TOOLS
 
@@ -31,6 +31,14 @@ def _execute(name: str, args: dict) -> tuple[str, bool]:
         return f"Error: {type(e).__name__}: {e}", True
 
 
+def clip_tool_result(text: str, limit: int = MAX_TOOL_RESULT_CHARS) -> str:
+    """Keep a long tool result inside the context budget: its start and end, with a marker between."""
+    if len(text) <= limit:
+        return text
+    head, tail = text[: limit // 2], text[-(limit // 2):]
+    return f"{head}\n[... {len(text) - len(head) - len(tail)} characters omitted ...]\n{tail}"
+
+
 def run_agent(client, question: str, max_steps: int = MAX_STEPS, model: str = MODEL) -> dict:
     """Answer one question. Returns answer, tool_calls, sources, steps and why it stopped."""
     clean_question, _ = redact(question)
@@ -55,7 +63,8 @@ def run_agent(client, question: str, max_steps: int = MAX_STEPS, model: str = MO
             tool_calls.append({"name": block.name, "input": dict(block.input), "is_error": is_error})
             if block.name == "search_policies" and not is_error:
                 retrieved |= {hit["source"] for hit in json.loads(content)}
-            results.append({"type": "tool_result", "tool_use_id": block.id, "content": content, "is_error": is_error})
+            results.append({"type": "tool_result", "tool_use_id": block.id, "content": clip_tool_result(content),
+                            "is_error": is_error})
         messages.append({"role": "user", "content": results})
     return {"answer": STEP_LIMIT_ANSWER, "tool_calls": tool_calls, "sources": [], "invalid_citations": [],
             "steps": max_steps, "stopped": "step_limit"}

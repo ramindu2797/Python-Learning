@@ -12,6 +12,9 @@ Take your Checkpoint 3 expense-report CLI and turn it into something a teammate 
 - [ ] **Tests** for every public function: date parsing (all three formats + a bad one), amount parsing, categorisation (first-match rule, `Uncategorised`), the summary grouping, and one end-to-end test that runs `main([...])` on a small fixture folder built in `tmp_path` and checks the output CSV and the WARNING count (use `caplog`).
 - [ ] `ruff check .` and `ruff format --check .` pass with `select = ["E", "F", "W", "I", "B", "UP"]`; no type errors in VS Code at *basic* mode.
 - [ ] **README** with: what it does, install, usage example, how to run tests.
+- [ ] **CI (5.06):** a GitHub Actions workflow runs `ruff check .`, `ruff format --check .` and `pytest` on every push and pull request, on at least two Python versions — and it is green on your PR.
+- [ ] **Release (5.06):** version `0.1.0` in `pyproject.toml`, a `CHANGELOG.md` entry, and a `v0.1.0` git tag after merging. `python -m build` produces a wheel that installs in a fresh virtual environment.
+- [ ] **If you used a coding agent** for any part (5.07): say so in the PR description, and point to the acceptance tests you wrote *before* delegating.
 - [ ] Work on a branch, open a **pull request** (push to a private GitHub repo), and review your own PR against the 5.05 checklist — leave at least three review comments on your own code, then address them.
 
 ## Pass

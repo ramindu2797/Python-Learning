@@ -1,6 +1,6 @@
 # Phase 1 — Core foundations
 
-**Weeks 1–6 · ~30 sessions**
+**Weeks 1–6 · ~31 sessions**
 
 Goal: every basic building block becomes something you can *produce* from a blank cell, not just recognise. From module 1.02 onward, every problem is a function with automatic checks underneath.
 
@@ -14,7 +14,7 @@ Goal: every basic building block becomes something you can *produce* from a blan
 | 1.06 | [Lists](1.06_lists/1.06_lists_lesson.ipynb) | [practice](1.06_lists/1.06_lists_practice.ipynb) | 4 |
 | 1.07 | [Dictionaries](1.07_dictionaries/1.07_dictionaries_lesson.ipynb) | [practice](1.07_dictionaries/1.07_dictionaries_practice.ipynb) | 4 |
 | 1.08 | [Tuples and sets](1.08_tuples_and_sets/1.08_tuples_and_sets_lesson.ipynb) | [practice](1.08_tuples_and_sets/1.08_tuples_and_sets_practice.ipynb) | 2 |
-| 1.09 | [Functions in depth](1.09_functions_in_depth/1.09_functions_in_depth_lesson.ipynb) | [practice](1.09_functions_in_depth/1.09_functions_in_depth_practice.ipynb) | 3 |
+| 1.09 | [Functions in depth](1.09_functions_in_depth/1.09_functions_in_depth_lesson.ipynb) | [practice](1.09_functions_in_depth/1.09_functions_in_depth_practice.ipynb) | 4 |
 | 1.10 | [Comprehensions](1.10_comprehensions/1.10_comprehensions_lesson.ipynb) | [practice](1.10_comprehensions/1.10_comprehensions_practice.ipynb) | 2 |
 | ✔ | Checkpoint 1 — spending report | [checkpoint/checkpoint1_spending_report.ipynb](checkpoint/checkpoint1_spending_report.ipynb) | 3 |
 

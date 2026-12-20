@@ -1,6 +1,6 @@
 # Phase 3 — Writing real programs
 
-**Weeks 12–16 · ~24 sessions**
+**Weeks 12–16 · ~27 sessions**
 
 Puzzles are done. Now: code that touches files, fails in messy ways, and spans several modules — which is what real scripts and agent codebases look like.
 
@@ -15,6 +15,7 @@ From this phase on you'll work in **both** notebooks and `.py` files. Your `.py`
 | 3.05 | [Standard library tour](3.05_standard_library/3.05_standard_library_lesson.ipynb) | [practice](3.05_standard_library/3.05_standard_library_practice.ipynb) | 4 |
 | 3.06 | [Debugging and logging](3.06_debugging_and_logging/3.06_debugging_and_logging_lesson.ipynb) | [practice](3.06_debugging_and_logging/3.06_debugging_and_logging_practice.ipynb) | 2 |
 | 3.07 | [Command-line scripts](3.07_command_line_scripts/3.07_command_line_scripts_lesson.ipynb) | [practice](3.07_command_line_scripts/3.07_command_line_scripts_practice.ipynb) | 2 |
+| 3.08 | [Regular expressions](3.08_regular_expressions/3.08_regular_expressions_lesson.ipynb) | [practice](3.08_regular_expressions/3.08_regular_expressions_practice.ipynb) | 3 |
 | ✔ | [Checkpoint 3 — expense report CLI](checkpoint/checkpoint3_expense_cli.md) | [checkpoint/checkpoint3_check.ipynb](checkpoint/checkpoint3_check.ipynb) | 5 |
 
 ## Done when

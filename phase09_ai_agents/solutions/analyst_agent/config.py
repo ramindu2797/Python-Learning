@@ -21,8 +21,9 @@ try:
 except ImportError:
     pass
 
-MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-4-5")
+MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5")
 MAX_STEPS = 8
+MAX_TOOL_RESULT_CHARS = 4000          # context budget per tool result (9.19)
 
 
 def get_client():
