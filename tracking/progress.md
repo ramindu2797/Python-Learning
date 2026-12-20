@@ -88,6 +88,7 @@ Tick a module when its practice notebook passes **Restart → Run All** with you
 - [ ] 6.04 pandas III — cleaning and performance — date: 
 - [ ] 6.05 Visualisation — date: 
 - [ ] 6.06 SQL from Python (SQLite and Snowflake) — date: 
+- [ ] 6.07 Polars and DuckDB — date: 
 - [ ] Checkpoint 6 — a credit portfolio analysis — date: 
 
 ## Phase 7 — Machine learning
@@ -108,6 +109,8 @@ Tick a module when its practice notebook passes **Restart → Run All** with you
 - [ ] 7.14 Time-series forecasting with ML — date: 
 - [ ] 7.15 Gaussian processes — date: 
 - [ ] 7.16 Saving, serving and documenting models — date: 
+- [ ] 7.17 Calibration and conformal prediction — date: 
+- [ ] 7.18 Fairness and responsible ML — date: 
 - [ ] Checkpoint 7 — a credit default model, end to end — date: 
 
 ## Phase 8 — Deep learning

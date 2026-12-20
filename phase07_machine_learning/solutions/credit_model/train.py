@@ -9,6 +9,7 @@ import lightgbm as lgb
 import numpy as np
 import pandas as pd
 import sklearn
+from sklearn.calibration import calibration_curve
 from sklearn.metrics import brier_score_loss, roc_auc_score
 from sklearn.model_selection import train_test_split
 
@@ -42,9 +43,18 @@ def train(data_path, artifacts_dir, seed: int = 0) -> dict:
     threshold = float(grid[int(np.argmax([profit(y_val, p_val, X_val["loan_amount"].to_numpy(), t) for t in grid]))])
 
     p_test = model.predict_proba(X_test)[:, 1]
+    observed, predicted = calibration_curve(y_test, p_test, n_bins=10, strategy="quantile")
+    ece = float(np.mean(np.abs(observed - predicted)))  # equal-count bins, so the plain mean is the weighted ECE
+    approve = p_test < threshold
+    age = df.loc[X_test.index, "age"].to_numpy()
+    bands = {"under_30": round(float(approve[age < 30].mean()), 4),
+             "30_plus": round(float(approve[age >= 30].mean()), 4)}
     metrics = {
         "test_auc": round(float(roc_auc_score(y_test, p_test)), 4),
         "test_brier": round(float(brier_score_loss(y_test, p_test)), 4),
+        "test_ece": round(ece, 4),
+        "approval_rate_by_age_band": bands,
+        "disparate_impact_age": round(min(bands.values()) / max(bands.values()), 4),
         "threshold": round(threshold, 3),
         "best_iteration": int(model.best_iteration_),
         "test_profit_model": round(profit(y_test, p_test, X_test["loan_amount"].to_numpy(), threshold)),
@@ -81,6 +91,13 @@ late payments and interest rate.
 
 **Performance (test):** AUC {m['test_auc']}, Brier {m['test_brier']}.
 Profit at the chosen threshold: {m['test_profit_model']:,} LKR vs {m['test_profit_approve_all']:,} LKR approving everyone.
+
+**Calibration (test):** Brier {m['test_brier']}, expected calibration error {m['test_ece']} (10 equal-count bins).
+
+**Fairness (test, approvals at the chosen threshold, by age band):** under 30:
+{m['approval_rate_by_age_band']['under_30']:.1%}, 30 and over: {m['approval_rate_by_age_band']['30_plus']:.1%};
+disparate-impact ratio {m['disparate_impact_age']} (review if below 0.8). Age is not a model input, but income,
+employment and credit history correlate with it, so outcomes are monitored by age band.
 
 **Limitations:** synthetic data; no macroeconomic features; threshold assumes 8% margin and 60% LGD.
 
