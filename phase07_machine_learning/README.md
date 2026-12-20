@@ -1,6 +1,6 @@
 # Phase 7 — Machine learning
 
-**Weeks 31–42 · ~61 sessions** · install first: `pip install -r requirements/phase07_ml.txt`
+**Weeks 37–48 · ~61 sessions** · install first: `pip install -r requirements/phase07_ml.txt`
 
 You know the theory. This phase is about turning it into fluent, correct code: implementing the core algorithms from scratch in NumPy (so nothing in scikit-learn is a black box), then using scikit-learn properly — pipelines, honest validation, tuning, interpretation — the way production ML code is written.
 

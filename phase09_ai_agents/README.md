@@ -1,6 +1,6 @@
 # Phase 9 — Building AI agents
 
-**Weeks 52–64 · ~71 sessions (+7 optional ★)** · install first: `pip install -r requirements/phase09_agents.txt`
+**Weeks 58–71 · ~71 sessions (+7 optional ★)** · install first: `pip install -r requirements/phase09_agents.txt`
 
 This is the phase your job is about. You'll build LLM applications and agents **from scratch first** — the API calls, the tool-calling loop, memory, retrieval, evals and guardrails — and only then map what you built onto frameworks and protocols (LangGraph, MCP). After this, agent code written by you, your team or a coding agent will read like ordinary Python.
 

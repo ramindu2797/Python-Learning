@@ -1,6 +1,6 @@
 # Phase 8 — Deep learning
 
-**Weeks 43–51 · ~45 sessions (+19 optional ★: 8.13–8.17, frontier topics from Stanford CS336, CS224N and CS231n)** · install first: `pip install -r requirements/phase08_dl.txt`
+**Weeks 49–57 · ~45 sessions (+19 optional ★: 8.13–8.17, frontier topics from Stanford CS336, CS224N and CS231n)** · install first: `pip install -r requirements/phase08_dl.txt`
 
 From a neural network written in pure NumPy to a small GPT trained from scratch — so that when you use large pretrained models in Phase 9, you know exactly what's inside them. Everything runs on a laptop CPU; a GPU just makes it faster.
 

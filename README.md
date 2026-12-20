@@ -73,17 +73,17 @@ The code is just the plan with the English replaced. If you can write the plan, 
 |---|---|---|---|---|
 | 0 | `phase00_setup` | 0 | 4 | Run code in VS Code notebooks and scripts, read tracebacks, use the debugger and git |
 | 1 | `phase01_foundations` | 1–6 | ~31 | Write small functions with conditionals, loops, strings, lists, dicts, sets and comprehensions; raise and catch basic errors |
-| 2 | `phase02_patterns` | 7–11 | ~25 | Recognise the dozen common problem patterns and solve interview-style *Easy* problems unaided |
-| 3 | `phase03_real_programs` | 12–16 | ~24 | Write multi-file programs that read files, handle errors and use the standard library |
-| 4 | `phase04_oop_modern` | 17–22 | ~29 | Write classes, dataclasses, Pydantic models, generators, decorators and context managers |
-| 5 | `phase05_engineering` | 23–25 | ~15 | Structure a project, test it with pytest, and review a coding agent's output critically |
-| 6 | `phase06_data_stack` | 26–30 | ~25 | Use NumPy and pandas fluently, plot with matplotlib, query Snowflake from Python |
-| 7 | `phase07_machine_learning` | 31–42 | ~55 | Build, evaluate, tune and explain classical ML models (incl. GPs); implement the core ones from scratch |
-| 8 | `phase08_deep_learning` | 43–51 | ~45 | Build neural nets from scratch and in PyTorch, including CNNs, sequence models and a mini transformer |
-| 9 | `phase09_ai_agents` | 52–64 | ~65 | Build LLM apps and agents from scratch: tool use, RAG, memory, evals, guardrails, MCP, LangGraph, serving |
-| 10 | `phase10_capstone` | 65–68 | ~20 | Design, build, evaluate and ship an agent project end to end |
+| 2 | `phase02_patterns` | 7–14 | ~39 | Recognise the common problem patterns — including heaps, trees, graphs and dynamic programming — and solve interview-style problems unaided |
+| 3 | `phase03_real_programs` | 15–19 | ~27 | Write multi-file programs that read files, parse text with regular expressions, handle errors and use the standard library |
+| 4 | `phase04_oop_modern` | 20–26 | ~32 | Write classes, dataclasses, Pydantic models, generators, decorators and context managers; use pattern matching, enums, protocols and generics |
+| 5 | `phase05_engineering` | 27–30 | ~22 | Structure, test, lint and ship a project with CI; supervise and review coding agents' work |
+| 6 | `phase06_data_stack` | 31–36 | ~29 | Use NumPy and pandas fluently, plot with matplotlib, query SQL databases (SQLite, Snowflake, DuckDB) and use Polars |
+| 7 | `phase07_machine_learning` | 37–48 | ~61 | Build, evaluate, tune and explain classical ML models (incl. GPs); calibrate them, quantify uncertainty and audit fairness |
+| 8 | `phase08_deep_learning` | 49–57 | ~45 (+19 ★) | Build neural nets from scratch and in PyTorch, including CNNs, sequence models and a mini transformer; optionally, modern LLM architecture, post-training and generative models |
+| 9 | `phase09_ai_agents` | 58–71 | ~71 (+7 ★) | Build LLM apps and agents from scratch: tool use, RAG, memory, context engineering, evals of answers and trajectories, guardrails, MCP, LangGraph, serving |
+| 10 | `phase10_capstone` | 72–75 | ~20 | Design, build, evaluate and ship an agent project end to end |
 
-\*At ~20 minutes a day, 5 days a week: about 16 months in total. At 40 minutes a day (after your SnowPro exam) it's roughly 9–10 months. Track where you are in [`tracking/progress.md`](tracking/progress.md).
+\*At ~20 minutes a day, 5 days a week: about 17–18 months for the core path; the optional ★ modules in Phases 8–9 add about 5 weeks if you take them all. At 40 minutes a day (after your SnowPro exam) the core path takes roughly 9 months. Modules marked ★ are optional frontier topics — skip them on a first pass and come back later. Track where you are in [`tracking/progress.md`](tracking/progress.md).
 
 ## 6. Getting help without losing the learning — the hint ladder
 
