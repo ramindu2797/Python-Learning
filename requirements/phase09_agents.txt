@@ -1,0 +1,11 @@
+# pip install -r requirements/phase09_agents.txt
+anthropic
+openai
+httpx
+pydantic
+python-dotenv
+rank-bm25
+fastapi
+uvicorn[standard]
+mcp
+langgraph

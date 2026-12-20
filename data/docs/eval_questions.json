@@ -1,0 +1,22 @@
+[
+  {"id": "q01", "question": "What is the maximum debt-to-income ratio allowed without special approval?", "doc": "01_credit_policy.md", "answer_contains": ["45%"]},
+  {"id": "q02", "question": "Who has to approve a loan of LKR 3 million?", "doc": "01_credit_policy.md", "answer_contains": ["Senior Credit Officer"]},
+  {"id": "q03", "question": "How old can a borrower be when the loan matures?", "doc": "01_credit_policy.md", "answer_contains": ["70"]},
+  {"id": "q04", "question": "What is the minimum income for a self-employed applicant?", "doc": "01_credit_policy.md", "answer_contains": ["100,000"]},
+  {"id": "q05", "question": "What share of a car's value can a vehicle loan cover?", "doc": "02_loan_products.md", "answer_contains": ["80%"]},
+  {"id": "q06", "question": "How long must a business have been trading to get an SME loan?", "doc": "02_loan_products.md", "answer_contains": ["two years"]},
+  {"id": "q07", "question": "Is there a grace period on education loans?", "doc": "02_loan_products.md", "answer_contains": ["six months"]},
+  {"id": "q08", "question": "How much does it cost to settle a loan early in the first year?", "doc": "03_fees_and_charges.md", "answer_contains": ["3%"]},
+  {"id": "q09", "question": "What is the fee for missing an instalment?", "doc": "03_fees_and_charges.md", "answer_contains": ["1,500"]},
+  {"id": "q10", "question": "What is the minimum processing fee?", "doc": "03_fees_and_charges.md", "answer_contains": ["2,500"]},
+  {"id": "q11", "question": "I lost my job - can I pause my loan repayments, and for how long?", "doc": "04_hardship_and_restructuring.md", "answer_contains": ["three months"]},
+  {"id": "q12", "question": "By how much can the term be extended when a loan is restructured?", "doc": "04_hardship_and_restructuring.md", "answer_contains": ["24 months"]},
+  {"id": "q13", "question": "How recent must my proof of address be?", "doc": "05_kyc_requirements.md", "answer_contains": ["three months"]},
+  {"id": "q14", "question": "Above what cash amount is enhanced due diligence needed?", "doc": "05_kyc_requirements.md", "answer_contains": ["1,000,000"]},
+  {"id": "q15", "question": "How quickly will you acknowledge my complaint?", "doc": "06_complaints_process.md", "answer_contains": ["two working days"]},
+  {"id": "q16", "question": "When can I take my complaint to the ombudsman?", "doc": "06_complaints_process.md", "answer_contains": ["30 days"]},
+  {"id": "q17", "question": "How long do you keep data about declined applications?", "doc": "07_data_retention_privacy.md", "answer_contains": ["2 years"]},
+  {"id": "q18", "question": "How long do you take to answer a request for a copy of my personal data?", "doc": "07_data_retention_privacy.md", "answer_contains": ["21 days"]},
+  {"id": "q19", "question": "At how many days past due is an account treated as non-performing?", "doc": "08_collections_policy.md", "answer_contains": ["90"]},
+  {"id": "q20", "question": "Can a collector call me at 9 pm?", "doc": "08_collections_policy.md", "answer_contains": ["7:00 pm"]}
+]

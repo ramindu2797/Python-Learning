@@ -1,0 +1,3001 @@
+area_sqft,bedrooms,bathrooms,building_age,km_to_centre,district,property_type,parking_slots,price_lkr
+1098.0,3,3,28,7.8,Maharagama,house,2,34700000.0
+571.0,1,1,11,20.4,Kelaniya,annex,0,8100000.0
+672.0,1,1,39,2.2,Colombo 03,apartment,2,50200000.0
+592.0,1,1,26,5.8,Colombo 03,annex,2,22800000.0
+1545.0,3,2,30,7.1,Dehiwala,apartment,2,57600000.0
+867.0,2,2,15,7.9,Kottawa,house,0,21800000.0
+1132.0,2,2,10,5.1,Colombo 05,apartment,0,63000000.0
+1838.0,4,3,6,4.8,Maharagama,house,1,62000000.0
+742.0,1,1,12,10.2,Maharagama,apartment,0,22000000.0
+972.0,1,1,28,5.1,Kottawa,annex,2,18800000.0
+1111.0,2,1,10,12.0,Colombo 05,annex,0,37500000.0
+651.0,2,1,41,3.1,Colombo 03,house,2,39400000.0
+1438.0,4,3,33,0.4,Colombo 05,apartment,2,80000000.0
+1648.0,5,4,4,8.9,Colombo 03,apartment,0,104300000.0
+1374.0,3,3,39,4.1,Battaramulla,house,0,45500000.0
+1381.0,3,3,44,9.5,Battaramulla,apartment,2,59700000.0
+1121.0,2,1,40,5.5,Nugegoda,house,1,32800000.0
+1229.0,3,3,34,2.7,Kelaniya,house,2,30800000.0
+1654.0,3,3,9,8.1,Nugegoda,apartment,2,76100000.0
+1589.0,3,2,18,6.1,Maharagama,apartment,0,47100000.0
+1254.0,2,2,38,2.4,Nugegoda,apartment,1,48500000.0
+805.0,2,1,33,11.2,Colombo 03,house,0,35500000.0
+437.0,1,1,3,8.2,Battaramulla,apartment,2,17300000.0
+1740.0,3,3,44,12.2,Colombo 03,house,1,78300000.0
+1960.0,4,3,17,2.1,Kelaniya,apartment,0,54300000.0
+885.0,2,1,20,1.1,Colombo 05,annex,1,47500000.0
+1626.0,3,3,10,6.1,Colombo 05,annex,2,62400000.0
+513.0,1,1,8,27.7,Nugegoda,house,0,11700000.0
+1399.0,3,2,27,8.6,Dehiwala,house,1,42600000.0
+1256.0,3,3,5,4.1,Kelaniya,annex,2,29700000.0
+870.0,2,2,17,3.6,Kelaniya,house,2,28500000.0
+2176.0,5,4,40,18.2,Colombo 03,house,0,67400000.0
+998.0,1,1,9,10.5,Nugegoda,house,2,40900000.0
+1516.0,2,1,40,9.3,Kottawa,house,0,31700000.0
+2104.0,3,2,30,9.0,Kelaniya,apartment,2,48600000.0
+1050.0,2,1,30,1.3,Kelaniya,house,2,33700000.0
+1491.0,4,3,9,6.2,Colombo 03,apartment,0,90800000.0
+1078.0,2,1,40,7.7,Kottawa,house,0,21300000.0
+1227.0,2,1,28,18.2,Kottawa,apartment,2,24100000.0
+779.0,1,1,42,1.2,Dehiwala,annex,2,17600000.0
+1148.0,2,2,35,34.4,Colombo 05,apartment,1,25700000.0
+1164.0,3,2,30,9.2,Kottawa,house,2,35700000.0
+1141.0,2,2,18,1.2,Colombo 05,house,0,53400000.0
+1643.0,3,2,0,13.7,Maharagama,apartment,1,59000000.0
+1208.0,2,2,16,16.1,Maharagama,house,0,28500000.0
+764.0,2,1,14,2.5,Kottawa,house,2,28800000.0
+1323.0,3,3,1,3.8,Kottawa,apartment,0,50700000.0
+891.0,1,1,9,16.7,Kottawa,house,1,16600000.0
+1168.0,2,2,33,22.5,Kelaniya,apartment,1,20000000.0
+1147.0,3,3,25,7.3,Battaramulla,apartment,0,52100000.0
+1405.0,4,3,28,13.1,Kelaniya,apartment,2,35600000.0
+1174.0,2,2,27,5.5,Battaramulla,annex,1,29000000.0
+1353.0,3,2,12,5.5,Battaramulla,house,2,56300000.0
+1154.0,3,2,42,3.7,Colombo 05,house,2,74000000.0
+2452.0,6,5,4,3.7,Kelaniya,apartment,0,85000000.0
+974.0,1,1,42,13.5,Battaramulla,annex,1,19800000.0
+909.0,3,3,32,10.6,Dehiwala,apartment,0,32400000.0
+1362.0,4,4,2,3.9,Kelaniya,apartment,2,44300000.0
+944.0,1,1,22,11.1,Battaramulla,house,2,42300000.0
+1451.0,4,4,33,6.8,Maharagama,apartment,0,33100000.0
+718.0,1,1,16,6.2,Kelaniya,house,2,25200000.0
+1163.0,3,2,20,10.0,Colombo 03,apartment,0,74400000.0
+1295.0,3,3,19,3.3,Maharagama,apartment,0,51000000.0
+747.0,1,1,39,16.4,Colombo 05,house,1,24800000.0
+1263.0,4,3,31,3.7,Kelaniya,house,0,30800000.0
+555.0,1,1,0,9.2,Colombo 05,house,0,36000000.0
+1115.0,3,3,25,2.1,Kottawa,house,2,45500000.0
+1669.0,4,4,21,8.6,Dehiwala,house,2,62800000.0
+816.0,2,2,23,13.6,Colombo 03,house,1,48500000.0
+1076.0,3,2,15,10.7,Maharagama,house,0,30900000.0
+821.0,2,1,10,7.1,Maharagama,house,0,23900000.0
+1404.0,5,4,22,4.6,Colombo 03,house,2,116700000.0
+1462.0,3,2,35,1.6,Kelaniya,house,1,40000000.0
+1330.0,3,3,33,2.1,Colombo 03,house,1,91100000.0
+1433.0,4,4,19,5.1,Nugegoda,house,1,59700000.0
+871.0,2,1,32,4.6,Maharagama,apartment,0,29200000.0
+1064.0,2,1,30,13.0,Kottawa,house,0,20100000.0
+734.0,1,1,10,24.7,Dehiwala,apartment,2,22000000.0
+800.0,1,1,38,1.2,Dehiwala,house,1,26900000.0
+1030.0,3,3,6,13.0,Nugegoda,house,2,48300000.0
+1668.0,3,3,37,7.5,Maharagama,apartment,1,51100000.0
+814.0,1,1,24,3.7,Maharagama,apartment,1,28800000.0
+1230.0,3,3,30,9.8,Kottawa,apartment,2,33900000.0
+811.0,3,3,34,19.4,Maharagama,house,2,18600000.0
+724.0,1,1,16,4.5,Colombo 05,apartment,0,40100000.0
+1782.0,5,5,44,15.2,Colombo 03,house,0,62000000.0
+1640.0,3,3,4,16.0,Kelaniya,annex,0,25300000.0
+837.0,1,1,0,14.8,Maharagama,apartment,2,30400000.0
+979.0,1,1,33,14.0,Maharagama,house,1,22300000.0
+1169.0,3,2,13,11.9,Maharagama,house,2,30000000.0
+774.0,1,1,4,2.6,Kelaniya,house,2,27800000.0
+1313.0,3,3,37,10.3,Nugegoda,annex,0,34100000.0
+628.0,1,1,4,1.1,Colombo 03,house,2,51000000.0
+914.0,1,1,23,2.0,Kottawa,apartment,1,23600000.0
+971.0,3,2,6,8.8,Dehiwala,house,2,35300000.0
+1287.0,2,2,4,5.8,Colombo 03,house,1,84500000.0
+1704.0,5,5,25,1.1,Nugegoda,apartment,2,84300000.0
+759.0,2,2,9,6.9,Kottawa,apartment,2,25700000.0
+1041.0,2,1,11,8.8,Colombo 03,apartment,1,78100000.0
+1336.0,3,2,16,7.4,Battaramulla,house,0,51900000.0
+1060.0,1,1,11,12.2,Colombo 03,house,1,54200000.0
+1017.0,3,2,44,11.6,Kottawa,house,2,16600000.0
+1445.0,3,3,17,2.2,Colombo 03,house,0,100500000.0
+567.0,2,1,25,1.6,Kottawa,apartment,2,15000000.0
+1007.0,2,1,39,6.8,Battaramulla,house,1,43600000.0
+1109.0,2,1,18,10.1,Maharagama,apartment,1,40000000.0
+1077.0,2,1,43,7.8,Kelaniya,apartment,2,33100000.0
+825.0,1,1,31,6.1,Battaramulla,house,0,29400000.0
+1483.0,4,3,27,17.7,Kottawa,apartment,0,29700000.0
+1204.0,2,1,14,1.2,Battaramulla,apartment,0,53300000.0
+339.0,1,1,6,1.5,Kelaniya,apartment,2,14700000.0
+1346.0,2,2,14,6.7,Dehiwala,house,2,44800000.0
+1032.0,2,1,23,1.5,Nugegoda,house,1,43600000.0
+1482.0,2,1,5,3.8,Maharagama,annex,0,32500000.0
+1739.0,4,4,33,11.8,Battaramulla,house,1,67500000.0
+1121.0,2,2,24,16.4,Nugegoda,apartment,1,38400000.0
+835.0,2,2,33,7.5,Maharagama,annex,0,16000000.0
+1502.0,4,3,36,5.8,Colombo 05,annex,1,47900000.0
+1835.0,5,5,43,18.7,Battaramulla,annex,0,34100000.0
+1228.0,3,3,22,6.9,Colombo 03,apartment,1,98100000.0
+1075.0,2,1,26,2.1,Kottawa,house,1,36200000.0
+1525.0,2,1,44,5.4,Nugegoda,house,1,70000000.0
+812.0,1,1,11,1.9,Dehiwala,annex,1,22500000.0
+1135.0,3,3,28,4.4,Nugegoda,house,0,39600000.0
+939.0,3,2,4,8.5,Maharagama,house,1,33700000.0
+1339.0,4,4,24,1.3,Colombo 05,apartment,2,88700000.0
+1020.0,4,4,44,17.9,Maharagama,house,0,19900000.0
+1032.0,2,1,22,11.6,Kottawa,house,1,19500000.0
+1338.0,3,3,42,5.1,Kelaniya,house,0,34700000.0
+1779.0,4,3,3,9.8,Maharagama,house,2,55500000.0
+1372.0,2,1,3,6.5,Kelaniya,annex,2,32500000.0
+1461.0,3,3,44,12.4,Maharagama,apartment,2,36500000.0
+1583.0,3,2,1,7.2,Maharagama,house,1,47800000.0
+986.0,1,1,38,1.1,Maharagama,house,2,39100000.0
+1179.0,4,3,18,5.5,Dehiwala,house,0,47600000.0
+1056.0,2,2,6,17.7,Colombo 05,house,1,45600000.0
+1101.0,2,1,25,10.8,Colombo 03,house,0,50600000.0
+967.0,1,1,44,4.4,Maharagama,apartment,2,33000000.0
+1037.0,2,2,37,8.6,Nugegoda,house,1,36100000.0
+995.0,4,4,7,2.9,Maharagama,house,1,33000000.0
+849.0,2,2,13,4.7,Kottawa,apartment,1,28300000.0
+464.0,2,1,3,9.7,Colombo 05,apartment,1,27100000.0
+1110.0,2,1,4,15.4,Battaramulla,apartment,0,44800000.0
+1890.0,5,5,21,2.3,Battaramulla,house,2,94200000.0
+1317.0,2,2,24,6.5,Kelaniya,house,2,34100000.0
+1041.0,2,1,10,16.4,Nugegoda,house,2,37300000.0
+689.0,2,2,12,6.3,Battaramulla,house,0,34100000.0
+809.0,3,2,3,1.4,Colombo 03,house,2,71800000.0
+579.0,1,1,35,17.2,Nugegoda,house,1,15600000.0
+1262.0,3,3,11,10.8,Battaramulla,apartment,1,54400000.0
+828.0,1,1,21,0.9,Nugegoda,apartment,1,49100000.0
+1620.0,3,3,16,11.3,Kelaniya,house,2,50900000.0
+485.0,3,3,8,4.3,Maharagama,house,0,14600000.0
+907.0,2,1,24,10.6,Maharagama,apartment,1,28900000.0
+1550.0,3,2,32,11.5,Battaramulla,house,0,47800000.0
+692.0,2,1,41,3.2,Nugegoda,apartment,2,24800000.0
+689.0,1,1,6,9.5,Colombo 05,house,1,40400000.0
+886.0,2,1,22,5.1,Kottawa,apartment,2,28900000.0
+730.0,2,1,23,1.3,Dehiwala,house,0,27400000.0
+937.0,2,2,44,5.5,Kottawa,apartment,1,22400000.0
+490.0,2,1,19,11.0,Kottawa,apartment,0,14000000.0
+1635.0,3,2,26,12.7,Nugegoda,house,0,48200000.0
+1425.0,3,2,38,6.3,Kottawa,house,0,29400000.0
+890.0,3,2,38,2.6,Dehiwala,house,0,27100000.0
+564.0,2,2,38,2.8,Colombo 05,house,1,30400000.0
+787.0,1,1,23,7.0,Colombo 03,apartment,1,43700000.0
+1392.0,3,2,17,5.9,Kelaniya,house,1,33600000.0
+1410.0,3,3,13,1.8,Battaramulla,house,1,66000000.0
+861.0,1,1,39,10.5,Kottawa,house,1,16400000.0
+1258.0,3,3,44,5.3,Colombo 03,apartment,2,65300000.0
+628.0,2,1,3,6.6,Maharagama,house,0,18300000.0
+1040.0,2,2,30,1.6,Maharagama,apartment,0,29400000.0
+683.0,2,2,22,11.6,Kottawa,apartment,1,17400000.0
+1218.0,3,2,42,15.9,Nugegoda,house,0,26400000.0
+919.0,1,1,18,10.8,Battaramulla,apartment,2,33600000.0
+976.0,2,2,28,2.4,Colombo 03,house,2,64700000.0
+1067.0,1,1,12,7.7,Maharagama,apartment,2,37600000.0
+573.0,1,1,0,1.7,Kottawa,apartment,0,20500000.0
+1082.0,2,2,14,5.4,Maharagama,house,1,45300000.0
+1605.0,5,4,32,6.5,Dehiwala,apartment,2,58500000.0
+1118.0,3,2,11,0.5,Colombo 03,apartment,0,63300000.0
+1567.0,5,4,44,12.2,Kottawa,house,2,34200000.0
+944.0,2,2,15,6.5,Kottawa,house,2,22700000.0
+1185.0,2,2,27,2.2,Nugegoda,annex,0,36100000.0
+1235.0,3,2,6,6.7,Nugegoda,house,1,47200000.0
+1361.0,3,3,29,8.3,Kelaniya,house,1,34000000.0
+1515.0,4,3,0,19.4,Battaramulla,apartment,0,51500000.0
+671.0,2,2,9,10.6,Kottawa,house,0,15400000.0
+834.0,2,2,15,10.4,Dehiwala,house,2,24600000.0
+1299.0,3,3,37,4.5,Dehiwala,apartment,0,44800000.0
+1246.0,3,3,31,13.4,Battaramulla,house,0,33100000.0
+1086.0,2,2,0,9.9,Kottawa,apartment,1,33900000.0
+2740.0,6,5,41,10.4,Dehiwala,house,1,102100000.0
+1133.0,2,2,34,10.7,Kottawa,apartment,0,25200000.0
+1214.0,3,2,10,6.7,Colombo 03,apartment,1,107900000.0
+683.0,2,2,12,1.2,Nugegoda,house,2,26900000.0
+1525.0,5,4,41,1.8,Nugegoda,apartment,1,64700000.0
+1132.0,3,2,10,4.4,Kelaniya,house,2,35000000.0
+1121.0,2,2,28,14.2,Dehiwala,house,1,30000000.0
+2131.0,5,4,36,2.1,Battaramulla,apartment,2,77200000.0
+1034.0,1,1,44,9.1,Colombo 05,house,1,44600000.0
+1620.0,3,3,15,0.9,Dehiwala,house,1,79900000.0
+1612.0,3,2,17,6.0,Kelaniya,apartment,0,49400000.0
+1025.0,2,2,17,6.7,Colombo 05,annex,1,31400000.0
+663.0,2,1,41,6.4,Colombo 03,apartment,2,35900000.0
+877.0,3,3,17,8.6,Dehiwala,annex,2,21900000.0
+1616.0,4,4,25,4.8,Battaramulla,annex,2,55300000.0
+956.0,2,1,28,13.7,Dehiwala,house,0,23400000.0
+708.0,1,1,15,1.7,Dehiwala,apartment,1,36900000.0
+1152.0,3,3,40,3.6,Nugegoda,house,2,50600000.0
+752.0,2,2,30,1.5,Colombo 05,house,1,41000000.0
+791.0,1,1,37,8.1,Colombo 03,house,0,41200000.0
+769.0,1,1,24,9.0,Colombo 05,apartment,1,39300000.0
+1544.0,3,2,30,5.6,Colombo 05,house,1,65400000.0
+1701.0,2,1,7,5.0,Nugegoda,house,1,75700000.0
+680.0,2,1,34,11.9,Nugegoda,house,0,18100000.0
+1178.0,2,2,33,4.2,Kottawa,house,2,34400000.0
+1309.0,2,1,4,18.4,Kottawa,house,1,31400000.0
+859.0,2,2,41,2.4,Dehiwala,house,0,29500000.0
+826.0,1,1,43,5.5,Kelaniya,house,2,19400000.0
+1947.0,4,3,5,18.4,Kelaniya,house,0,45500000.0
+704.0,2,2,13,8.2,Colombo 03,apartment,2,45900000.0
+1352.0,3,3,6,2.0,Kelaniya,apartment,2,38300000.0
+1280.0,4,3,5,15.3,Colombo 03,house,0,59800000.0
+2530.0,6,5,9,1.0,Colombo 05,apartment,1,169700000.0
+1626.0,4,4,41,4.5,Nugegoda,house,2,51800000.0
+632.0,1,1,37,8.3,Kelaniya,house,2,17900000.0
+712.0,2,2,11,1.3,Colombo 03,apartment,0,46900000.0
+859.0,1,1,5,17.1,Kottawa,apartment,0,20900000.0
+1125.0,2,2,6,5.8,Colombo 05,house,2,68100000.0
+594.0,1,1,5,19.0,Nugegoda,house,1,16300000.0
+1238.0,3,2,44,4.0,Colombo 03,house,2,70700000.0
+1199.0,2,2,30,2.6,Kottawa,house,2,29100000.0
+939.0,1,1,0,10.7,Nugegoda,house,1,37800000.0
+1646.0,3,2,2,3.8,Kottawa,annex,0,34800000.0
+1343.0,2,2,31,6.9,Maharagama,house,2,31700000.0
+1661.0,4,4,42,3.9,Colombo 03,house,1,74200000.0
+2738.0,5,5,17,17.8,Nugegoda,apartment,2,112000000.0
+797.0,3,3,4,7.5,Colombo 05,annex,2,34200000.0
+1313.0,2,1,36,5.2,Maharagama,apartment,1,38100000.0
+895.0,1,1,42,13.2,Battaramulla,house,2,26100000.0
+1406.0,2,1,2,5.7,Kelaniya,annex,2,30600000.0
+952.0,2,2,36,4.0,Nugegoda,house,1,39500000.0
+965.0,1,1,14,8.3,Kottawa,apartment,1,26100000.0
+759.0,2,1,15,2.6,Maharagama,house,2,23300000.0
+1316.0,3,3,10,3.7,Colombo 05,house,2,76800000.0
+1996.0,4,3,18,3.1,Kottawa,house,2,54000000.0
+763.0,2,1,5,5.9,Dehiwala,annex,0,21000000.0
+538.0,1,1,5,4.1,Battaramulla,house,0,29000000.0
+1395.0,4,3,26,11.9,Maharagama,apartment,0,32200000.0
+1723.0,4,3,40,14.8,Kelaniya,apartment,2,33400000.0
+2710.0,5,5,14,8.1,Maharagama,house,2,93800000.0
+1051.0,3,2,39,0.9,Nugegoda,house,0,35500000.0
+1049.0,3,3,17,5.0,Kelaniya,apartment,0,37000000.0
+1356.0,3,2,19,3.8,Nugegoda,house,2,66600000.0
+809.0,2,1,29,29.9,Maharagama,house,2,14800000.0
+854.0,2,1,36,12.6,Maharagama,apartment,0,24700000.0
+1507.0,4,4,3,0.9,Maharagama,house,2,69200000.0
+680.0,2,1,5,10.1,Battaramulla,house,0,24800000.0
+771.0,2,1,35,4.0,Colombo 03,house,2,63100000.0
+654.0,1,1,18,11.7,Kelaniya,apartment,2,15700000.0
+850.0,1,1,17,9.7,Nugegoda,annex,1,21900000.0
+971.0,3,3,35,6.7,Kottawa,house,1,21800000.0
+1000.0,2,1,11,4.5,Colombo 03,house,1,83600000.0
+1014.0,3,3,35,5.5,Kelaniya,house,1,27900000.0
+1431.0,2,2,36,4.4,Nugegoda,house,0,55100000.0
+1033.0,2,1,42,8.1,Battaramulla,house,1,37100000.0
+826.0,2,2,10,10.5,Dehiwala,house,2,28400000.0
+724.0,1,1,26,1.5,Dehiwala,annex,0,18100000.0
+962.0,1,1,28,9.9,Kottawa,annex,0,18500000.0
+2149.0,5,4,19,7.4,Colombo 03,apartment,1,172400000.0
+1201.0,4,4,8,3.7,Colombo 03,house,1,85000000.0
+1993.0,5,5,16,17.0,Dehiwala,annex,2,39300000.0
+530.0,1,1,25,3.3,Maharagama,house,0,17100000.0
+788.0,2,1,22,5.9,Kottawa,house,1,24100000.0
+579.0,1,1,18,8.0,Battaramulla,apartment,1,26700000.0
+1047.0,3,3,25,6.7,Kottawa,house,0,23800000.0
+1289.0,3,3,38,0.9,Dehiwala,apartment,0,51800000.0
+1517.0,3,2,31,27.9,Colombo 03,house,0,49600000.0
+1420.0,4,3,17,27.6,Dehiwala,apartment,0,41300000.0
+1532.0,3,2,32,15.0,Colombo 03,apartment,2,71800000.0
+1012.0,2,2,30,8.4,Kottawa,house,2,24800000.0
+901.0,2,1,13,2.9,Dehiwala,house,2,44300000.0
+791.0,2,1,44,14.2,Battaramulla,house,1,19700000.0
+1892.0,4,3,5,8.6,Kelaniya,house,0,49600000.0
+1441.0,4,4,0,6.2,Battaramulla,apartment,1,82300000.0
+957.0,3,3,23,9.3,Kottawa,house,0,22900000.0
+1117.0,3,2,4,4.3,Kelaniya,house,1,39300000.0
+1569.0,2,2,29,5.9,Battaramulla,house,0,68400000.0
+858.0,2,1,25,20.8,Nugegoda,house,2,23300000.0
+1204.0,2,2,13,8.1,Colombo 03,house,1,93700000.0
+1026.0,2,1,11,5.3,Dehiwala,house,1,50900000.0
+1711.0,5,4,40,13.0,Dehiwala,annex,2,33900000.0
+984.0,1,1,0,3.7,Maharagama,apartment,0,42600000.0
+1398.0,3,2,19,13.3,Maharagama,apartment,0,40300000.0
+776.0,1,1,42,8.5,Maharagama,apartment,1,17800000.0
+746.0,2,2,34,3.9,Nugegoda,house,1,34100000.0
+714.0,2,1,12,4.5,Colombo 03,house,1,43800000.0
+1545.0,3,2,23,3.8,Nugegoda,house,1,70600000.0
+1375.0,3,2,44,9.4,Dehiwala,house,0,38400000.0
+1749.0,4,4,8,6.1,Dehiwala,annex,1,43600000.0
+1369.0,4,3,9,2.4,Dehiwala,apartment,1,76700000.0
+1148.0,3,2,5,1.7,Maharagama,apartment,0,50700000.0
+996.0,3,3,41,20.2,Nugegoda,house,1,21800000.0
+1571.0,4,3,38,9.9,Kelaniya,house,0,29200000.0
+1365.0,3,2,0,1.7,Colombo 03,house,1,110100000.0
+829.0,1,1,43,17.7,Nugegoda,house,0,20500000.0
+900.0,2,1,27,1.4,Battaramulla,house,1,43300000.0
+1162.0,3,3,28,1.9,Colombo 03,apartment,1,64400000.0
+1103.0,2,1,33,2.9,Battaramulla,house,2,54800000.0
+1448.0,2,2,16,2.8,Nugegoda,house,1,62400000.0
+1390.0,4,3,31,19.3,Kelaniya,annex,0,18700000.0
+839.0,3,3,32,14.9,Kelaniya,annex,2,12400000.0
+751.0,2,1,35,2.6,Kelaniya,apartment,1,25000000.0
+616.0,1,1,5,6.8,Kottawa,apartment,1,16500000.0
+1096.0,3,3,38,4.1,Colombo 05,annex,1,31900000.0
+2065.0,5,4,20,1.5,Maharagama,annex,0,52300000.0
+1020.0,3,2,15,3.3,Kelaniya,house,0,35600000.0
+1089.0,3,3,12,3.3,Kelaniya,house,1,36300000.0
+1200.0,3,3,27,5.6,Dehiwala,apartment,0,41300000.0
+1103.0,4,3,35,4.5,Battaramulla,house,0,47600000.0
+716.0,2,1,32,7.4,Colombo 05,apartment,1,37300000.0
+862.0,2,2,20,14.2,Colombo 03,annex,0,28500000.0
+1005.0,3,3,38,3.7,Kottawa,house,1,26100000.0
+1903.0,4,4,42,28.5,Colombo 05,house,1,48700000.0
+1671.0,4,4,1,17.9,Kelaniya,house,1,35100000.0
+735.0,1,1,27,1.1,Battaramulla,house,2,35600000.0
+1752.0,4,3,1,22.0,Colombo 05,house,0,60500000.0
+2019.0,4,4,27,3.9,Kottawa,house,2,61200000.0
+1281.0,3,3,44,1.1,Colombo 05,house,0,61300000.0
+888.0,2,2,43,14.4,Dehiwala,annex,2,16700000.0
+1123.0,3,2,5,6.2,Colombo 03,house,1,85700000.0
+1900.0,5,5,14,5.3,Kelaniya,annex,2,36100000.0
+738.0,1,1,11,3.6,Kottawa,apartment,2,24500000.0
+949.0,2,1,9,18.6,Dehiwala,annex,2,22900000.0
+1263.0,3,2,12,6.2,Maharagama,apartment,1,44200000.0
+970.0,2,1,13,3.6,Dehiwala,apartment,2,29900000.0
+608.0,1,1,18,3.1,Kelaniya,house,2,19700000.0
+732.0,2,2,32,7.9,Battaramulla,house,1,28800000.0
+679.0,2,1,33,5.9,Dehiwala,house,1,25100000.0
+939.0,3,3,20,5.4,Kelaniya,house,0,27400000.0
+2060.0,5,4,42,8.7,Nugegoda,house,1,61900000.0
+1781.0,4,4,7,14.4,Colombo 03,house,0,86300000.0
+1111.0,4,3,24,2.5,Colombo 03,apartment,1,87100000.0
+1376.0,3,3,40,2.7,Dehiwala,house,2,51100000.0
+1166.0,2,1,25,2.8,Maharagama,apartment,1,40500000.0
+1025.0,3,3,26,12.0,Colombo 05,house,1,42500000.0
+1111.0,2,1,17,2.8,Kottawa,apartment,0,34900000.0
+980.0,2,2,32,18.2,Nugegoda,house,2,28200000.0
+703.0,1,1,26,5.4,Battaramulla,apartment,2,30000000.0
+1108.0,2,2,43,3.7,Colombo 03,house,2,64700000.0
+829.0,1,1,1,9.8,Battaramulla,house,2,30500000.0
+915.0,2,2,2,6.5,Nugegoda,apartment,1,47600000.0
+1288.0,2,1,24,7.0,Dehiwala,house,2,49900000.0
+628.0,3,3,31,0.7,Nugegoda,apartment,2,30700000.0
+743.0,3,3,41,2.6,Maharagama,house,2,21800000.0
+1093.0,2,2,38,6.4,Dehiwala,apartment,1,47600000.0
+724.0,1,1,35,51.8,Maharagama,annex,0,4100000.0
+875.0,1,1,10,5.4,Colombo 05,annex,0,28200000.0
+1479.0,3,3,17,6.9,Colombo 05,apartment,0,78300000.0
+994.0,2,1,0,13.7,Battaramulla,house,2,34500000.0
+842.0,2,2,35,10.2,Colombo 05,house,0,24200000.0
+1443.0,3,2,7,6.6,Kottawa,house,0,49000000.0
+597.0,1,1,11,5.1,Colombo 05,apartment,1,35000000.0
+658.0,2,1,25,2.2,Maharagama,house,0,24100000.0
+677.0,1,1,32,18.0,Maharagama,house,2,15700000.0
+864.0,2,1,34,6.1,Kottawa,apartment,1,26100000.0
+632.0,3,2,11,10.6,Battaramulla,apartment,1,24400000.0
+2088.0,6,5,28,4.7,Colombo 05,house,1,138700000.0
+441.0,2,2,33,10.3,Colombo 05,apartment,1,18500000.0
+1267.0,3,2,29,24.9,Colombo 03,house,0,45800000.0
+949.0,2,2,10,8.9,Kelaniya,house,2,26100000.0
+1119.0,3,3,39,4.2,Kelaniya,apartment,2,37500000.0
+897.0,2,2,15,8.4,Colombo 03,annex,2,42500000.0
+1010.0,1,1,17,3.4,Nugegoda,annex,0,23200000.0
+773.0,1,1,12,13.7,Kottawa,house,1,17200000.0
+1658.0,3,3,44,11.8,Colombo 05,apartment,1,82000000.0
+691.0,1,1,39,8.2,Nugegoda,house,0,19800000.0
+1036.0,3,2,30,7.8,Kottawa,apartment,0,24800000.0
+2528.0,6,5,36,3.0,Colombo 03,house,1,151900000.0
+1442.0,3,3,41,5.6,Battaramulla,apartment,0,51900000.0
+711.0,1,1,32,2.8,Battaramulla,apartment,2,38700000.0
+1712.0,3,2,4,15.3,Colombo 03,apartment,2,100000000.0
+1223.0,4,4,10,7.5,Colombo 03,apartment,0,84200000.0
+935.0,3,2,24,1.5,Colombo 03,house,1,70400000.0
+1449.0,3,3,23,24.9,Dehiwala,apartment,1,38400000.0
+1741.0,5,5,11,5.2,Nugegoda,apartment,0,87700000.0
+847.0,2,2,36,9.2,Colombo 03,house,2,43500000.0
+932.0,2,2,31,7.6,Maharagama,house,0,23600000.0
+919.0,2,1,26,2.5,Battaramulla,house,0,39000000.0
+1333.0,3,2,26,25.4,Kelaniya,apartment,2,24900000.0
+1493.0,3,3,11,14.8,Kottawa,apartment,0,35900000.0
+1370.0,4,3,3,10.8,Kottawa,annex,0,24300000.0
+781.0,2,2,10,5.5,Colombo 05,apartment,2,53200000.0
+2125.0,5,4,7,3.3,Colombo 03,apartment,0,168000000.0
+821.0,3,3,31,7.1,Kottawa,annex,2,15200000.0
+1203.0,3,2,13,23.0,Dehiwala,apartment,1,33100000.0
+1030.0,2,2,30,2.3,Battaramulla,house,2,49200000.0
+758.0,1,1,37,7.9,Kottawa,apartment,0,17200000.0
+1194.0,2,1,2,5.3,Maharagama,house,2,58300000.0
+1126.0,3,3,38,6.6,Maharagama,apartment,0,37400000.0
+1402.0,3,3,6,2.3,Dehiwala,apartment,0,84100000.0
+1082.0,2,1,31,5.4,Kelaniya,house,0,27400000.0
+1190.0,1,1,12,0.5,Maharagama,house,0,39100000.0
+2065.0,5,5,21,8.5,Dehiwala,apartment,1,58500000.0
+1028.0,2,1,20,0.6,Maharagama,house,1,32700000.0
+617.0,3,2,22,4.3,Kelaniya,house,2,18800000.0
+1519.0,3,3,2,21.9,Nugegoda,house,0,52000000.0
+1485.0,3,2,7,12.9,Dehiwala,house,2,50100000.0
+671.0,1,1,19,1.3,Battaramulla,apartment,2,34100000.0
+714.0,1,1,13,14.1,Colombo 03,house,0,40100000.0
+919.0,1,1,37,8.8,Maharagama,apartment,0,19800000.0
+793.0,2,1,40,3.1,Kottawa,apartment,0,22600000.0
+969.0,3,2,39,2.2,Kottawa,house,2,29300000.0
+987.0,2,1,41,7.0,Kottawa,house,2,27700000.0
+1060.0,2,1,12,10.9,Kottawa,apartment,2,30700000.0
+1711.0,4,4,9,3.8,Kottawa,apartment,1,56800000.0
+2283.0,5,4,34,6.8,Nugegoda,apartment,2,97100000.0
+707.0,1,1,44,15.1,Kottawa,house,2,14400000.0
+1139.0,4,3,33,7.2,Dehiwala,house,2,45100000.0
+1609.0,4,3,4,5.7,Nugegoda,apartment,2,82300000.0
+1690.0,4,3,31,9.0,Kottawa,house,0,34700000.0
+660.0,1,1,21,5.3,Kelaniya,house,2,17600000.0
+1097.0,3,3,37,1.4,Colombo 05,house,1,60500000.0
+1512.0,4,3,11,6.9,Dehiwala,apartment,2,71700000.0
+818.0,2,1,38,2.9,Maharagama,house,1,22500000.0
+882.0,4,4,20,2.6,Nugegoda,apartment,1,41600000.0
+1520.0,3,3,27,4.5,Nugegoda,house,1,79400000.0
+930.0,1,1,17,4.1,Colombo 03,house,0,71300000.0
+1356.0,2,1,32,5.9,Nugegoda,house,0,60800000.0
+1993.0,4,4,37,4.7,Battaramulla,house,2,86200000.0
+1185.0,3,2,0,6.4,Kelaniya,annex,2,32800000.0
+973.0,2,2,5,10.2,Kelaniya,apartment,2,28700000.0
+1382.0,2,2,6,3.0,Colombo 05,apartment,2,113300000.0
+1277.0,2,2,26,3.0,Colombo 03,annex,1,61500000.0
+923.0,2,2,3,14.5,Dehiwala,apartment,2,41300000.0
+1135.0,3,2,0,6.6,Dehiwala,apartment,2,55900000.0
+1445.0,1,1,13,7.8,Maharagama,annex,1,27900000.0
+1205.0,2,2,32,5.4,Kottawa,apartment,0,29500000.0
+806.0,2,2,10,3.5,Dehiwala,house,0,40600000.0
+1461.0,3,2,33,3.7,Colombo 05,house,2,69500000.0
+1022.0,3,3,40,10.0,Battaramulla,apartment,1,37900000.0
+983.0,2,1,22,18.5,Colombo 03,apartment,1,47700000.0
+621.0,1,1,12,2.6,Maharagama,house,0,24600000.0
+1764.0,4,4,28,8.4,Maharagama,house,1,41400000.0
+1329.0,3,3,4,11.0,Nugegoda,apartment,2,54900000.0
+958.0,2,2,23,11.0,Dehiwala,annex,2,19100000.0
+1369.0,2,2,17,7.2,Kottawa,apartment,1,36800000.0
+1623.0,4,3,0,7.8,Maharagama,apartment,1,67200000.0
+1496.0,3,2,20,19.0,Maharagama,house,1,27600000.0
+975.0,3,3,26,2.3,Colombo 05,apartment,0,51200000.0
+787.0,3,3,38,4.2,Colombo 05,house,1,34700000.0
+903.0,3,3,6,20.3,Maharagama,apartment,0,22200000.0
+1243.0,2,2,23,4.2,Dehiwala,house,2,47400000.0
+698.0,1,1,9,5.1,Colombo 05,apartment,0,43600000.0
+2062.0,5,4,4,3.8,Battaramulla,house,2,113600000.0
+1230.0,2,1,39,5.8,Dehiwala,house,2,34200000.0
+1598.0,3,2,15,4.7,Nugegoda,house,1,71100000.0
+803.0,2,2,34,3.1,Nugegoda,apartment,0,31900000.0
+1160.0,2,1,42,3.8,Dehiwala,annex,0,27600000.0
+894.0,1,1,41,19.2,Maharagama,annex,0,11100000.0
+583.0,1,1,43,17.3,Battaramulla,apartment,0,18500000.0
+1356.0,3,3,17,2.7,Maharagama,house,0,44000000.0
+1709.0,5,4,24,2.4,Maharagama,apartment,1,74500000.0
+2525.0,6,5,29,1.7,Nugegoda,house,0,121200000.0
+1218.0,3,3,23,5.3,Kottawa,house,0,30000000.0
+949.0,1,1,37,9.0,Colombo 03,house,2,53700000.0
+1506.0,3,2,8,9.7,Dehiwala,apartment,1,63900000.0
+857.0,2,2,8,15.2,Colombo 03,house,2,49500000.0
+893.0,1,1,14,3.2,Colombo 05,apartment,0,43600000.0
+1070.0,1,1,1,15.6,Colombo 05,house,1,35300000.0
+795.0,1,1,17,4.1,Nugegoda,house,0,33000000.0
+806.0,3,2,17,1.8,Battaramulla,house,1,42800000.0
+1871.0,4,3,16,10.3,Nugegoda,apartment,2,82300000.0
+807.0,1,1,36,4.9,Kelaniya,house,2,23100000.0
+1342.0,3,2,20,11.2,Kelaniya,house,2,35600000.0
+819.0,3,2,44,0.1,Nugegoda,house,2,33000000.0
+1041.0,2,2,8,5.0,Colombo 05,house,2,71700000.0
+1243.0,3,2,0,5.9,Dehiwala,annex,1,35800000.0
+1142.0,3,2,35,5.2,Maharagama,apartment,1,40200000.0
+818.0,2,1,31,1.0,Colombo 03,house,1,52400000.0
+1499.0,3,2,28,8.9,Nugegoda,apartment,0,55100000.0
+1145.0,2,1,38,2.0,Nugegoda,house,1,51800000.0
+604.0,1,1,25,9.3,Kottawa,apartment,2,16600000.0
+1509.0,4,4,32,1.3,Kelaniya,house,2,48200000.0
+1126.0,2,1,8,6.8,Battaramulla,house,0,53200000.0
+1037.0,2,1,15,2.5,Kottawa,annex,0,15500000.0
+1201.0,2,2,2,2.0,Colombo 05,house,1,82800000.0
+609.0,2,2,35,36.7,Maharagama,house,1,8100000.0
+825.0,2,1,21,19.8,Kelaniya,house,0,13200000.0
+1167.0,3,2,43,4.1,Colombo 05,apartment,2,59600000.0
+773.0,1,1,22,4.4,Kelaniya,apartment,1,25600000.0
+1401.0,4,4,19,7.0,Colombo 03,house,2,79800000.0
+701.0,1,1,25,3.6,Kottawa,apartment,2,22400000.0
+1037.0,1,1,18,12.0,Kelaniya,annex,2,16800000.0
+1770.0,5,5,4,3.9,Colombo 05,house,1,100200000.0
+809.0,1,1,39,4.7,Nugegoda,house,0,25900000.0
+1101.0,2,1,0,4.8,Kottawa,house,2,38900000.0
+796.0,2,2,30,2.7,Nugegoda,apartment,0,39900000.0
+638.0,2,2,27,3.9,Nugegoda,apartment,1,30000000.0
+1360.0,4,4,32,4.2,Battaramulla,house,1,50700000.0
+1077.0,3,2,40,1.9,Battaramulla,house,2,47000000.0
+1124.0,2,1,37,3.8,Nugegoda,house,2,47500000.0
+1217.0,3,3,11,6.7,Nugegoda,house,0,47900000.0
+819.0,2,1,34,2.6,Maharagama,apartment,2,25900000.0
+718.0,2,1,26,6.7,Colombo 05,house,0,42600000.0
+1170.0,3,2,26,10.3,Kottawa,house,0,24700000.0
+1841.0,5,5,6,8.5,Kelaniya,house,1,52900000.0
+1226.0,3,2,18,2.8,Maharagama,house,1,39400000.0
+668.0,1,1,14,12.4,Kelaniya,annex,1,14300000.0
+3067.0,6,5,17,15.1,Kottawa,apartment,2,88200000.0
+712.0,1,1,5,10.6,Nugegoda,house,1,29000000.0
+578.0,2,2,39,0.9,Dehiwala,apartment,1,27000000.0
+2030.0,6,5,11,3.4,Kelaniya,annex,0,42800000.0
+825.0,3,3,23,4.0,Kottawa,house,1,25500000.0
+922.0,1,1,29,4.2,Kottawa,apartment,1,26400000.0
+1646.0,3,2,18,3.3,Colombo 05,house,1,97400000.0
+1966.0,5,4,7,5.7,Kottawa,house,1,52900000.0
+1029.0,2,1,8,1.4,Dehiwala,apartment,1,41400000.0
+1421.0,4,3,31,7.0,Dehiwala,house,1,44800000.0
+2068.0,5,4,34,9.5,Battaramulla,apartment,1,78200000.0
+725.0,2,1,14,18.3,Colombo 05,apartment,2,30800000.0
+1214.0,2,2,31,16.2,Kelaniya,house,1,33000000.0
+958.0,3,3,37,6.7,Colombo 05,house,2,51000000.0
+718.0,2,2,1,10.5,Colombo 03,house,1,47500000.0
+1519.0,3,3,17,7.8,Kelaniya,house,0,40600000.0
+1667.0,3,3,5,2.9,Kottawa,apartment,2,62200000.0
+1372.0,4,4,30,4.5,Battaramulla,house,2,65400000.0
+1341.0,2,1,40,3.5,Kelaniya,apartment,0,36800000.0
+996.0,1,1,22,10.6,Maharagama,apartment,1,28200000.0
+1227.0,3,3,4,5.0,Kelaniya,apartment,2,42500000.0
+1334.0,4,3,18,23.4,Nugegoda,house,0,29000000.0
+2491.0,5,5,27,5.2,Colombo 03,house,0,131800000.0
+623.0,1,1,3,1.1,Colombo 03,apartment,2,62300000.0
+886.0,2,1,22,1.2,Dehiwala,apartment,2,46900000.0
+1026.0,4,4,11,9.1,Battaramulla,apartment,0,48700000.0
+1297.0,4,3,18,4.4,Colombo 03,annex,1,52600000.0
+1846.0,5,4,30,11.2,Battaramulla,house,1,70700000.0
+1568.0,4,3,29,9.2,Dehiwala,house,2,51200000.0
+990.0,2,1,21,10.3,Nugegoda,house,2,34800000.0
+1374.0,3,2,0,8.3,Kottawa,house,1,34900000.0
+1054.0,2,2,40,5.5,Kottawa,house,0,19900000.0
+1199.0,3,2,18,22.4,Colombo 05,apartment,0,40100000.0
+1574.0,3,3,33,1.9,Kottawa,apartment,2,43200000.0
+433.0,1,1,0,4.2,Kelaniya,house,2,14200000.0
+998.0,2,1,0,2.1,Colombo 03,apartment,0,92600000.0
+779.0,2,2,19,5.8,Kelaniya,annex,0,16500000.0
+806.0,2,2,27,18.9,Maharagama,house,1,19300000.0
+885.0,2,2,32,4.8,Kottawa,apartment,0,22100000.0
+570.0,2,1,0,32.2,Dehiwala,apartment,1,13200000.0
+1719.0,6,5,25,13.2,Kottawa,house,2,43100000.0
+2680.0,6,5,42,1.9,Kottawa,apartment,1,61300000.0
+1173.0,3,2,40,5.2,Colombo 03,apartment,2,57900000.0
+1932.0,5,4,22,12.2,Colombo 05,annex,0,50000000.0
+872.0,2,2,21,4.7,Kelaniya,apartment,0,27500000.0
+1748.0,3,2,24,3.0,Kottawa,house,2,50000000.0
+933.0,2,2,0,13.3,Dehiwala,apartment,1,31800000.0
+898.0,2,1,14,1.9,Nugegoda,house,0,40300000.0
+1162.0,2,2,27,24.0,Kelaniya,house,0,20600000.0
+2071.0,4,4,14,14.1,Kelaniya,apartment,0,71200000.0
+1645.0,3,3,22,12.2,Colombo 05,apartment,1,94900000.0
+1836.0,4,3,32,10.5,Kelaniya,apartment,1,48200000.0
+666.0,2,1,12,6.2,Nugegoda,apartment,2,35400000.0
+747.0,2,2,19,10.0,Kottawa,annex,1,17100000.0
+926.0,2,2,36,4.3,Colombo 03,house,0,46900000.0
+1844.0,4,4,3,1.7,Colombo 03,apartment,0,128800000.0
+1400.0,4,3,5,1.5,Nugegoda,house,1,78800000.0
+588.0,2,2,24,3.7,Kelaniya,house,1,16700000.0
+996.0,3,2,7,7.5,Kelaniya,apartment,0,27400000.0
+868.0,2,1,3,9.6,Maharagama,house,2,28500000.0
+1046.0,1,1,34,10.6,Kelaniya,apartment,0,22600000.0
+2430.0,6,5,30,5.6,Colombo 05,apartment,2,121300000.0
+1026.0,2,2,12,3.7,Maharagama,apartment,1,43000000.0
+955.0,3,3,16,9.7,Dehiwala,apartment,0,33600000.0
+727.0,2,1,38,6.1,Nugegoda,house,0,20300000.0
+1472.0,3,3,0,9.5,Battaramulla,apartment,1,70100000.0
+1051.0,2,1,28,8.5,Maharagama,house,1,28000000.0
+812.0,1,1,15,15.0,Battaramulla,house,1,29100000.0
+1377.0,2,2,25,2.5,Battaramulla,house,0,56200000.0
+966.0,2,1,42,10.2,Dehiwala,house,1,26300000.0
+1019.0,3,2,20,1.9,Kottawa,apartment,0,36800000.0
+766.0,1,1,27,16.5,Nugegoda,apartment,1,21400000.0
+558.0,2,2,2,10.3,Nugegoda,house,2,26500000.0
+1455.0,3,3,26,6.5,Colombo 03,house,2,90500000.0
+1263.0,4,4,5,5.3,Maharagama,apartment,1,55200000.0
+1220.0,2,2,36,0.6,Battaramulla,house,2,53600000.0
+1043.0,3,3,5,1.8,Kottawa,apartment,2,40200000.0
+899.0,2,2,27,5.0,Battaramulla,house,0,36500000.0
+1133.0,2,1,28,5.5,Colombo 05,apartment,0,72100000.0
+1390.0,3,2,23,2.3,Colombo 03,apartment,1,107800000.0
+1254.0,2,2,30,6.9,Colombo 03,house,1,61800000.0
+855.0,2,2,40,2.2,Dehiwala,apartment,1,35000000.0
+1535.0,3,2,38,9.5,Colombo 05,house,0,71600000.0
+1117.0,3,2,1,10.9,Colombo 03,annex,1,56600000.0
+1109.0,3,3,19,15.7,Battaramulla,house,2,36000000.0
+903.0,2,1,34,5.0,Kelaniya,house,0,21100000.0
+933.0,2,2,16,4.4,Kottawa,apartment,2,26300000.0
+1179.0,4,4,40,4.3,Nugegoda,house,0,45100000.0
+687.0,1,1,22,7.9,Colombo 03,apartment,0,47200000.0
+949.0,2,2,1,7.7,Battaramulla,house,1,50900000.0
+909.0,3,3,6,5.9,Battaramulla,house,1,38400000.0
+1020.0,3,3,40,21.7,Colombo 05,house,2,33600000.0
+1208.0,2,1,11,6.4,Kottawa,apartment,1,36300000.0
+673.0,1,1,1,8.0,Colombo 03,house,0,41000000.0
+1978.0,4,4,27,12.9,Colombo 05,house,1,83500000.0
+1083.0,2,2,9,26.8,Battaramulla,house,1,25000000.0
+1340.0,2,2,13,11.8,Nugegoda,annex,2,38300000.0
+1524.0,2,1,41,8.3,Battaramulla,house,2,59600000.0
+2081.0,5,4,14,21.3,Kottawa,house,1,42500000.0
+1161.0,3,2,4,4.7,Kelaniya,house,1,37400000.0
+800.0,1,1,30,1.1,Colombo 03,house,0,56600000.0
+706.0,1,1,4,6.4,Dehiwala,house,2,29300000.0
+1285.0,2,1,27,4.5,Dehiwala,apartment,2,46800000.0
+971.0,3,3,35,10.5,Battaramulla,apartment,2,35500000.0
+1946.0,4,4,44,2.7,Maharagama,house,0,49800000.0
+854.0,1,1,44,7.8,Colombo 05,house,2,50100000.0
+772.0,2,2,43,4.7,Kelaniya,apartment,2,23800000.0
+756.0,3,2,43,2.5,Nugegoda,house,0,26700000.0
+2493.0,6,5,33,14.0,Colombo 03,annex,1,94200000.0
+1923.0,3,3,1,9.5,Dehiwala,house,2,85300000.0
+770.0,2,1,30,9.9,Battaramulla,house,0,26200000.0
+977.0,1,1,31,9.3,Kelaniya,house,0,22200000.0
+957.0,1,1,33,13.6,Colombo 05,apartment,2,39600000.0
+594.0,1,1,0,5.2,Kelaniya,annex,0,13700000.0
+1054.0,3,2,44,10.2,Battaramulla,apartment,1,40400000.0
+1387.0,3,3,31,3.9,Nugegoda,apartment,2,52500000.0
+1127.0,3,3,8,5.4,Kelaniya,house,1,36900000.0
+1004.0,2,1,40,1.9,Maharagama,house,2,33000000.0
+956.0,2,2,26,18.1,Kelaniya,apartment,1,19100000.0
+950.0,1,1,10,15.5,Battaramulla,house,0,31900000.0
+1177.0,4,4,17,25.7,Dehiwala,house,2,24400000.0
+1815.0,4,4,18,2.8,Colombo 03,apartment,2,147000000.0
+965.0,1,1,2,10.9,Battaramulla,house,0,40400000.0
+841.0,1,1,9,5.6,Battaramulla,house,1,41200000.0
+799.0,3,2,38,3.5,Colombo 05,house,0,40000000.0
+2121.0,5,4,8,22.4,Battaramulla,house,1,71700000.0
+2101.0,5,4,6,3.0,Colombo 03,house,0,138500000.0
+1082.0,2,1,41,7.2,Colombo 05,apartment,0,55000000.0
+1144.0,3,2,1,3.8,Maharagama,house,2,42800000.0
+1006.0,1,1,7,5.6,Kelaniya,annex,0,19000000.0
+743.0,2,1,28,4.4,Battaramulla,house,1,28400000.0
+1089.0,2,1,26,8.7,Colombo 05,apartment,2,51600000.0
+657.0,1,1,17,2.3,Kottawa,apartment,0,21400000.0
+827.0,2,1,3,20.7,Nugegoda,apartment,0,23500000.0
+923.0,1,1,28,10.5,Kelaniya,house,1,24400000.0
+1596.0,3,2,20,5.3,Nugegoda,house,1,67600000.0
+1122.0,1,1,35,5.2,Colombo 05,apartment,0,60900000.0
+779.0,1,1,36,13.7,Kottawa,annex,2,10700000.0
+1609.0,3,2,43,7.1,Nugegoda,apartment,0,43200000.0
+1050.0,2,1,3,10.0,Nugegoda,apartment,2,46200000.0
+774.0,2,1,16,4.5,Maharagama,house,1,26200000.0
+1364.0,3,3,14,12.5,Dehiwala,house,1,43600000.0
+1162.0,3,2,30,8.2,Battaramulla,apartment,0,49500000.0
+503.0,2,1,5,3.3,Nugegoda,apartment,1,24900000.0
+1159.0,2,1,43,8.4,Dehiwala,apartment,1,41300000.0
+862.0,2,2,25,15.5,Kelaniya,annex,1,11800000.0
+821.0,1,1,9,5.4,Kelaniya,annex,1,19700000.0
+981.0,2,2,44,9.4,Colombo 03,house,2,57000000.0
+578.0,2,1,34,7.6,Colombo 03,apartment,1,32100000.0
+1008.0,2,1,11,7.4,Nugegoda,apartment,1,50600000.0
+1205.0,4,4,21,5.9,Kelaniya,apartment,0,36800000.0
+819.0,1,1,5,4.0,Kottawa,house,0,21500000.0
+989.0,2,1,21,2.8,Kottawa,apartment,1,31600000.0
+1113.0,2,1,8,5.4,Colombo 03,house,0,78100000.0
+1291.0,1,1,8,7.2,Battaramulla,annex,0,30700000.0
+1360.0,4,4,2,2.4,Maharagama,house,2,50200000.0
+882.0,2,1,18,16.3,Kelaniya,house,1,20100000.0
+996.0,3,2,9,3.5,Colombo 03,apartment,1,67700000.0
+640.0,1,1,3,0.9,Battaramulla,apartment,2,31700000.0
+872.0,2,2,18,4.1,Colombo 05,apartment,2,63500000.0
+1738.0,4,3,33,15.8,Maharagama,apartment,0,52400000.0
+777.0,2,2,6,8.0,Colombo 05,apartment,2,53000000.0
+1652.0,3,2,1,3.2,Maharagama,apartment,0,65400000.0
+739.0,2,2,0,6.8,Battaramulla,house,1,32000000.0
+1401.0,3,3,19,1.9,Colombo 03,apartment,0,115900000.0
+1191.0,4,4,23,3.4,Dehiwala,house,2,46500000.0
+1958.0,5,4,2,6.0,Nugegoda,apartment,0,109300000.0
+467.0,2,1,13,21.0,Kelaniya,apartment,0,10500000.0
+829.0,2,2,5,22.4,Colombo 03,house,2,43300000.0
+1964.0,5,4,37,8.2,Battaramulla,house,1,73300000.0
+1135.0,3,2,30,4.4,Battaramulla,house,0,40400000.0
+1327.0,3,2,23,5.3,Nugegoda,house,0,58500000.0
+815.0,3,2,19,8.6,Kelaniya,house,2,24000000.0
+752.0,2,1,21,4.4,Battaramulla,house,0,26600000.0
+1671.0,3,2,40,4.4,Dehiwala,apartment,2,57400000.0
+1074.0,3,3,39,3.2,Kelaniya,house,1,21700000.0
+3413.0,6,5,25,4.3,Maharagama,apartment,2,122300000.0
+1155.0,3,3,13,5.0,Maharagama,annex,2,27800000.0
+1441.0,3,3,16,3.5,Nugegoda,apartment,2,80200000.0
+1586.0,3,3,24,8.5,Kelaniya,house,1,50200000.0
+1303.0,2,1,30,3.0,Colombo 05,house,0,71400000.0
+1457.0,3,3,21,14.4,Maharagama,house,0,28600000.0
+1740.0,4,3,33,8.5,Kelaniya,house,2,46900000.0
+1084.0,1,1,3,11.2,Colombo 05,house,2,55100000.0
+899.0,1,1,16,13.1,Kottawa,house,1,21000000.0
+1547.0,3,2,15,5.6,Battaramulla,house,1,79300000.0
+1938.0,5,4,22,10.6,Colombo 05,house,0,79200000.0
+854.0,1,1,30,9.7,Dehiwala,house,1,23400000.0
+1984.0,6,5,24,6.7,Kottawa,house,0,48200000.0
+732.0,2,2,43,1.2,Kelaniya,house,1,16400000.0
+1118.0,3,2,16,5.1,Nugegoda,house,0,44500000.0
+643.0,3,2,27,1.8,Colombo 03,house,0,41500000.0
+573.0,1,1,30,7.5,Dehiwala,house,2,16500000.0
+1013.0,2,1,1,8.2,Colombo 03,apartment,1,69300000.0
+1306.0,2,1,2,5.9,Battaramulla,house,1,68600000.0
+1055.0,2,2,21,3.5,Nugegoda,house,0,50600000.0
+2112.0,5,5,38,3.6,Kelaniya,house,1,64500000.0
+717.0,1,1,8,0.4,Kottawa,apartment,2,31000000.0
+1095.0,2,2,26,11.6,Kelaniya,apartment,1,29200000.0
+850.0,1,1,19,5.8,Nugegoda,annex,1,19700000.0
+944.0,3,3,19,23.9,Kottawa,house,2,18400000.0
+875.0,1,1,42,8.7,Kottawa,apartment,2,20500000.0
+948.0,3,3,35,13.2,Dehiwala,apartment,2,23400000.0
+1041.0,2,2,40,3.1,Maharagama,house,0,30500000.0
+703.0,1,1,7,15.9,Kelaniya,house,1,16600000.0
+1573.0,3,2,15,1.6,Nugegoda,apartment,0,77100000.0
+1678.0,4,4,42,4.9,Battaramulla,house,1,55100000.0
+1147.0,3,2,40,11.0,Kelaniya,house,0,21400000.0
+1026.0,2,2,17,7.3,Nugegoda,annex,1,28800000.0
+996.0,3,3,2,1.3,Colombo 03,apartment,2,87500000.0
+1531.0,4,3,2,3.4,Nugegoda,house,2,73300000.0
+769.0,2,1,40,5.4,Kelaniya,apartment,2,19300000.0
+1329.0,3,3,32,2.4,Dehiwala,apartment,1,48300000.0
+962.0,4,3,31,10.4,Kelaniya,house,2,21400000.0
+936.0,2,1,44,9.3,Kelaniya,apartment,2,25400000.0
+1047.0,2,1,41,1.5,Dehiwala,apartment,1,45600000.0
+1157.0,2,1,33,9.8,Colombo 03,house,2,50800000.0
+663.0,2,2,16,1.5,Colombo 03,house,1,47900000.0
+785.0,2,2,31,4.6,Colombo 05,apartment,1,40700000.0
+880.0,1,1,25,9.6,Dehiwala,apartment,0,39800000.0
+1205.0,3,3,20,14.3,Kelaniya,house,1,25200000.0
+577.0,2,1,38,3.4,Kottawa,house,1,12800000.0
+1512.0,3,3,30,1.5,Kelaniya,house,0,38500000.0
+1877.0,5,5,26,5.1,Battaramulla,apartment,2,101500000.0
+824.0,3,2,6,1.3,Kottawa,apartment,1,23900000.0
+1099.0,4,3,10,12.1,Dehiwala,annex,0,22600000.0
+1551.0,4,3,32,8.5,Colombo 03,apartment,1,93300000.0
+1062.0,2,2,30,3.5,Colombo 03,annex,0,47200000.0
+987.0,2,1,43,10.2,Colombo 05,annex,2,30800000.0
+1499.0,4,4,8,2.2,Nugegoda,apartment,1,58900000.0
+1693.0,3,3,0,4.1,Colombo 05,house,0,93800000.0
+900.0,2,2,9,7.3,Kelaniya,house,2,29000000.0
+886.0,1,1,33,6.4,Kelaniya,house,1,20300000.0
+1289.0,2,1,6,17.7,Colombo 05,apartment,1,53100000.0
+878.0,2,2,33,1.3,Colombo 05,apartment,0,54800000.0
+767.0,2,2,5,1.7,Colombo 03,house,2,70700000.0
+889.0,1,1,44,16.2,Maharagama,house,0,16300000.0
+769.0,1,1,15,25.1,Kelaniya,house,1,13400000.0
+696.0,2,2,21,12.1,Maharagama,house,0,16000000.0
+1921.0,4,3,33,2.5,Kelaniya,annex,0,39600000.0
+694.0,1,1,5,5.5,Maharagama,house,2,31400000.0
+1115.0,2,2,32,6.5,Dehiwala,house,1,38900000.0
+569.0,1,1,26,11.0,Colombo 05,house,0,24100000.0
+1904.0,4,4,24,3.2,Battaramulla,apartment,2,92700000.0
+1118.0,2,2,25,3.6,Colombo 05,house,2,63900000.0
+1857.0,5,4,40,2.6,Nugegoda,house,0,49300000.0
+829.0,2,2,20,15.6,Battaramulla,apartment,1,24200000.0
+2533.0,6,5,12,0.8,Maharagama,apartment,1,124000000.0
+727.0,2,2,31,1.4,Maharagama,house,0,28300000.0
+1332.0,2,1,11,6.2,Battaramulla,annex,2,40300000.0
+463.0,2,1,3,19.7,Battaramulla,apartment,1,15200000.0
+933.0,3,3,33,6.5,Nugegoda,house,0,36800000.0
+1070.0,3,3,44,7.4,Nugegoda,house,1,38400000.0
+1097.0,3,3,32,7.7,Kelaniya,apartment,0,32100000.0
+925.0,2,1,36,8.6,Colombo 05,house,1,35200000.0
+1264.0,3,3,14,11.4,Dehiwala,apartment,1,39800000.0
+913.0,3,3,1,4.2,Kelaniya,apartment,1,27900000.0
+1819.0,4,4,41,20.0,Dehiwala,apartment,0,41600000.0
+1295.0,4,4,11,8.4,Battaramulla,apartment,0,53100000.0
+687.0,1,1,36,9.2,Colombo 05,annex,1,21900000.0
+1262.0,2,1,27,7.1,Nugegoda,apartment,0,56300000.0
+1075.0,3,2,11,0.7,Kelaniya,annex,2,23000000.0
+487.0,1,1,7,8.2,Colombo 05,annex,1,20500000.0
+1867.0,4,3,20,7.0,Nugegoda,house,1,82700000.0
+768.0,1,1,25,8.9,Kelaniya,house,2,27800000.0
+1140.0,1,1,11,3.6,Nugegoda,house,1,52100000.0
+1254.0,4,3,20,8.5,Colombo 03,apartment,1,81400000.0
+1103.0,3,3,10,4.6,Maharagama,house,1,37300000.0
+1442.0,4,3,38,19.9,Nugegoda,house,2,37500000.0
+1487.0,2,1,41,2.0,Kelaniya,house,1,51600000.0
+1172.0,3,3,22,7.1,Kottawa,house,1,32800000.0
+785.0,2,1,27,8.7,Dehiwala,apartment,2,31100000.0
+1136.0,3,3,11,7.9,Colombo 05,house,0,47800000.0
+1654.0,4,4,6,2.9,Battaramulla,annex,2,61700000.0
+1047.0,2,2,22,12.2,Battaramulla,house,1,32200000.0
+657.0,2,1,4,1.8,Kottawa,apartment,2,28800000.0
+1635.0,3,3,42,3.7,Dehiwala,apartment,0,57300000.0
+932.0,3,3,17,9.0,Maharagama,apartment,1,24500000.0
+1492.0,3,2,32,6.5,Dehiwala,house,0,42000000.0
+904.0,2,2,15,1.4,Nugegoda,house,0,36800000.0
+1312.0,2,1,42,19.5,Battaramulla,house,2,33800000.0
+1000.0,2,1,42,1.1,Kottawa,house,0,23600000.0
+882.0,2,2,3,0.4,Maharagama,house,2,35000000.0
+1301.0,4,3,36,14.9,Kottawa,house,2,31300000.0
+831.0,2,2,11,8.3,Colombo 05,house,1,41300000.0
+596.0,1,1,44,5.5,Dehiwala,house,2,18400000.0
+1411.0,5,5,11,7.4,Dehiwala,apartment,0,58300000.0
+895.0,2,1,41,9.3,Colombo 05,apartment,0,37600000.0
+1211.0,2,2,15,7.1,Kottawa,house,1,32900000.0
+1194.0,3,2,34,5.9,Nugegoda,house,0,36600000.0
+1391.0,4,4,23,9.8,Battaramulla,house,2,54100000.0
+1502.0,3,3,26,4.3,Kottawa,apartment,1,35000000.0
+1300.0,2,2,13,23.5,Dehiwala,house,1,29900000.0
+1362.0,3,3,17,13.7,Battaramulla,house,2,46600000.0
+1508.0,3,2,42,2.7,Colombo 05,apartment,0,73200000.0
+907.0,2,2,36,7.4,Dehiwala,house,2,30800000.0
+883.0,2,1,29,6.0,Kottawa,apartment,2,22200000.0
+1351.0,2,1,9,15.3,Colombo 03,apartment,0,76100000.0
+604.0,1,1,31,13.4,Colombo 03,house,0,29300000.0
+703.0,1,1,35,12.6,Dehiwala,apartment,0,20700000.0
+611.0,1,1,36,5.3,Kelaniya,house,0,15100000.0
+1615.0,4,4,17,6.9,Kelaniya,house,0,41300000.0
+1603.0,2,1,16,8.8,Battaramulla,house,0,60000000.0
+1463.0,3,3,34,10.1,Maharagama,apartment,2,40900000.0
+1114.0,2,2,28,6.4,Nugegoda,apartment,0,60400000.0
+936.0,2,2,21,4.0,Colombo 03,apartment,1,67400000.0
+1012.0,3,3,30,1.8,Nugegoda,house,0,35100000.0
+1253.0,3,3,20,8.1,Dehiwala,house,2,45300000.0
+1398.0,5,4,17,7.8,Nugegoda,house,0,44500000.0
+743.0,1,1,40,3.7,Nugegoda,apartment,1,22500000.0
+1408.0,4,4,43,1.8,Kelaniya,apartment,2,42700000.0
+1600.0,4,3,8,4.6,Battaramulla,annex,2,60800000.0
+1459.0,3,2,19,5.0,Maharagama,annex,2,36500000.0
+651.0,2,1,3,11.5,Battaramulla,annex,2,19300000.0
+1421.0,4,4,24,13.6,Battaramulla,apartment,2,59900000.0
+1067.0,2,1,22,12.4,Nugegoda,house,2,34900000.0
+1893.0,5,5,18,6.4,Dehiwala,house,1,53600000.0
+1049.0,3,2,5,1.4,Battaramulla,apartment,1,62500000.0
+1613.0,4,3,39,2.6,Kottawa,house,0,37300000.0
+1831.0,6,5,19,2.7,Colombo 05,apartment,0,118700000.0
+1457.0,3,2,21,9.7,Kelaniya,apartment,0,41500000.0
+905.0,3,3,0,2.9,Kelaniya,house,2,32500000.0
+1298.0,4,3,36,9.8,Nugegoda,apartment,1,46700000.0
+827.0,2,1,25,9.8,Battaramulla,house,1,32000000.0
+901.0,2,2,15,6.5,Kelaniya,house,2,25800000.0
+1647.0,4,3,24,8.0,Maharagama,house,2,54300000.0
+1115.0,2,2,0,3.6,Dehiwala,annex,2,48800000.0
+1045.0,2,1,3,3.0,Kottawa,apartment,1,37500000.0
+1955.0,5,4,40,9.7,Kottawa,apartment,0,45000000.0
+1792.0,4,4,21,7.8,Kottawa,apartment,1,57900000.0
+752.0,1,1,5,2.3,Colombo 03,house,2,67900000.0
+1140.0,3,3,14,13.1,Battaramulla,house,0,38900000.0
+956.0,2,1,31,2.3,Battaramulla,annex,0,21900000.0
+1008.0,3,2,37,9.5,Colombo 03,house,2,47600000.0
+1584.0,5,4,5,8.1,Battaramulla,house,2,73000000.0
+1392.0,3,3,18,21.3,Dehiwala,house,2,36200000.0
+630.0,1,1,23,4.7,Battaramulla,house,2,24900000.0
+1628.0,3,2,11,14.4,Colombo 05,house,2,80200000.0
+935.0,2,1,44,9.8,Colombo 05,house,0,33400000.0
+1279.0,3,3,7,6.5,Colombo 03,apartment,1,111300000.0
+1397.0,2,2,23,2.1,Kottawa,house,2,38000000.0
+1429.0,4,3,37,3.0,Battaramulla,apartment,2,64400000.0
+901.0,2,2,23,2.6,Dehiwala,house,2,36400000.0
+1281.0,3,2,7,7.7,Colombo 05,apartment,2,77100000.0
+1482.0,4,3,18,7.5,Kelaniya,apartment,2,48100000.0
+1049.0,3,2,40,2.5,Dehiwala,house,1,28000000.0
+936.0,2,1,1,4.0,Maharagama,apartment,1,38400000.0
+773.0,2,1,16,7.6,Dehiwala,apartment,2,36500000.0
+2065.0,5,4,12,7.0,Battaramulla,house,1,97400000.0
+722.0,2,2,16,5.7,Battaramulla,house,1,32700000.0
+794.0,1,1,37,1.0,Battaramulla,house,2,36400000.0
+1192.0,4,4,30,5.2,Battaramulla,house,2,51800000.0
+776.0,1,1,24,17.8,Nugegoda,apartment,0,27700000.0
+2063.0,5,4,0,1.6,Dehiwala,apartment,2,117200000.0
+718.0,2,1,10,8.4,Nugegoda,house,0,27100000.0
+1173.0,2,1,13,3.6,Battaramulla,apartment,0,52200000.0
+1518.0,4,4,43,2.1,Battaramulla,house,2,58800000.0
+721.0,1,1,32,17.8,Dehiwala,house,1,20200000.0
+830.0,1,1,41,3.0,Kottawa,apartment,0,23600000.0
+1145.0,4,4,39,10.0,Kelaniya,house,0,23000000.0
+873.0,1,1,27,5.8,Battaramulla,annex,0,21900000.0
+1273.0,3,2,26,10.3,Battaramulla,house,0,46400000.0
+1017.0,3,3,35,6.5,Kottawa,apartment,2,31500000.0
+1141.0,3,2,3,4.0,Nugegoda,house,1,69400000.0
+1394.0,3,2,38,5.4,Colombo 03,annex,2,60600000.0
+809.0,2,1,39,1.7,Colombo 05,house,1,38900000.0
+1100.0,2,2,22,1.1,Dehiwala,house,2,43300000.0
+1013.0,2,1,39,2.4,Colombo 05,house,0,59800000.0
+799.0,1,1,16,1.7,Kottawa,house,1,25300000.0
+1458.0,4,4,35,11.7,Nugegoda,annex,2,31600000.0
+615.0,2,1,42,3.7,Battaramulla,house,1,21500000.0
+682.0,2,1,18,22.2,Kottawa,house,2,15200000.0
+1393.0,2,1,9,14.2,Battaramulla,apartment,2,55800000.0
+670.0,1,1,22,5.0,Battaramulla,house,0,31200000.0
+1998.0,5,5,43,6.5,Battaramulla,annex,1,52900000.0
+656.0,2,1,14,11.8,Nugegoda,annex,1,15900000.0
+1866.0,5,5,43,7.2,Colombo 05,house,1,99700000.0
+1509.0,4,4,11,20.6,Nugegoda,house,0,42400000.0
+627.0,1,1,30,3.8,Kelaniya,apartment,1,18100000.0
+1110.0,2,2,27,4.5,Colombo 05,apartment,1,75900000.0
+668.0,2,2,25,5.4,Colombo 03,house,2,47200000.0
+822.0,2,2,15,3.1,Nugegoda,apartment,2,39400000.0
+930.0,3,3,7,0.9,Maharagama,house,2,41600000.0
+532.0,1,1,4,6.8,Colombo 05,house,0,33700000.0
+853.0,1,1,21,7.4,Battaramulla,apartment,0,38800000.0
+1007.0,2,2,0,6.8,Colombo 05,house,0,53700000.0
+1009.0,1,1,2,8.1,Kelaniya,house,0,30200000.0
+667.0,2,2,27,4.5,Kottawa,house,2,16000000.0
+923.0,2,2,18,9.3,Maharagama,apartment,1,28500000.0
+1167.0,1,1,26,4.2,Maharagama,apartment,2,40500000.0
+1411.0,4,4,21,6.5,Maharagama,apartment,0,50800000.0
+2633.0,6,5,5,7.2,Kottawa,house,1,83500000.0
+1617.0,3,2,12,6.2,Kottawa,apartment,2,43600000.0
+792.0,2,2,39,17.0,Colombo 03,apartment,2,39700000.0
+908.0,2,1,4,5.8,Colombo 05,house,0,51200000.0
+1247.0,3,2,8,0.7,Colombo 05,apartment,0,90300000.0
+1709.0,4,4,24,15.8,Dehiwala,house,0,57400000.0
+2017.0,5,4,18,8.2,Dehiwala,apartment,1,77200000.0
+598.0,1,1,29,5.1,Battaramulla,apartment,1,25300000.0
+1550.0,4,4,44,4.9,Kottawa,annex,1,26900000.0
+698.0,1,1,7,20.4,Colombo 03,house,0,32400000.0
+993.0,2,2,13,5.9,Battaramulla,house,1,36000000.0
+1542.0,3,2,37,14.0,Battaramulla,house,0,54800000.0
+819.0,2,2,9,10.7,Nugegoda,house,0,30900000.0
+927.0,2,2,0,12.0,Kelaniya,apartment,0,30400000.0
+2147.0,5,5,35,3.6,Colombo 03,house,0,117800000.0
+1929.0,4,3,3,10.3,Maharagama,apartment,0,54600000.0
+1288.0,3,2,35,3.3,Colombo 05,house,0,62500000.0
+573.0,1,1,39,2.7,Kelaniya,house,2,16300000.0
+617.0,2,2,17,4.1,Colombo 03,apartment,2,54900000.0
+1147.0,2,1,24,16.4,Kottawa,apartment,2,24700000.0
+1291.0,4,3,36,2.4,Nugegoda,house,2,58700000.0
+1201.0,2,1,33,13.7,Colombo 05,annex,2,29700000.0
+763.0,2,1,37,1.5,Kottawa,apartment,2,22000000.0
+1074.0,3,3,1,7.7,Kottawa,house,2,33000000.0
+1573.0,2,1,1,2.6,Dehiwala,house,1,64800000.0
+1036.0,3,2,13,13.2,Colombo 03,house,1,69100000.0
+796.0,2,2,32,8.0,Kottawa,house,1,18000000.0
+1129.0,2,1,17,12.6,Maharagama,house,1,28200000.0
+1295.0,4,4,33,10.3,Nugegoda,house,2,38800000.0
+966.0,1,1,27,5.3,Colombo 03,house,1,51100000.0
+1220.0,2,2,38,2.8,Nugegoda,house,2,52300000.0
+1029.0,2,1,8,11.1,Colombo 05,apartment,1,52100000.0
+661.0,1,1,36,4.2,Battaramulla,house,1,26700000.0
+977.0,2,1,24,17.8,Maharagama,house,0,20400000.0
+1559.0,4,3,5,1.4,Kelaniya,apartment,1,66900000.0
+956.0,1,1,15,3.2,Battaramulla,annex,2,33400000.0
+2225.0,5,5,6,12.2,Nugegoda,apartment,0,95700000.0
+570.0,1,1,15,21.6,Colombo 05,house,2,29800000.0
+1272.0,3,3,11,0.4,Dehiwala,house,0,54100000.0
+1350.0,2,2,11,1.8,Battaramulla,house,1,67300000.0
+744.0,1,1,29,5.0,Kelaniya,house,2,21500000.0
+1077.0,2,2,43,11.6,Colombo 05,apartment,0,46600000.0
+505.0,1,1,35,14.4,Dehiwala,house,2,13900000.0
+1117.0,3,3,36,13.1,Colombo 03,house,2,59200000.0
+939.0,4,3,25,30.7,Dehiwala,apartment,1,26500000.0
+1241.0,2,2,30,8.7,Kelaniya,house,1,30200000.0
+1342.0,2,1,14,6.6,Nugegoda,apartment,1,60300000.0
+1021.0,3,3,22,5.8,Kottawa,house,0,23000000.0
+731.0,2,2,43,6.1,Maharagama,house,0,15400000.0
+681.0,2,2,3,4.8,Maharagama,house,1,22000000.0
+737.0,1,1,41,8.1,Dehiwala,house,2,20300000.0
+1219.0,2,2,13,6.3,Battaramulla,apartment,1,50100000.0
+1210.0,3,3,7,10.2,Dehiwala,annex,1,29300000.0
+499.0,1,1,37,1.1,Colombo 03,annex,2,20300000.0
+2072.0,5,4,17,12.6,Kelaniya,house,2,47300000.0
+1216.0,3,3,32,11.9,Colombo 05,house,0,43600000.0
+921.0,2,1,20,9.3,Battaramulla,apartment,1,34300000.0
+842.0,1,1,32,2.3,Kelaniya,apartment,1,34700000.0
+939.0,2,1,10,5.0,Colombo 03,house,1,58600000.0
+1662.0,4,4,24,6.7,Kottawa,house,2,40900000.0
+1451.0,5,4,28,1.8,Colombo 03,apartment,1,110500000.0
+1057.0,3,2,31,5.0,Maharagama,house,1,27000000.0
+1560.0,5,5,6,18.3,Kottawa,house,0,26300000.0
+1439.0,3,3,30,5.1,Nugegoda,apartment,1,52300000.0
+1023.0,3,3,42,7.9,Kottawa,house,1,21600000.0
+1608.0,4,3,8,6.5,Dehiwala,house,1,66200000.0
+1716.0,3,2,34,14.9,Nugegoda,house,2,55300000.0
+1652.0,4,3,26,2.0,Colombo 03,apartment,1,127500000.0
+1332.0,3,3,23,3.0,Maharagama,apartment,0,57000000.0
+1315.0,2,1,9,8.8,Dehiwala,house,0,48600000.0
+809.0,2,1,29,6.5,Colombo 05,house,1,39900000.0
+556.0,2,2,31,10.5,Dehiwala,house,1,15700000.0
+1203.0,2,2,6,2.6,Colombo 03,house,2,93600000.0
+1010.0,2,2,30,26.5,Kottawa,house,0,13100000.0
+957.0,2,1,43,7.1,Kelaniya,apartment,2,21800000.0
+673.0,2,1,35,6.3,Battaramulla,apartment,2,35200000.0
+1422.0,3,2,37,14.9,Kottawa,apartment,0,24200000.0
+1028.0,3,2,22,4.4,Maharagama,house,2,42900000.0
+763.0,4,3,26,7.8,Dehiwala,house,0,29400000.0
+863.0,4,4,15,13.0,Battaramulla,house,2,31900000.0
+750.0,1,1,2,7.5,Kelaniya,house,1,19400000.0
+980.0,2,1,26,7.8,Colombo 05,house,0,44800000.0
+1091.0,2,2,41,15.5,Dehiwala,house,0,24000000.0
+1296.0,4,4,34,14.5,Battaramulla,house,0,45700000.0
+578.0,1,1,33,23.7,Dehiwala,house,0,13400000.0
+1150.0,3,3,1,3.9,Colombo 03,apartment,1,107000000.0
+637.0,2,2,3,9.6,Maharagama,house,2,20500000.0
+944.0,3,3,5,1.9,Battaramulla,apartment,0,50000000.0
+1268.0,3,3,26,1.1,Dehiwala,annex,2,40800000.0
+1011.0,3,3,14,7.7,Colombo 05,house,0,49100000.0
+533.0,1,1,6,3.0,Battaramulla,apartment,1,34300000.0
+928.0,3,3,23,9.4,Maharagama,house,1,24500000.0
+1893.0,5,5,5,1.8,Maharagama,apartment,0,90800000.0
+1571.0,4,3,8,14.8,Colombo 03,house,0,73900000.0
+2576.0,6,5,23,12.5,Maharagama,house,0,60700000.0
+1122.0,2,2,38,5.2,Dehiwala,apartment,2,42200000.0
+850.0,1,1,36,3.5,Colombo 03,apartment,0,51100000.0
+951.0,2,1,3,11.5,Kottawa,house,2,23200000.0
+1159.0,2,1,27,2.3,Colombo 05,house,0,48100000.0
+986.0,3,2,44,5.0,Kottawa,annex,1,15900000.0
+1401.0,3,2,9,12.8,Nugegoda,house,0,44400000.0
+1324.0,3,3,18,9.2,Maharagama,house,1,37000000.0
+662.0,1,1,9,8.9,Maharagama,house,0,21600000.0
+1485.0,4,4,6,4.1,Colombo 05,house,0,79400000.0
+1161.0,2,1,16,14.7,Nugegoda,apartment,0,39900000.0
+1907.0,3,2,38,6.6,Colombo 03,house,0,91000000.0
+1562.0,4,3,19,11.3,Dehiwala,apartment,0,67700000.0
+1618.0,4,3,6,0.8,Colombo 05,apartment,0,124900000.0
+1067.0,3,2,38,13.0,Maharagama,house,0,23600000.0
+693.0,2,1,29,7.1,Kelaniya,apartment,2,20400000.0
+1738.0,3,3,35,5.1,Nugegoda,house,2,53600000.0
+1427.0,3,2,13,16.9,Colombo 03,apartment,0,69900000.0
+1986.0,4,4,17,10.7,Dehiwala,house,0,79000000.0
+929.0,1,1,4,1.2,Colombo 05,house,0,55100000.0
+1241.0,2,2,34,12.6,Colombo 03,annex,0,39500000.0
+1120.0,2,1,17,12.9,Kottawa,house,2,21600000.0
+878.0,2,1,38,15.5,Colombo 05,apartment,0,36000000.0
+618.0,1,1,25,1.0,Battaramulla,apartment,1,30200000.0
+979.0,3,3,22,1.5,Kottawa,apartment,1,27500000.0
+833.0,2,1,5,2.8,Kottawa,house,1,22300000.0
+1707.0,3,2,34,5.2,Nugegoda,house,2,82900000.0
+1246.0,2,1,43,6.8,Battaramulla,annex,2,29100000.0
+926.0,2,1,13,5.3,Colombo 03,house,1,57000000.0
+1671.0,3,2,41,11.2,Dehiwala,house,2,54200000.0
+1507.0,3,2,5,1.7,Maharagama,house,2,47000000.0
+1166.0,3,3,22,7.3,Battaramulla,house,2,57200000.0
+1102.0,2,2,34,3.5,Maharagama,house,0,30100000.0
+791.0,1,1,7,25.8,Kottawa,house,2,13900000.0
+1191.0,2,1,39,6.6,Kelaniya,apartment,2,29500000.0
+1048.0,3,3,17,3.3,Colombo 03,house,2,74500000.0
+1677.0,4,3,1,8.9,Maharagama,apartment,0,53500000.0
+1298.0,3,3,1,19.8,Kelaniya,apartment,0,30100000.0
+992.0,2,1,29,3.0,Maharagama,house,1,27700000.0
+1748.0,5,5,0,3.1,Nugegoda,house,1,85500000.0
+908.0,1,1,22,3.8,Kottawa,house,2,24600000.0
+955.0,2,1,18,16.3,Colombo 03,house,2,49300000.0
+1154.0,2,2,30,2.7,Kottawa,house,0,28300000.0
+1389.0,3,2,3,5.1,Colombo 05,apartment,1,111300000.0
+1289.0,4,3,12,1.6,Colombo 05,apartment,1,85900000.0
+2111.0,6,5,9,19.5,Kottawa,house,1,46200000.0
+1370.0,3,3,40,3.9,Dehiwala,house,0,44800000.0
+594.0,2,2,32,17.4,Colombo 05,house,1,23800000.0
+1203.0,3,2,19,12.3,Maharagama,house,1,30100000.0
+1151.0,2,2,37,12.4,Nugegoda,house,0,31500000.0
+820.0,1,1,2,19.8,Colombo 03,house,0,39300000.0
+1045.0,3,3,25,3.1,Kelaniya,house,0,22700000.0
+705.0,2,1,4,19.4,Colombo 03,apartment,2,41600000.0
+1227.0,3,2,9,6.3,Maharagama,house,2,38800000.0
+1068.0,3,2,44,8.8,Colombo 03,apartment,0,52500000.0
+790.0,3,3,24,9.7,Dehiwala,house,0,28300000.0
+938.0,1,1,33,1.6,Nugegoda,annex,0,25300000.0
+1692.0,5,4,37,11.2,Kottawa,house,2,33800000.0
+1152.0,2,1,0,1.5,Kottawa,house,0,38100000.0
+998.0,2,2,39,12.2,Colombo 05,apartment,1,40000000.0
+863.0,1,1,18,9.4,Colombo 05,house,2,43800000.0
+1369.0,2,1,28,7.3,Dehiwala,house,1,42400000.0
+1478.0,4,3,41,1.6,Colombo 05,house,0,80200000.0
+1431.0,3,2,12,4.8,Nugegoda,house,1,53200000.0
+1388.0,3,3,18,4.4,Colombo 05,house,2,84400000.0
+1600.0,3,3,15,8.5,Maharagama,apartment,2,44000000.0
+986.0,1,1,20,12.2,Colombo 03,house,1,52400000.0
+860.0,2,1,14,7.0,Nugegoda,house,1,36200000.0
+1255.0,3,3,0,4.1,Colombo 03,house,0,80100000.0
+1153.0,3,3,24,4.4,Colombo 03,apartment,1,84900000.0
+1017.0,2,1,37,14.3,Kelaniya,house,2,21300000.0
+1130.0,3,3,34,10.5,Maharagama,apartment,0,28900000.0
+2228.0,4,4,18,7.0,Kottawa,house,2,61400000.0
+1252.0,3,3,24,20.6,Battaramulla,house,0,39200000.0
+1439.0,3,3,40,21.7,Dehiwala,house,2,34100000.0
+670.0,2,1,7,6.0,Maharagama,house,2,20700000.0
+1677.0,3,2,0,3.3,Dehiwala,apartment,0,73200000.0
+1130.0,3,2,13,4.1,Kelaniya,annex,2,22800000.0
+1166.0,3,3,0,26.4,Kelaniya,apartment,0,22400000.0
+1018.0,2,1,8,10.0,Nugegoda,house,2,43000000.0
+727.0,3,3,22,11.7,Kottawa,house,2,18400000.0
+641.0,2,2,41,20.2,Kottawa,apartment,2,12300000.0
+835.0,3,2,5,11.9,Colombo 05,apartment,0,30300000.0
+3770.0,6,5,36,1.8,Maharagama,apartment,0,129300000.0
+1882.0,4,4,31,16.1,Battaramulla,annex,1,37300000.0
+1162.0,2,2,24,14.3,Maharagama,house,2,32200000.0
+1265.0,3,3,4,9.3,Kottawa,apartment,2,44600000.0
+1866.0,3,2,8,4.8,Nugegoda,apartment,2,78300000.0
+1191.0,3,3,0,10.0,Colombo 05,annex,1,44200000.0
+566.0,1,1,28,4.2,Nugegoda,house,2,25300000.0
+1721.0,3,3,29,10.1,Kelaniya,house,2,44400000.0
+1123.0,2,1,30,2.9,Colombo 05,house,0,65500000.0
+1191.0,4,3,2,2.2,Nugegoda,house,0,64300000.0
+1089.0,3,2,9,6.4,Colombo 03,house,1,70300000.0
+1020.0,2,2,11,1.7,Battaramulla,annex,0,30500000.0
+1456.0,3,2,8,18.1,Kottawa,house,2,28900000.0
+1160.0,3,3,26,14.7,Kelaniya,house,0,26900000.0
+1192.0,3,2,23,16.2,Kottawa,house,2,26900000.0
+818.0,2,1,16,6.7,Dehiwala,apartment,1,35700000.0
+2485.0,5,5,23,15.5,Nugegoda,house,1,75900000.0
+1747.0,4,3,12,6.7,Kelaniya,apartment,0,57100000.0
+1572.0,3,2,23,1.3,Battaramulla,house,1,72600000.0
+1929.0,4,4,36,6.7,Colombo 05,apartment,2,97200000.0
+1162.0,1,1,15,12.7,Colombo 03,house,1,73800000.0
+1578.0,3,2,22,11.3,Kelaniya,house,2,34500000.0
+1485.0,3,3,17,13.6,Battaramulla,apartment,2,65500000.0
+1160.0,2,1,27,2.4,Dehiwala,annex,1,28100000.0
+1077.0,2,1,36,6.3,Colombo 03,house,0,59600000.0
+1099.0,3,3,8,22.0,Kottawa,apartment,0,25500000.0
+1183.0,2,2,6,5.0,Kelaniya,apartment,0,43400000.0
+701.0,1,1,23,12.4,Colombo 05,house,1,31300000.0
+1386.0,4,4,14,11.2,Battaramulla,annex,0,28500000.0
+1676.0,3,2,44,2.4,Kottawa,house,2,37200000.0
+909.0,3,3,5,25.3,Battaramulla,house,1,26800000.0
+927.0,1,1,44,10.2,Colombo 05,annex,1,24900000.0
+873.0,3,3,11,9.4,Nugegoda,apartment,1,34700000.0
+977.0,3,3,10,17.0,Colombo 03,apartment,0,37900000.0
+740.0,2,2,37,0.7,Nugegoda,apartment,2,32400000.0
+945.0,3,2,7,1.1,Colombo 05,annex,0,41500000.0
+1582.0,4,4,26,6.0,Battaramulla,apartment,1,64200000.0
+759.0,2,2,34,0.3,Kelaniya,apartment,0,23500000.0
+1029.0,2,1,35,6.3,Battaramulla,house,2,37300000.0
+1428.0,4,3,30,14.2,Colombo 05,house,0,59500000.0
+1261.0,4,4,0,4.3,Maharagama,house,0,44200000.0
+1356.0,5,4,7,18.6,Kelaniya,apartment,1,32200000.0
+1332.0,3,3,0,2.7,Kelaniya,house,0,43600000.0
+1183.0,2,1,41,8.9,Battaramulla,house,2,37800000.0
+743.0,2,2,14,19.8,Dehiwala,house,0,22500000.0
+1137.0,2,2,39,7.1,Dehiwala,house,1,33800000.0
+886.0,2,1,14,1.7,Dehiwala,annex,2,30700000.0
+1478.0,3,2,23,2.1,Kelaniya,house,0,38900000.0
+879.0,2,1,35,24.3,Kelaniya,apartment,2,19400000.0
+1570.0,4,4,35,4.4,Dehiwala,house,0,71400000.0
+1145.0,3,2,35,15.0,Kottawa,house,0,21900000.0
+1310.0,2,1,10,6.6,Dehiwala,apartment,2,63800000.0
+1386.0,3,3,15,10.5,Nugegoda,annex,1,35200000.0
+1788.0,3,2,26,4.8,Kelaniya,apartment,1,55100000.0
+1514.0,4,4,16,3.7,Kottawa,annex,0,26600000.0
+978.0,1,1,20,4.7,Kottawa,annex,1,16600000.0
+1428.0,4,4,0,8.2,Colombo 03,annex,1,71300000.0
+1307.0,3,3,37,1.5,Maharagama,house,2,38000000.0
+1546.0,4,3,15,4.1,Colombo 05,house,0,91400000.0
+1174.0,2,1,40,22.2,Colombo 03,apartment,2,53600000.0
+1919.0,4,4,15,8.6,Kelaniya,apartment,1,66600000.0
+1213.0,2,1,34,5.0,Battaramulla,house,2,43400000.0
+660.0,2,2,16,10.3,Colombo 03,apartment,0,35400000.0
+1177.0,3,2,12,12.3,Colombo 03,house,0,69100000.0
+850.0,3,2,40,1.9,Colombo 05,apartment,0,49300000.0
+988.0,3,2,0,14.8,Maharagama,house,0,29300000.0
+1101.0,3,3,29,3.2,Nugegoda,apartment,1,52800000.0
+1355.0,4,3,42,2.9,Kelaniya,house,0,30100000.0
+996.0,3,3,29,14.3,Nugegoda,house,2,31100000.0
+1927.0,3,2,20,14.7,Nugegoda,house,1,59500000.0
+1170.0,2,2,13,1.5,Nugegoda,apartment,1,65500000.0
+1047.0,2,2,7,10.7,Colombo 03,annex,2,49200000.0
+1611.0,4,4,9,11.7,Colombo 05,annex,1,59100000.0
+1258.0,3,3,35,11.2,Kelaniya,house,0,27600000.0
+690.0,2,1,26,12.7,Dehiwala,apartment,1,23700000.0
+772.0,1,1,36,8.7,Battaramulla,apartment,1,28000000.0
+2079.0,4,3,37,14.1,Kelaniya,house,1,43100000.0
+1136.0,3,3,20,4.8,Battaramulla,house,0,49600000.0
+1116.0,2,1,35,3.2,Colombo 03,house,1,75900000.0
+1767.0,4,4,38,6.3,Kottawa,apartment,2,53600000.0
+1132.0,2,1,29,5.5,Dehiwala,house,2,45400000.0
+1003.0,3,2,34,12.6,Nugegoda,apartment,1,38900000.0
+1141.0,3,2,38,0.7,Nugegoda,annex,1,34400000.0
+1005.0,2,1,18,5.0,Dehiwala,apartment,1,36300000.0
+1100.0,4,3,40,3.6,Nugegoda,apartment,1,48600000.0
+1178.0,3,2,4,11.3,Dehiwala,annex,2,28000000.0
+1317.0,2,1,33,5.9,Colombo 05,house,1,75600000.0
+1049.0,2,1,16,4.2,Kelaniya,house,0,23900000.0
+1115.0,3,3,25,10.3,Kottawa,house,0,19200000.0
+1149.0,3,2,42,7.6,Colombo 03,house,0,69500000.0
+2609.0,6,5,10,20.9,Dehiwala,apartment,1,100900000.0
+1325.0,4,4,25,4.6,Maharagama,house,0,46100000.0
+456.0,1,1,17,2.4,Battaramulla,house,1,24900000.0
+1066.0,2,2,20,3.9,Colombo 03,annex,2,44100000.0
+719.0,2,1,3,12.7,Battaramulla,house,2,33100000.0
+999.0,2,1,9,3.2,Kottawa,house,1,27500000.0
+1013.0,3,3,20,11.6,Nugegoda,apartment,2,45700000.0
+641.0,2,2,14,7.2,Colombo 03,house,0,37100000.0
+2110.0,5,4,21,8.0,Battaramulla,apartment,0,86200000.0
+1171.0,3,3,19,5.5,Colombo 03,apartment,0,89600000.0
+1597.0,4,3,32,2.0,Colombo 03,house,1,101400000.0
+877.0,2,2,35,4.1,Kelaniya,annex,0,16600000.0
+1097.0,1,1,30,7.7,Maharagama,apartment,1,31200000.0
+1429.0,5,4,1,4.1,Nugegoda,house,1,61600000.0
+724.0,1,1,32,1.4,Nugegoda,house,0,27600000.0
+2754.0,5,4,39,17.3,Kottawa,house,2,43600000.0
+1705.0,3,3,29,11.7,Maharagama,apartment,0,50000000.0
+1195.0,2,1,34,8.1,Maharagama,house,1,33500000.0
+902.0,4,4,21,13.8,Colombo 03,house,1,39400000.0
+1196.0,3,3,6,3.6,Kelaniya,house,0,44800000.0
+521.0,2,1,26,5.3,Colombo 03,house,0,36700000.0
+1265.0,3,2,26,2.0,Battaramulla,house,1,55100000.0
+1867.0,3,2,3,4.4,Kelaniya,house,1,57300000.0
+670.0,2,2,44,10.1,Colombo 05,house,0,29900000.0
+907.0,1,1,16,9.6,Nugegoda,house,2,31600000.0
+811.0,2,2,43,25.1,Nugegoda,house,2,21200000.0
+1656.0,3,3,18,4.7,Colombo 05,house,0,88200000.0
+1329.0,3,3,32,13.0,Nugegoda,house,0,46000000.0
+902.0,2,1,43,19.9,Colombo 05,house,1,31200000.0
+1099.0,2,1,43,3.7,Dehiwala,apartment,1,56800000.0
+1173.0,3,2,10,28.9,Kelaniya,house,1,21800000.0
+735.0,1,1,21,10.4,Maharagama,house,0,25000000.0
+759.0,1,1,29,4.0,Colombo 05,apartment,0,39600000.0
+933.0,3,3,28,11.8,Colombo 05,apartment,0,38100000.0
+811.0,3,2,3,4.8,Colombo 05,annex,1,33700000.0
+1059.0,3,2,22,11.8,Battaramulla,apartment,2,43400000.0
+834.0,1,1,2,3.7,Dehiwala,house,1,38200000.0
+1166.0,2,1,38,4.7,Colombo 05,house,0,53900000.0
+1078.0,3,2,11,7.9,Nugegoda,house,0,43400000.0
+1376.0,2,2,14,0.8,Kottawa,house,1,47600000.0
+1216.0,3,3,35,13.2,Nugegoda,apartment,0,32900000.0
+566.0,2,1,6,9.0,Colombo 05,house,0,28800000.0
+944.0,2,2,36,13.1,Nugegoda,house,1,26600000.0
+1312.0,4,3,23,8.3,Dehiwala,apartment,0,50200000.0
+1700.0,3,2,14,4.6,Colombo 05,house,2,100000000.0
+1670.0,4,4,16,3.6,Kelaniya,house,0,58000000.0
+1739.0,4,4,33,2.4,Battaramulla,annex,0,51100000.0
+1152.0,3,3,36,11.5,Kelaniya,house,1,28600000.0
+1637.0,3,2,35,10.7,Kelaniya,house,2,37100000.0
+2131.0,6,5,23,7.9,Colombo 03,apartment,1,153300000.0
+1483.0,3,3,3,11.1,Colombo 03,annex,0,57900000.0
+1236.0,4,3,3,10.5,Dehiwala,house,0,40200000.0
+1344.0,2,2,27,5.0,Colombo 05,apartment,1,89900000.0
+567.0,2,1,32,5.5,Maharagama,house,0,15800000.0
+943.0,2,1,6,2.7,Kottawa,house,1,29600000.0
+444.0,1,1,7,4.6,Kelaniya,house,2,13300000.0
+1075.0,3,2,42,12.4,Colombo 03,house,2,45400000.0
+815.0,2,1,18,14.2,Colombo 03,apartment,0,54400000.0
+628.0,2,2,33,1.8,Kottawa,apartment,2,21800000.0
+1290.0,3,2,12,8.0,Nugegoda,apartment,0,48900000.0
+860.0,2,2,26,1.0,Kelaniya,house,1,24100000.0
+1038.0,3,3,19,11.2,Kelaniya,house,0,25500000.0
+1270.0,3,2,12,3.7,Battaramulla,house,0,53700000.0
+653.0,1,1,42,7.0,Kelaniya,house,1,13900000.0
+1415.0,3,3,35,7.5,Colombo 03,house,0,67600000.0
+1119.0,4,4,22,0.5,Colombo 03,house,1,77800000.0
+1313.0,3,3,5,14.5,Kottawa,house,2,27200000.0
+837.0,2,1,12,6.4,Maharagama,house,0,24000000.0
+1598.0,3,3,21,2.9,Kottawa,house,0,49700000.0
+1106.0,3,3,27,17.3,Kottawa,house,0,17700000.0
+1169.0,3,2,41,4.8,Nugegoda,annex,2,29500000.0
+955.0,1,1,32,0.8,Kottawa,house,0,26300000.0
+662.0,1,1,35,4.4,Nugegoda,house,0,26700000.0
+1128.0,3,2,44,10.2,Maharagama,house,2,23700000.0
+1359.0,3,3,29,6.8,Colombo 05,annex,1,41800000.0
+1031.0,2,2,7,0.2,Nugegoda,house,1,51100000.0
+788.0,1,1,6,3.1,Colombo 05,house,1,55200000.0
+950.0,3,2,16,9.1,Battaramulla,apartment,1,44400000.0
+1331.0,3,2,29,16.6,Battaramulla,house,2,49900000.0
+1465.0,4,4,28,5.8,Nugegoda,house,2,53200000.0
+1527.0,3,2,1,4.0,Nugegoda,house,1,65800000.0
+1553.0,4,4,34,0.8,Dehiwala,house,1,56100000.0
+759.0,2,1,4,6.2,Battaramulla,house,0,30700000.0
+1273.0,3,2,31,10.9,Nugegoda,house,2,38500000.0
+1178.0,2,1,34,4.1,Kelaniya,house,1,33000000.0
+975.0,2,2,26,9.7,Kelaniya,house,0,18800000.0
+586.0,2,1,9,9.5,Maharagama,house,1,21000000.0
+952.0,1,1,17,1.4,Nugegoda,house,0,40800000.0
+2033.0,4,4,29,1.0,Kelaniya,house,0,61300000.0
+1237.0,3,3,41,3.2,Kottawa,apartment,0,27000000.0
+1025.0,3,2,38,4.6,Colombo 03,annex,0,35800000.0
+808.0,3,2,36,15.0,Kottawa,annex,2,10300000.0
+1376.0,5,5,23,4.3,Maharagama,house,1,41500000.0
+1949.0,4,4,26,14.0,Kottawa,house,1,37900000.0
+1354.0,3,2,20,13.0,Colombo 05,apartment,2,68600000.0
+723.0,1,1,0,6.1,Kottawa,house,2,21000000.0
+784.0,2,1,21,3.3,Nugegoda,apartment,2,40900000.0
+733.0,2,1,40,2.1,Dehiwala,house,2,30300000.0
+2299.0,6,5,21,1.5,Kottawa,apartment,2,95400000.0
+1204.0,4,4,1,13.5,Colombo 03,apartment,2,83200000.0
+1413.0,3,3,44,1.3,Kottawa,apartment,1,37800000.0
+1250.0,3,3,39,4.3,Kelaniya,apartment,0,34200000.0
+1277.0,3,2,37,11.2,Nugegoda,apartment,2,47300000.0
+847.0,2,1,30,2.0,Maharagama,apartment,0,26600000.0
+774.0,2,2,32,7.0,Colombo 03,apartment,1,53100000.0
+731.0,1,1,2,3.6,Battaramulla,house,2,40800000.0
+1090.0,3,2,20,4.1,Dehiwala,apartment,2,40600000.0
+926.0,2,2,5,6.4,Kottawa,annex,1,23500000.0
+914.0,3,3,27,1.1,Kelaniya,house,1,28700000.0
+1138.0,1,1,44,17.6,Colombo 03,apartment,2,45900000.0
+616.0,1,1,18,3.9,Kottawa,house,2,16100000.0
+714.0,3,3,22,4.4,Kottawa,house,2,20700000.0
+1621.0,4,4,43,7.6,Nugegoda,house,2,49100000.0
+1763.0,5,5,19,0.8,Dehiwala,apartment,0,73000000.0
+1888.0,4,4,18,9.0,Dehiwala,house,0,61900000.0
+993.0,2,1,9,10.1,Battaramulla,house,0,40700000.0
+1067.0,3,3,33,9.5,Nugegoda,apartment,0,35900000.0
+1616.0,4,4,8,2.3,Maharagama,house,2,56600000.0
+632.0,1,1,8,3.1,Kelaniya,house,0,24000000.0
+1018.0,4,4,0,2.6,Nugegoda,house,2,55100000.0
+1273.0,4,3,7,2.5,Colombo 03,house,0,82500000.0
+997.0,3,3,12,3.2,Nugegoda,house,1,46000000.0
+1610.0,3,3,17,4.9,Dehiwala,annex,2,47500000.0
+1136.0,1,1,30,8.9,Colombo 05,apartment,1,57300000.0
+716.0,1,1,39,2.2,Battaramulla,house,1,28500000.0
+954.0,2,2,29,17.5,Nugegoda,apartment,1,28800000.0
+801.0,1,1,0,6.1,Dehiwala,house,0,35100000.0
+1583.0,3,3,32,6.7,Nugegoda,house,2,58700000.0
+1454.0,4,3,41,2.1,Colombo 03,house,0,85100000.0
+1428.0,2,2,31,5.5,Battaramulla,house,0,56200000.0
+1426.0,2,2,1,3.4,Nugegoda,house,0,65300000.0
+1505.0,3,2,20,5.6,Colombo 03,house,2,108500000.0
+2473.0,5,5,10,5.8,Kottawa,apartment,1,90800000.0
+1005.0,4,3,42,17.1,Kottawa,apartment,0,17600000.0
+1103.0,2,2,9,12.3,Nugegoda,annex,2,27500000.0
+1102.0,3,2,2,15.0,Dehiwala,apartment,2,36500000.0
+1210.0,3,2,9,5.5,Maharagama,house,2,46800000.0
+1232.0,3,2,24,3.1,Nugegoda,house,1,50300000.0
+1890.0,5,4,1,12.7,Colombo 03,house,2,102900000.0
+1880.0,6,5,38,4.4,Battaramulla,house,0,64100000.0
+1197.0,2,1,18,1.8,Colombo 03,annex,0,60300000.0
+1501.0,4,4,16,9.3,Nugegoda,apartment,0,65600000.0
+653.0,2,2,9,15.9,Nugegoda,house,2,24200000.0
+1359.0,2,1,22,15.7,Battaramulla,annex,1,30300000.0
+2150.0,4,3,11,8.1,Kelaniya,apartment,1,73200000.0
+372.0,1,1,31,8.8,Kelaniya,house,2,9500000.0
+1477.0,2,2,17,14.2,Battaramulla,apartment,0,55200000.0
+1552.0,3,2,37,2.0,Nugegoda,house,2,57000000.0
+1065.0,3,3,10,17.1,Nugegoda,house,1,39000000.0
+1443.0,3,2,10,5.6,Battaramulla,house,0,67300000.0
+972.0,2,2,31,6.8,Nugegoda,house,2,34800000.0
+2084.0,4,4,13,7.9,Maharagama,apartment,2,85500000.0
+1589.0,4,3,10,6.7,Nugegoda,house,0,54800000.0
+1274.0,3,2,0,12.5,Kelaniya,annex,2,22900000.0
+704.0,2,2,12,30.3,Battaramulla,house,2,15000000.0
+878.0,3,3,35,5.3,Nugegoda,house,0,29200000.0
+516.0,1,1,25,15.9,Nugegoda,annex,2,10300000.0
+1107.0,3,2,10,8.8,Battaramulla,apartment,0,54100000.0
+1254.0,3,2,15,1.7,Colombo 05,apartment,0,82300000.0
+1016.0,1,1,14,10.2,Battaramulla,apartment,2,43600000.0
+1007.0,3,3,13,10.8,Battaramulla,house,2,42400000.0
+973.0,2,1,1,5.3,Dehiwala,annex,2,34100000.0
+827.0,2,2,29,2.0,Maharagama,apartment,1,34700000.0
+1015.0,2,2,20,5.6,Maharagama,apartment,1,35200000.0
+1226.0,3,2,16,10.6,Kottawa,annex,1,20800000.0
+615.0,1,1,40,14.6,Battaramulla,annex,2,11400000.0
+1900.0,3,3,5,6.4,Maharagama,house,0,64300000.0
+973.0,2,1,8,25.5,Maharagama,apartment,1,23100000.0
+882.0,2,1,38,3.9,Dehiwala,house,0,28000000.0
+1521.0,4,4,36,8.1,Maharagama,house,0,39200000.0
+1666.0,4,3,8,9.0,Kottawa,apartment,2,49300000.0
+2085.0,4,3,14,5.8,Colombo 03,apartment,0,151900000.0
+1809.0,4,4,12,2.0,Kottawa,house,2,56600000.0
+702.0,1,1,4,3.0,Nugegoda,house,0,32900000.0
+1286.0,3,2,3,24.3,Kelaniya,house,2,24900000.0
+1557.0,4,3,41,1.0,Colombo 03,house,2,108400000.0
+1496.0,4,3,43,6.4,Colombo 05,house,0,67500000.0
+663.0,1,1,38,17.7,Kelaniya,house,0,13400000.0
+856.0,1,1,3,4.0,Maharagama,apartment,2,36600000.0
+880.0,3,3,21,4.3,Battaramulla,annex,2,27300000.0
+1470.0,4,3,0,1.9,Colombo 03,annex,1,68800000.0
+944.0,2,1,34,1.8,Colombo 03,house,1,66200000.0
+1366.0,3,3,3,1.2,Colombo 05,apartment,1,101100000.0
+1051.0,3,3,9,4.2,Nugegoda,house,1,45600000.0
+1477.0,2,1,1,10.2,Colombo 05,house,1,87700000.0
+1227.0,3,2,12,10.0,Dehiwala,apartment,1,53700000.0
+1279.0,4,4,41,8.0,Kottawa,house,2,27400000.0
+587.0,1,1,35,5.4,Kelaniya,house,0,15100000.0
+831.0,3,3,12,16.0,Dehiwala,house,1,26100000.0
+1450.0,3,3,0,10.6,Maharagama,house,0,50900000.0
+1023.0,1,1,31,3.0,Colombo 05,house,0,46000000.0
+781.0,2,2,0,4.8,Colombo 05,house,2,59000000.0
+681.0,1,1,27,4.4,Maharagama,apartment,0,25500000.0
+611.0,2,1,25,13.1,Nugegoda,house,2,19500000.0
+1317.0,4,4,24,6.1,Colombo 05,annex,0,42800000.0
+2269.0,4,4,37,12.9,Kelaniya,house,2,51700000.0
+615.0,2,2,37,7.5,Colombo 03,house,1,28100000.0
+1297.0,3,3,9,7.3,Kelaniya,house,1,39100000.0
+1010.0,2,2,44,5.8,Kelaniya,house,1,24400000.0
+1068.0,2,2,3,7.7,Battaramulla,apartment,0,53200000.0
+1214.0,3,2,32,7.2,Colombo 05,house,0,50900000.0
+658.0,2,2,5,22.9,Kottawa,house,1,16800000.0
+1155.0,2,2,29,0.5,Kottawa,house,0,32400000.0
+2081.0,4,3,22,1.7,Dehiwala,house,0,96400000.0
+1241.0,2,1,17,12.5,Nugegoda,house,2,46700000.0
+1176.0,2,2,0,8.5,Dehiwala,house,0,50900000.0
+1183.0,2,2,15,2.6,Maharagama,apartment,1,40100000.0
+1062.0,3,3,41,16.8,Battaramulla,house,0,34200000.0
+1488.0,2,2,17,5.1,Nugegoda,house,2,68200000.0
+1706.0,4,3,10,5.2,Dehiwala,apartment,0,79100000.0
+1022.0,3,3,14,9.4,Nugegoda,house,2,43300000.0
+680.0,1,1,41,32.0,Colombo 05,house,1,17000000.0
+1584.0,4,3,40,7.0,Nugegoda,house,1,54200000.0
+1082.0,2,1,16,2.5,Battaramulla,apartment,2,55800000.0
+1041.0,2,1,37,6.6,Battaramulla,house,2,34200000.0
+1572.0,3,3,8,8.7,Dehiwala,house,1,74200000.0
+1050.0,3,2,1,5.0,Dehiwala,house,1,41100000.0
+1668.0,3,3,7,3.7,Kottawa,apartment,1,63300000.0
+1768.0,4,3,31,10.2,Kottawa,house,0,39700000.0
+1665.0,3,3,42,3.2,Colombo 03,apartment,2,100900000.0
+1317.0,3,3,43,20.4,Dehiwala,apartment,1,35400000.0
+1135.0,2,1,31,12.3,Dehiwala,annex,2,23700000.0
+978.0,2,2,9,23.8,Nugegoda,house,1,33500000.0
+787.0,2,2,31,3.3,Kottawa,apartment,2,23400000.0
+1780.0,4,4,10,12.8,Maharagama,annex,0,37700000.0
+1152.0,2,1,9,9.3,Kelaniya,apartment,1,33400000.0
+932.0,1,1,6,2.2,Dehiwala,house,1,38400000.0
+1379.0,4,4,28,13.0,Colombo 03,house,2,71100000.0
+1870.0,5,4,22,3.8,Kottawa,house,2,64500000.0
+1190.0,2,2,3,6.2,Colombo 05,house,1,58400000.0
+1607.0,3,2,21,7.5,Kelaniya,apartment,0,42700000.0
+1674.0,5,5,5,3.5,Battaramulla,house,2,84000000.0
+1165.0,2,1,17,6.3,Battaramulla,annex,1,30800000.0
+1019.0,3,3,1,7.3,Maharagama,apartment,2,35100000.0
+1561.0,5,5,2,0.8,Kelaniya,apartment,1,68900000.0
+1240.0,3,3,27,8.5,Kottawa,apartment,1,29900000.0
+1229.0,2,2,18,22.8,Colombo 03,house,1,47100000.0
+1092.0,3,2,40,15.5,Battaramulla,house,1,28700000.0
+1222.0,3,2,16,14.4,Maharagama,house,2,32500000.0
+949.0,2,2,33,2.4,Colombo 03,apartment,2,71900000.0
+947.0,2,1,5,7.1,Kottawa,house,2,24400000.0
+2401.0,5,4,4,2.6,Dehiwala,annex,0,72500000.0
+1090.0,3,2,24,2.0,Colombo 03,house,1,68700000.0
+1449.0,2,1,3,2.2,Kottawa,apartment,2,46500000.0
+997.0,2,2,40,10.8,Nugegoda,house,1,28600000.0
+1795.0,4,4,12,12.9,Colombo 03,apartment,1,121700000.0
+1265.0,3,3,16,8.1,Kelaniya,annex,0,24200000.0
+1058.0,1,1,19,11.8,Nugegoda,house,2,41200000.0
+578.0,3,3,37,2.0,Maharagama,house,0,13100000.0
+901.0,2,1,8,3.1,Colombo 05,house,2,53200000.0
+1471.0,4,3,13,8.9,Kottawa,house,1,40000000.0
+518.0,1,1,1,11.1,Kottawa,apartment,0,13800000.0
+818.0,1,1,44,8.8,Dehiwala,apartment,0,25800000.0
+363.0,1,1,34,1.4,Battaramulla,apartment,1,16900000.0
+504.0,1,1,16,14.1,Nugegoda,house,1,14100000.0
+1213.0,3,2,35,3.2,Colombo 03,house,1,69800000.0
+707.0,2,1,21,1.9,Battaramulla,apartment,2,33000000.0
+1231.0,3,2,18,9.1,Maharagama,house,0,36100000.0
+1622.0,4,3,8,18.2,Maharagama,apartment,1,42700000.0
+998.0,2,2,28,11.9,Colombo 05,house,0,35900000.0
+1091.0,2,2,8,7.0,Colombo 05,annex,2,43800000.0
+881.0,2,2,2,3.5,Kottawa,annex,2,24000000.0
+1215.0,3,3,26,15.9,Kottawa,house,0,19000000.0
+1101.0,2,1,12,0.9,Kelaniya,apartment,1,45800000.0
+711.0,1,1,27,13.1,Battaramulla,apartment,2,24700000.0
+934.0,2,1,11,6.4,Battaramulla,house,1,40400000.0
+1751.0,4,4,15,2.7,Kottawa,house,1,43100000.0
+1753.0,6,5,2,9.4,Colombo 05,apartment,0,104100000.0
+1150.0,2,1,22,4.8,Colombo 05,apartment,0,67900000.0
+422.0,1,1,34,3.9,Colombo 05,house,2,27200000.0
+1503.0,3,2,7,3.5,Nugegoda,annex,2,52900000.0
+693.0,2,2,22,10.7,Maharagama,apartment,0,16300000.0
+900.0,2,1,8,3.2,Colombo 03,annex,0,44800000.0
+1117.0,2,1,19,24.5,Maharagama,house,0,22000000.0
+1867.0,4,3,33,10.3,Colombo 03,house,0,78500000.0
+1006.0,2,1,3,5.2,Battaramulla,house,0,35400000.0
+1369.0,3,2,2,4.0,Colombo 03,house,1,81900000.0
+603.0,2,2,26,6.9,Nugegoda,house,2,24000000.0
+1195.0,2,2,4,10.1,Colombo 05,apartment,2,70100000.0
+1568.0,3,2,23,7.1,Battaramulla,house,1,69100000.0
+957.0,3,3,24,14.3,Dehiwala,house,0,32300000.0
+1042.0,4,3,26,7.1,Dehiwala,apartment,0,42600000.0
+1832.0,5,4,29,12.4,Kottawa,annex,0,28600000.0
+968.0,2,2,18,11.3,Maharagama,apartment,2,35300000.0
+1281.0,2,2,5,5.1,Dehiwala,apartment,2,65600000.0
+830.0,1,1,15,6.8,Dehiwala,house,1,33700000.0
+1072.0,2,1,17,12.2,Dehiwala,house,0,27000000.0
+758.0,1,1,2,1.6,Colombo 05,house,0,45000000.0
+637.0,1,1,38,9.7,Colombo 05,house,2,24600000.0
+928.0,2,1,34,8.1,Maharagama,annex,0,19500000.0
+1662.0,4,4,33,1.1,Kelaniya,apartment,1,47000000.0
+1203.0,3,2,21,0.3,Kottawa,house,2,33500000.0
+1434.0,4,3,38,1.0,Kelaniya,house,2,39900000.0
+741.0,2,2,10,5.2,Dehiwala,house,2,38000000.0
+2305.0,6,5,16,5.2,Colombo 05,house,2,162500000.0
+1536.0,5,5,7,6.0,Colombo 03,house,1,103200000.0
+778.0,2,2,21,8.1,Kelaniya,apartment,2,24700000.0
+933.0,3,2,14,1.2,Maharagama,annex,2,24800000.0
+641.0,2,2,10,9.4,Colombo 05,apartment,0,37600000.0
+616.0,1,1,42,13.5,Nugegoda,apartment,0,14400000.0
+1260.0,3,3,1,6.9,Kottawa,apartment,1,46500000.0
+498.0,1,1,20,6.9,Dehiwala,house,1,18500000.0
+1146.0,2,2,26,7.3,Dehiwala,house,0,36400000.0
+848.0,3,3,20,16.4,Kelaniya,apartment,2,19500000.0
+1325.0,4,4,21,6.9,Colombo 05,house,0,68500000.0
+1141.0,2,2,6,6.3,Maharagama,apartment,2,52800000.0
+666.0,2,1,20,5.1,Colombo 05,apartment,2,48300000.0
+1002.0,1,1,39,3.1,Kottawa,house,2,23700000.0
+1147.0,4,4,0,4.5,Battaramulla,apartment,1,66900000.0
+1123.0,2,1,18,5.4,Dehiwala,house,1,39900000.0
+1058.0,3,3,21,8.6,Colombo 03,house,1,56900000.0
+1684.0,4,4,4,7.6,Colombo 05,house,1,93500000.0
+1609.0,4,4,15,2.3,Colombo 03,house,0,116100000.0
+737.0,1,1,4,2.8,Colombo 05,apartment,0,52600000.0
+670.0,1,1,7,5.4,Kelaniya,apartment,0,22600000.0
+694.0,2,1,14,7.9,Nugegoda,house,1,23000000.0
+1017.0,3,3,14,5.1,Kelaniya,house,1,32600000.0
+1176.0,3,3,8,17.0,Maharagama,annex,1,27400000.0
+2058.0,5,5,24,2.0,Nugegoda,house,0,90800000.0
+798.0,3,2,21,4.5,Kottawa,apartment,0,26500000.0
+1093.0,3,2,28,1.8,Colombo 03,annex,2,56800000.0
+1006.0,3,3,24,4.9,Colombo 03,apartment,0,74100000.0
+1287.0,2,2,35,9.0,Colombo 05,house,0,46100000.0
+1069.0,3,3,37,11.6,Colombo 05,house,1,39400000.0
+810.0,2,1,28,0.7,Dehiwala,house,1,38400000.0
+1149.0,4,4,14,3.1,Kottawa,apartment,2,43100000.0
+1996.0,3,3,12,23.8,Nugegoda,house,1,51700000.0
+1071.0,1,1,17,3.8,Battaramulla,apartment,2,55900000.0
+1961.0,4,3,15,4.5,Kelaniya,apartment,1,73100000.0
+1055.0,3,3,13,12.4,Kottawa,apartment,2,29600000.0
+1660.0,4,3,40,6.9,Kelaniya,house,2,46200000.0
+894.0,2,2,42,2.4,Kelaniya,house,1,22500000.0
+1299.0,4,4,6,2.8,Colombo 03,house,0,106400000.0
+1631.0,4,3,40,0.6,Colombo 05,house,1,88800000.0
+1469.0,3,3,23,4.2,Colombo 03,apartment,2,96500000.0
+2044.0,5,4,9,4.7,Battaramulla,house,1,118700000.0
+2928.0,6,5,44,9.1,Colombo 03,apartment,2,208600000.0
+650.0,1,1,29,4.3,Dehiwala,house,2,23600000.0
+732.0,1,1,14,9.8,Colombo 05,annex,1,24600000.0
+662.0,2,2,5,1.8,Maharagama,house,1,27800000.0
+2154.0,5,4,18,4.5,Nugegoda,house,0,85200000.0
+886.0,2,2,33,9.2,Battaramulla,house,1,30800000.0
+971.0,2,2,5,11.0,Kottawa,apartment,0,31200000.0
+1317.0,3,2,36,12.2,Colombo 05,house,0,44300000.0
+1080.0,3,3,24,5.6,Kelaniya,house,1,27800000.0
+1243.0,2,1,10,4.4,Battaramulla,house,1,57200000.0
+889.0,2,2,0,1.2,Maharagama,house,0,35000000.0
+1817.0,5,4,43,1.9,Kelaniya,house,0,54600000.0
+747.0,2,1,40,16.6,Kelaniya,house,2,16300000.0
+1057.0,3,2,37,3.4,Colombo 03,apartment,0,61300000.0
+1203.0,1,1,33,15.9,Maharagama,house,1,28300000.0
+1381.0,3,3,22,3.3,Kottawa,annex,2,26100000.0
+1254.0,3,2,31,5.9,Kottawa,house,0,35100000.0
+983.0,3,3,4,9.2,Kelaniya,apartment,2,30900000.0
+856.0,2,1,32,2.5,Dehiwala,house,0,27900000.0
+2018.0,4,3,17,18.9,Maharagama,apartment,0,56600000.0
+694.0,1,1,15,10.0,Maharagama,house,2,17100000.0
+1469.0,3,2,21,5.7,Maharagama,annex,2,31500000.0
+710.0,2,2,35,3.7,Maharagama,house,2,16200000.0
+1288.0,3,3,37,7.2,Kottawa,apartment,0,33000000.0
+1529.0,3,3,12,11.5,Maharagama,house,2,41000000.0
+684.0,2,2,19,3.6,Colombo 05,house,0,43500000.0
+1387.0,2,2,16,10.0,Nugegoda,house,2,60900000.0
+875.0,2,2,0,20.7,Kottawa,annex,2,12400000.0
+487.0,1,1,18,3.3,Nugegoda,house,0,26200000.0
+1451.0,4,4,16,5.9,Kelaniya,house,0,36200000.0
+756.0,3,2,44,14.7,Dehiwala,house,1,17000000.0
+864.0,1,1,16,5.8,Kelaniya,house,2,24500000.0
+653.0,2,1,21,17.7,Colombo 03,annex,0,20800000.0
+853.0,2,2,30,4.4,Kelaniya,house,0,24400000.0
+1793.0,4,3,42,11.6,Colombo 03,apartment,1,110700000.0
+2040.0,4,3,10,2.1,Dehiwala,house,2,96600000.0
+815.0,2,2,36,9.6,Battaramulla,apartment,2,30100000.0
+1025.0,2,1,6,7.7,Nugegoda,house,2,44100000.0
+1199.0,2,2,16,3.0,Dehiwala,house,1,55100000.0
+755.0,2,1,18,7.7,Battaramulla,apartment,1,29700000.0
+1364.0,3,2,30,2.0,Nugegoda,house,0,49500000.0
+1798.0,3,2,27,7.5,Battaramulla,apartment,2,97600000.0
+711.0,1,1,43,11.0,Kelaniya,house,1,13500000.0
+1759.0,4,3,12,8.0,Maharagama,house,0,46100000.0
+717.0,1,1,31,4.2,Dehiwala,house,1,32300000.0
+986.0,3,3,19,4.3,Nugegoda,house,2,44900000.0
+2625.0,6,5,0,15.2,Nugegoda,house,0,105100000.0
+2102.0,4,4,31,3.3,Dehiwala,house,0,63200000.0
+678.0,2,1,30,10.3,Maharagama,house,2,22100000.0
+1467.0,3,2,28,3.1,Kottawa,house,0,24900000.0
+687.0,1,1,1,2.0,Colombo 03,house,0,51600000.0
+1312.0,3,3,0,1.4,Nugegoda,apartment,1,89800000.0
+951.0,3,3,3,3.3,Battaramulla,annex,1,38600000.0
+1357.0,3,3,2,4.8,Kelaniya,house,2,50900000.0
+1229.0,2,1,0,8.7,Kottawa,apartment,2,48000000.0
+1193.0,3,3,21,8.1,Dehiwala,house,0,40600000.0
+1023.0,2,1,34,5.6,Kottawa,house,0,20600000.0
+2402.0,6,5,3,3.5,Battaramulla,house,2,116000000.0
+924.0,2,1,20,2.8,Kottawa,apartment,1,24900000.0
+869.0,2,1,36,2.0,Battaramulla,house,0,33100000.0
+1898.0,3,2,8,5.4,Kelaniya,apartment,2,56300000.0
+761.0,2,2,27,4.1,Battaramulla,apartment,2,40000000.0
+1564.0,3,3,25,15.2,Colombo 03,house,1,60400000.0
+982.0,2,1,1,10.4,Kelaniya,apartment,2,30400000.0
+813.0,2,2,17,17.3,Kottawa,apartment,2,17400000.0
+1634.0,3,3,24,1.7,Maharagama,house,1,53300000.0
+1220.0,2,1,7,6.8,Nugegoda,house,0,48300000.0
+1124.0,3,2,16,15.6,Colombo 03,apartment,1,75800000.0
+1171.0,1,1,36,12.2,Colombo 03,apartment,0,56400000.0
+1396.0,4,4,1,4.9,Maharagama,apartment,1,48900000.0
+660.0,1,1,29,4.5,Colombo 05,apartment,1,39500000.0
+1605.0,3,3,38,11.3,Battaramulla,house,1,50400000.0
+600.0,1,1,39,4.7,Kottawa,house,0,13500000.0
+748.0,2,1,4,10.6,Maharagama,house,2,23200000.0
+1426.0,4,4,0,15.8,Colombo 03,house,1,76300000.0
+1570.0,3,2,42,22.0,Kottawa,house,2,24900000.0
+909.0,2,1,12,18.7,Kottawa,house,0,16200000.0
+1474.0,2,1,30,16.1,Colombo 03,house,2,76100000.0
+977.0,3,2,6,8.1,Kottawa,apartment,2,40800000.0
+617.0,2,2,26,4.3,Battaramulla,annex,0,15900000.0
+878.0,1,1,35,8.1,Maharagama,house,0,22300000.0
+673.0,2,2,27,3.5,Battaramulla,apartment,2,34300000.0
+1093.0,3,3,4,2.9,Kelaniya,house,1,40700000.0
+1207.0,3,3,36,15.0,Colombo 05,house,1,48500000.0
+1273.0,2,1,6,8.5,Dehiwala,apartment,0,47000000.0
+686.0,1,1,18,4.6,Colombo 05,house,2,32400000.0
+1276.0,2,1,32,4.9,Nugegoda,house,1,40000000.0
+1335.0,5,4,1,16.1,Nugegoda,house,2,52800000.0
+1751.0,4,3,1,7.8,Kottawa,house,2,49400000.0
+900.0,2,1,34,4.8,Kelaniya,annex,1,15200000.0
+754.0,2,2,29,3.9,Dehiwala,house,2,28100000.0
+826.0,3,2,0,6.6,Kottawa,house,0,25200000.0
+1172.0,3,3,4,17.7,Colombo 03,annex,2,53800000.0
+1083.0,2,1,4,2.8,Nugegoda,annex,1,33200000.0
+1028.0,2,2,0,13.6,Kottawa,apartment,1,24800000.0
+897.0,1,1,13,26.5,Kelaniya,apartment,0,17400000.0
+1351.0,3,3,43,8.8,Kelaniya,house,0,29800000.0
+1323.0,4,4,40,0.9,Kelaniya,house,2,35600000.0
+995.0,3,2,22,3.5,Battaramulla,house,0,45200000.0
+2480.0,6,5,0,2.4,Nugegoda,apartment,1,140300000.0
+687.0,3,3,24,9.2,Dehiwala,apartment,1,22900000.0
+910.0,3,2,4,3.8,Kelaniya,house,1,29200000.0
+769.0,1,1,27,2.9,Dehiwala,annex,2,25000000.0
+838.0,1,1,26,29.7,Dehiwala,house,0,18200000.0
+1005.0,3,2,33,5.5,Battaramulla,house,1,39300000.0
+1224.0,2,1,10,5.9,Colombo 05,house,2,97600000.0
+1105.0,3,3,19,9.8,Kottawa,house,2,29000000.0
+2928.0,6,5,12,13.4,Dehiwala,apartment,1,111700000.0
+620.0,1,1,25,3.7,Kottawa,apartment,0,17100000.0
+966.0,2,2,26,11.6,Colombo 03,annex,1,34700000.0
+1368.0,4,4,23,24.5,Battaramulla,house,1,37100000.0
+411.0,1,1,8,9.6,Colombo 05,house,2,20800000.0
+1411.0,2,2,21,11.7,Dehiwala,apartment,2,57600000.0
+1790.0,4,4,30,12.9,Dehiwala,apartment,0,61700000.0
+974.0,2,2,33,3.2,Colombo 03,apartment,0,53500000.0
+860.0,2,1,26,1.0,Kottawa,annex,1,14500000.0
+919.0,2,2,3,7.8,Kottawa,house,0,24100000.0
+1232.0,2,2,21,2.0,Colombo 03,apartment,2,120100000.0
+1152.0,2,2,33,14.7,Kottawa,house,0,26900000.0
+1352.0,2,2,21,10.0,Dehiwala,apartment,2,33100000.0
+817.0,2,2,15,3.2,Kelaniya,house,2,27200000.0
+1508.0,3,3,37,2.7,Maharagama,apartment,2,52200000.0
+1049.0,3,3,4,5.5,Dehiwala,apartment,1,44000000.0
+2667.0,6,5,16,9.7,Colombo 03,apartment,0,162900000.0
+770.0,1,1,39,2.6,Nugegoda,house,0,25700000.0
+1797.0,4,4,20,10.4,Dehiwala,apartment,0,63100000.0
+854.0,1,1,4,16.9,Kottawa,apartment,2,21400000.0
+704.0,2,1,11,7.6,Colombo 05,house,1,33300000.0
+1088.0,1,1,11,8.3,Maharagama,house,0,32000000.0
+725.0,1,1,13,10.9,Colombo 05,house,0,33100000.0
+1243.0,2,1,6,3.9,Nugegoda,house,1,61900000.0
+1549.0,3,2,36,2.7,Colombo 03,house,2,99900000.0
+927.0,2,2,18,7.5,Battaramulla,house,0,39600000.0
+819.0,1,1,29,8.7,Battaramulla,house,1,31400000.0
+1543.0,4,3,34,0.4,Dehiwala,annex,1,50500000.0
+766.0,2,2,42,6.3,Battaramulla,house,2,26800000.0
+636.0,2,2,12,4.9,Colombo 05,house,2,42300000.0
+1498.0,4,3,1,4.8,Maharagama,house,2,57400000.0
+1171.0,2,2,31,4.5,Colombo 05,annex,0,48100000.0
+1078.0,2,2,33,7.3,Maharagama,house,2,32400000.0
+791.0,3,3,8,2.8,Battaramulla,house,2,35500000.0
+1381.0,2,2,41,3.6,Colombo 03,apartment,2,89600000.0
+1428.0,4,4,32,11.9,Colombo 03,house,1,69400000.0
+553.0,3,3,25,0.4,Dehiwala,apartment,0,22400000.0
+3023.0,6,5,23,8.0,Colombo 05,house,2,146400000.0
+673.0,1,1,14,4.4,Kelaniya,house,0,15300000.0
+868.0,2,2,11,13.7,Nugegoda,house,1,28100000.0
+927.0,3,2,28,11.9,Battaramulla,house,0,32600000.0
+543.0,2,1,12,16.6,Nugegoda,annex,2,13600000.0
+780.0,2,2,4,10.9,Kelaniya,apartment,0,21400000.0
+885.0,1,1,28,8.3,Kelaniya,house,2,24100000.0
+958.0,3,2,4,1.4,Nugegoda,house,0,53000000.0
+828.0,2,2,11,5.3,Nugegoda,house,0,31300000.0
+1640.0,4,4,43,12.9,Maharagama,house,2,31900000.0
+1226.0,3,3,13,12.6,Battaramulla,annex,1,31600000.0
+1515.0,3,3,35,14.4,Nugegoda,house,2,53400000.0
+975.0,2,2,35,7.4,Colombo 03,apartment,1,68100000.0
+1387.0,3,3,22,4.5,Maharagama,house,1,43600000.0
+1174.0,2,2,18,0.7,Nugegoda,house,1,59000000.0
+1429.0,4,3,40,10.4,Colombo 05,house,0,56100000.0
+759.0,2,1,5,12.3,Maharagama,house,2,29600000.0
+1657.0,4,3,14,2.7,Kelaniya,house,1,56300000.0
+1170.0,2,2,10,4.0,Battaramulla,house,1,45100000.0
+1110.0,1,1,44,4.5,Dehiwala,house,0,33700000.0
+1781.0,5,5,18,0.4,Dehiwala,house,1,79700000.0
+993.0,2,2,3,5.2,Nugegoda,house,1,39900000.0
+965.0,3,3,23,7.9,Kottawa,house,2,25500000.0
+1741.0,4,3,28,3.2,Kelaniya,apartment,1,51400000.0
+956.0,2,1,43,2.7,Dehiwala,house,0,34700000.0
+1021.0,2,2,0,6.1,Battaramulla,house,2,44000000.0
+646.0,1,1,16,10.0,Colombo 03,house,0,35200000.0
+795.0,1,1,28,2.6,Colombo 05,apartment,2,57200000.0
+1560.0,4,4,9,27.5,Kelaniya,apartment,2,31800000.0
+1194.0,3,2,38,17.6,Colombo 03,apartment,0,53600000.0
+749.0,2,1,10,7.8,Battaramulla,apartment,2,32300000.0
+891.0,3,2,41,18.7,Kottawa,house,0,13600000.0
+790.0,2,1,31,5.6,Colombo 05,apartment,1,40300000.0
+1243.0,2,1,39,10.8,Dehiwala,house,0,34500000.0
+1290.0,3,3,2,5.1,Nugegoda,house,1,77900000.0
+886.0,2,2,38,10.7,Colombo 03,house,1,47300000.0
+757.0,2,1,23,3.8,Kelaniya,annex,1,16000000.0
+610.0,1,1,35,11.3,Maharagama,house,1,14400000.0
+1818.0,3,2,25,10.7,Maharagama,apartment,1,50600000.0
+995.0,2,2,12,17.6,Colombo 05,apartment,1,46400000.0
+1331.0,3,2,21,10.0,Nugegoda,house,0,49000000.0
+756.0,3,3,28,7.5,Kottawa,house,0,17800000.0
+965.0,3,2,29,5.0,Colombo 03,house,1,53900000.0
+731.0,4,4,42,2.8,Kelaniya,apartment,0,20400000.0
+1371.0,3,2,3,3.1,Dehiwala,house,0,65700000.0
+1436.0,3,2,16,7.6,Maharagama,house,0,49700000.0
+1453.0,3,2,18,5.3,Kottawa,house,0,43500000.0
+827.0,2,2,6,5.7,Kelaniya,house,0,23500000.0
+1136.0,3,2,9,1.8,Maharagama,apartment,1,34200000.0
+715.0,1,1,34,4.0,Nugegoda,house,2,24300000.0
+1145.0,2,2,13,7.6,Battaramulla,house,0,39500000.0
+1436.0,3,3,44,7.5,Colombo 03,house,0,71500000.0
+955.0,2,1,39,4.2,Nugegoda,apartment,2,34900000.0
+1038.0,4,3,0,5.4,Nugegoda,house,1,43600000.0
+784.0,3,3,17,2.8,Kelaniya,apartment,1,25600000.0
+819.0,4,3,22,5.1,Kottawa,house,2,33200000.0
+823.0,2,1,27,2.3,Kottawa,house,0,26400000.0
+852.0,3,3,0,12.9,Colombo 05,apartment,1,45300000.0
+1533.0,3,2,26,1.8,Battaramulla,house,0,81000000.0
+853.0,2,1,26,1.7,Dehiwala,house,0,33800000.0
+1087.0,2,1,22,8.2,Kottawa,house,2,25500000.0
+1457.0,5,5,2,11.4,Kelaniya,annex,2,30800000.0
+1220.0,3,3,12,14.9,Battaramulla,house,2,39500000.0
+2704.0,6,5,31,6.3,Maharagama,apartment,1,67800000.0
+1390.0,3,3,32,5.0,Battaramulla,house,0,40500000.0
+980.0,2,1,10,8.1,Colombo 03,annex,1,50000000.0
+664.0,3,2,17,3.6,Kottawa,apartment,0,19800000.0
+1661.0,4,3,35,8.4,Kottawa,apartment,0,34500000.0
+935.0,4,4,16,11.1,Kelaniya,apartment,2,28400000.0
+831.0,2,1,35,9.9,Colombo 03,house,0,34200000.0
+791.0,2,1,19,5.4,Maharagama,annex,0,15000000.0
+739.0,2,2,42,0.8,Nugegoda,annex,0,20200000.0
+1010.0,2,2,44,6.5,Maharagama,house,1,32900000.0
+913.0,3,2,32,4.8,Maharagama,apartment,1,25400000.0
+1172.0,3,3,34,7.2,Colombo 03,apartment,2,64600000.0
+2376.0,5,4,11,7.5,Nugegoda,house,2,97800000.0
+1120.0,3,2,19,7.2,Kottawa,annex,0,21000000.0
+2018.0,4,4,14,7.1,Colombo 03,house,1,133400000.0
+979.0,2,2,30,1.6,Nugegoda,house,1,38200000.0
+1012.0,1,1,35,14.1,Maharagama,apartment,2,26100000.0
+487.0,1,1,32,1.9,Kelaniya,house,0,13700000.0
+1678.0,4,3,22,4.7,Nugegoda,house,2,86900000.0
+810.0,2,1,29,11.2,Kelaniya,apartment,2,23800000.0
+1438.0,4,3,34,13.6,Kottawa,house,0,24800000.0
+461.0,1,1,37,8.9,Nugegoda,house,0,12100000.0
+860.0,1,1,40,6.3,Kelaniya,annex,2,16300000.0
+1143.0,2,2,17,5.1,Kottawa,apartment,0,28700000.0
+1015.0,2,1,30,8.4,Dehiwala,annex,2,25900000.0
+814.0,2,1,1,4.0,Kelaniya,house,2,30800000.0
+1171.0,3,2,3,7.4,Nugegoda,house,2,58900000.0
+1419.0,3,2,34,1.6,Kelaniya,house,0,34000000.0
+658.0,3,3,28,8.4,Maharagama,apartment,0,21500000.0
+1300.0,3,2,31,0.9,Kottawa,apartment,0,43600000.0
+1593.0,3,3,27,15.9,Kelaniya,apartment,0,34200000.0
+1540.0,3,2,44,3.1,Dehiwala,house,2,49100000.0
+1103.0,2,1,6,15.7,Dehiwala,house,0,34600000.0
+984.0,2,2,0,3.5,Colombo 05,house,2,66200000.0
+1367.0,3,2,20,5.0,Maharagama,apartment,2,56300000.0
+1031.0,3,2,7,12.9,Kottawa,house,1,25200000.0
+1692.0,3,3,13,3.0,Kelaniya,house,1,55700000.0
+2465.0,6,5,31,0.5,Nugegoda,apartment,0,119100000.0
+726.0,2,1,33,25.5,Nugegoda,annex,1,11100000.0
+1235.0,4,3,10,5.2,Kottawa,house,2,37500000.0
+1062.0,3,2,3,10.2,Colombo 05,house,0,48800000.0
+542.0,1,1,21,7.9,Battaramulla,apartment,2,24300000.0
+1258.0,3,2,4,11.7,Colombo 05,apartment,1,68700000.0
+1044.0,2,2,8,8.3,Kottawa,apartment,1,30600000.0
+1464.0,3,3,25,1.3,Colombo 03,house,0,84100000.0
+1500.0,4,3,7,6.2,Dehiwala,apartment,0,65100000.0
+1164.0,2,1,33,12.1,Kottawa,house,1,22200000.0
+1520.0,2,1,21,5.1,Battaramulla,house,1,63100000.0
+708.0,1,1,30,7.8,Colombo 05,annex,1,23600000.0
+1071.0,2,2,36,4.7,Colombo 05,apartment,0,68000000.0
+1651.0,4,4,36,5.1,Dehiwala,house,2,55400000.0
+1471.0,3,3,42,2.8,Colombo 05,house,1,65400000.0
+1032.0,2,2,11,5.6,Dehiwala,apartment,2,47000000.0
+1274.0,4,3,26,8.6,Colombo 05,apartment,1,59500000.0
+826.0,2,2,24,5.6,Colombo 03,house,1,39500000.0
+1880.0,3,3,3,5.5,Dehiwala,apartment,0,82100000.0
+1523.0,3,2,33,3.5,Battaramulla,house,0,57900000.0
+1145.0,2,1,7,3.1,Colombo 03,house,1,85700000.0
+1255.0,3,3,8,10.2,Dehiwala,house,0,43300000.0
+1294.0,3,3,31,10.1,Colombo 03,house,0,59600000.0
+1362.0,2,2,17,9.3,Colombo 03,house,1,83500000.0
+996.0,3,3,34,13.2,Nugegoda,house,2,29400000.0
+1391.0,4,4,24,0.9,Kottawa,house,1,38000000.0
+2188.0,6,5,17,5.6,Dehiwala,apartment,0,97500000.0
+1492.0,3,2,43,4.9,Dehiwala,house,1,48400000.0
+976.0,3,2,25,4.6,Colombo 03,house,0,69100000.0
+973.0,2,2,41,3.6,Colombo 05,apartment,1,45400000.0
+1188.0,2,2,7,6.5,Colombo 05,house,0,80300000.0
+1864.0,5,4,1,0.3,Maharagama,house,2,83900000.0
+1284.0,3,3,10,2.8,Dehiwala,house,2,51700000.0
+586.0,2,2,16,3.9,Kottawa,house,1,16300000.0
+771.0,1,1,19,12.5,Nugegoda,house,2,25300000.0
+772.0,2,2,28,6.1,Colombo 05,apartment,2,47100000.0
+1372.0,3,3,41,1.0,Colombo 05,house,1,65700000.0
+707.0,2,2,37,0.7,Colombo 05,house,0,32800000.0
+1599.0,3,3,22,18.4,Battaramulla,house,0,48700000.0
+1986.0,4,4,41,22.2,Maharagama,apartment,2,39800000.0
+1489.0,3,2,39,8.4,Kottawa,annex,1,17400000.0
+537.0,1,1,2,4.5,Colombo 03,annex,1,31600000.0
+817.0,2,2,5,7.1,Dehiwala,apartment,0,34500000.0
+1001.0,2,2,44,6.9,Colombo 03,apartment,1,55500000.0
+909.0,2,1,40,23.9,Battaramulla,house,1,23300000.0
+795.0,2,1,26,13.3,Colombo 05,house,1,35900000.0
+828.0,2,2,33,6.5,Nugegoda,house,1,38600000.0
+1132.0,2,2,10,13.2,Colombo 05,annex,2,35900000.0
+914.0,3,2,37,1.8,Colombo 05,house,2,54200000.0
+982.0,2,1,36,1.6,Nugegoda,house,0,34500000.0
+1408.0,2,1,19,11.4,Kelaniya,apartment,0,38700000.0
+495.0,1,1,3,9.1,Maharagama,apartment,1,20100000.0
+623.0,2,1,20,3.2,Colombo 05,house,1,33300000.0
+924.0,2,2,32,15.8,Nugegoda,house,1,35300000.0
+950.0,2,2,22,10.2,Battaramulla,house,0,36100000.0
+884.0,1,1,44,2.0,Kelaniya,house,0,21200000.0
+1102.0,2,2,4,4.5,Colombo 03,house,2,59100000.0
+962.0,2,1,43,0.3,Maharagama,house,2,30800000.0
+1864.0,5,5,20,14.3,Nugegoda,apartment,2,82300000.0
+764.0,1,1,1,7.9,Kelaniya,house,0,23300000.0
+1134.0,4,3,28,0.7,Kottawa,house,1,35200000.0
+1000.0,2,2,20,5.7,Kottawa,house,2,27200000.0
+1074.0,3,2,21,3.3,Nugegoda,apartment,1,49400000.0
+978.0,1,1,11,8.5,Colombo 03,annex,0,41100000.0
+1492.0,3,3,16,1.7,Dehiwala,apartment,0,65400000.0
+1249.0,4,3,36,9.4,Battaramulla,house,1,41900000.0
+739.0,2,2,25,17.0,Colombo 05,house,2,29500000.0
+1683.0,3,3,41,7.8,Nugegoda,house,0,56100000.0
+1308.0,4,4,10,3.3,Maharagama,house,1,46500000.0
+969.0,3,3,25,5.3,Nugegoda,house,2,44400000.0
+1437.0,3,2,7,0.6,Colombo 03,house,0,140000000.0
+879.0,2,2,3,5.9,Battaramulla,house,0,37300000.0
+1171.0,3,3,19,6.1,Maharagama,apartment,2,51900000.0
+742.0,1,1,35,10.2,Nugegoda,house,2,26800000.0
+1438.0,3,2,28,8.5,Kottawa,apartment,1,34900000.0
+1249.0,3,3,14,5.7,Colombo 05,house,0,79300000.0
+1096.0,3,3,1,5.2,Battaramulla,apartment,1,62100000.0
+1321.0,2,2,35,11.4,Dehiwala,apartment,1,47500000.0
+638.0,1,1,27,18.4,Colombo 03,annex,0,14300000.0
+1458.0,4,4,2,7.7,Colombo 05,apartment,0,95100000.0
+838.0,2,1,32,24.8,Kottawa,annex,2,9200000.0
+1988.0,5,4,14,19.1,Colombo 05,apartment,1,91300000.0
+1079.0,3,3,0,3.5,Kelaniya,apartment,2,45200000.0
+700.0,2,1,40,1.4,Maharagama,apartment,0,23700000.0
+2411.0,6,5,5,4.2,Nugegoda,house,2,121500000.0
+1393.0,4,4,6,5.6,Battaramulla,house,2,72900000.0
+763.0,1,1,37,2.2,Colombo 03,apartment,2,51600000.0
+1202.0,3,2,40,4.0,Kottawa,annex,2,25900000.0
+1564.0,3,2,10,15.3,Colombo 05,house,2,78500000.0
+372.0,1,1,39,11.5,Kelaniya,apartment,1,8000000.0
+1164.0,3,2,18,7.4,Battaramulla,house,1,49200000.0
+1100.0,2,1,9,4.1,Dehiwala,house,1,41700000.0
+1114.0,2,1,39,11.8,Colombo 03,annex,1,40700000.0
+628.0,1,1,15,8.7,Maharagama,house,1,16900000.0
+999.0,2,1,15,12.1,Dehiwala,apartment,2,37800000.0
+646.0,2,1,10,1.5,Colombo 03,house,2,48700000.0
+1243.0,3,3,24,4.3,Dehiwala,house,0,51000000.0
+897.0,2,1,40,19.4,Dehiwala,house,1,19200000.0
+1168.0,3,3,36,6.9,Dehiwala,house,0,39200000.0
+1096.0,2,1,42,12.5,Colombo 03,house,2,44000000.0
+1178.0,3,3,25,4.9,Battaramulla,annex,1,38500000.0
+925.0,1,1,0,5.6,Kottawa,house,2,29100000.0
+1096.0,4,4,30,6.0,Kottawa,house,1,25800000.0
+1165.0,4,4,37,7.7,Kelaniya,apartment,1,31300000.0
+1767.0,4,4,3,13.4,Maharagama,house,1,53300000.0
+1209.0,2,2,37,2.3,Maharagama,house,1,34800000.0
+1407.0,3,2,10,6.0,Nugegoda,house,0,69600000.0
+1417.0,2,2,15,11.4,Colombo 05,house,0,74100000.0
+1088.0,3,2,24,1.4,Colombo 05,apartment,2,59100000.0
+1363.0,3,3,41,2.3,Colombo 05,annex,1,47900000.0
+1289.0,2,2,37,0.3,Maharagama,house,1,40100000.0
+605.0,1,1,25,7.0,Colombo 03,apartment,1,28400000.0
+1360.0,1,1,11,7.7,Maharagama,apartment,1,48700000.0
+1582.0,4,4,19,17.7,Kottawa,house,1,28700000.0
+1274.0,2,2,16,1.6,Battaramulla,house,1,59500000.0
+768.0,1,1,7,2.9,Dehiwala,house,0,34600000.0
+816.0,2,1,17,18.2,Kelaniya,house,2,19600000.0
+830.0,1,1,4,8.8,Battaramulla,apartment,1,40600000.0
+1226.0,2,2,27,5.2,Kelaniya,apartment,2,29300000.0
+1460.0,3,2,44,6.6,Kottawa,house,0,30600000.0
+535.0,1,1,4,10.8,Battaramulla,house,0,16900000.0
+946.0,2,2,13,5.4,Kottawa,house,0,22500000.0
+1089.0,4,4,42,10.5,Dehiwala,house,0,38100000.0
+1176.0,4,4,25,16.6,Colombo 05,apartment,1,51600000.0
+812.0,2,1,23,20.6,Colombo 03,apartment,2,32100000.0
+1080.0,3,3,9,26.3,Dehiwala,apartment,0,27600000.0
+1140.0,2,2,3,9.0,Battaramulla,apartment,2,72500000.0
+1055.0,1,1,0,5.5,Kottawa,apartment,0,31900000.0
+1212.0,3,3,2,9.0,Colombo 05,annex,0,35400000.0
+1035.0,1,1,10,5.8,Nugegoda,house,1,43700000.0
+1196.0,3,3,9,3.7,Kelaniya,house,0,48000000.0
+843.0,2,1,35,9.0,Nugegoda,house,2,27400000.0
+1076.0,2,2,14,5.9,Kottawa,house,2,37200000.0
+920.0,1,1,24,1.8,Kottawa,house,1,26200000.0
+1127.0,2,2,39,4.3,Dehiwala,house,2,54100000.0
+1092.0,2,2,40,7.9,Nugegoda,apartment,2,40000000.0
+906.0,1,1,41,4.9,Battaramulla,house,2,33400000.0
+965.0,2,2,27,6.8,Dehiwala,house,2,38300000.0
+996.0,2,2,4,2.3,Nugegoda,house,0,42900000.0
+983.0,3,3,36,3.0,Kottawa,apartment,2,27200000.0
+549.0,1,1,10,8.5,Maharagama,house,0,16400000.0
+1709.0,4,4,33,3.5,Nugegoda,house,0,77700000.0
+995.0,2,1,36,4.9,Kottawa,apartment,0,20400000.0
+1331.0,3,3,3,8.5,Colombo 05,house,0,61600000.0
+599.0,1,1,24,8.8,Dehiwala,annex,2,18200000.0
+1160.0,3,3,18,2.5,Kelaniya,annex,1,25500000.0
+1021.0,2,1,43,14.7,Colombo 05,house,2,33400000.0
+624.0,1,1,22,9.6,Maharagama,house,1,18800000.0
+1882.0,5,4,28,17.3,Colombo 05,house,0,67600000.0
+1754.0,4,3,28,7.8,Battaramulla,house,0,58700000.0
+1261.0,3,3,37,14.0,Kottawa,house,1,21600000.0
+1466.0,2,2,36,9.7,Dehiwala,house,0,41600000.0
+1272.0,4,4,27,10.3,Colombo 03,apartment,0,55300000.0
+953.0,2,2,22,14.4,Maharagama,house,2,23200000.0
+592.0,1,1,6,5.2,Colombo 03,apartment,1,51700000.0
+755.0,2,1,26,1.9,Maharagama,apartment,2,31100000.0
+903.0,3,2,16,2.4,Kelaniya,house,0,26000000.0
+2254.0,4,4,38,6.1,Kelaniya,apartment,2,53700000.0
+796.0,1,1,2,21.8,Kottawa,house,2,15500000.0
+974.0,2,1,4,19.7,Battaramulla,apartment,1,26300000.0
+1120.0,1,1,35,20.5,Battaramulla,house,0,29200000.0
+1295.0,2,2,9,26.0,Nugegoda,apartment,1,39200000.0
+1017.0,4,4,26,13.9,Colombo 03,house,1,55100000.0
+947.0,1,1,26,2.4,Maharagama,house,0,33900000.0
+2611.0,5,4,15,3.2,Nugegoda,apartment,1,138800000.0
+919.0,3,2,19,2.3,Nugegoda,house,0,39000000.0
+2541.0,6,5,12,23.6,Colombo 03,house,1,101800000.0
+951.0,3,3,35,4.3,Colombo 05,house,1,44000000.0
+1127.0,1,1,22,6.1,Maharagama,house,0,33100000.0
+1448.0,3,3,20,9.0,Kelaniya,apartment,2,47100000.0
+963.0,3,2,40,3.9,Colombo 05,annex,2,30000000.0
+686.0,1,1,44,1.2,Colombo 03,house,1,41800000.0
+1204.0,4,4,11,3.5,Battaramulla,house,1,49600000.0
+704.0,1,1,20,9.7,Kelaniya,apartment,1,20900000.0
+479.0,1,1,1,5.3,Nugegoda,house,2,20800000.0
+1274.0,3,2,4,7.8,Kelaniya,annex,1,33300000.0
+746.0,2,1,8,8.1,Kottawa,house,2,20200000.0
+1492.0,4,3,21,12.9,Battaramulla,house,1,52700000.0
+1193.0,2,1,22,4.8,Dehiwala,house,2,41000000.0
+1409.0,3,3,35,10.6,Nugegoda,house,1,47400000.0
+1745.0,4,3,22,10.0,Kottawa,house,0,44700000.0
+1408.0,3,3,2,7.9,Nugegoda,house,0,51800000.0
+1592.0,4,3,7,17.9,Kottawa,apartment,0,35500000.0
+874.0,2,1,17,6.4,Battaramulla,apartment,1,35700000.0
+1616.0,4,3,27,4.9,Maharagama,house,0,46600000.0
+1324.0,2,1,19,2.8,Nugegoda,house,0,61300000.0
+1299.0,3,3,24,2.8,Colombo 05,house,0,88600000.0
+1570.0,3,2,42,17.0,Colombo 05,house,0,56300000.0
+1597.0,3,3,24,2.0,Colombo 03,house,0,89300000.0
+1223.0,3,3,4,6.5,Colombo 05,house,0,67300000.0
+574.0,1,1,35,4.6,Maharagama,house,2,19000000.0
+1775.0,3,3,6,1.2,Colombo 03,house,2,98800000.0
+921.0,3,2,42,1.0,Kelaniya,apartment,1,28500000.0
+1235.0,2,1,21,3.1,Dehiwala,apartment,0,54200000.0
+1390.0,3,3,0,22.8,Nugegoda,apartment,1,58500000.0
+525.0,1,1,40,16.2,Kottawa,annex,0,6300000.0
+975.0,2,1,36,9.3,Dehiwala,annex,0,24500000.0
+1166.0,4,4,19,14.2,Dehiwala,house,2,36600000.0
+3144.0,6,5,1,2.6,Maharagama,annex,2,95700000.0
+1508.0,3,2,37,4.2,Kottawa,apartment,0,40600000.0
+798.0,1,1,17,6.0,Maharagama,house,2,32600000.0
+1669.0,3,3,11,5.6,Colombo 03,house,2,138200000.0
+1838.0,4,4,32,2.1,Maharagama,house,1,55400000.0
+1009.0,3,2,7,12.3,Nugegoda,apartment,2,35400000.0
+1121.0,2,1,37,2.6,Kottawa,apartment,2,36200000.0
+1316.0,3,2,38,1.9,Colombo 05,house,2,86400000.0
+1319.0,3,2,26,1.7,Dehiwala,apartment,1,49100000.0
+1086.0,1,1,18,1.4,Kottawa,apartment,1,44400000.0
+753.0,2,2,7,7.9,Maharagama,annex,1,15600000.0
+615.0,1,1,36,6.2,Kottawa,house,0,16400000.0
+784.0,1,1,2,9.7,Colombo 03,apartment,1,55200000.0
+906.0,2,2,38,6.9,Kottawa,house,2,24900000.0
+1045.0,3,3,35,9.0,Colombo 03,apartment,0,60900000.0
+1407.0,3,3,16,3.2,Colombo 03,house,0,106700000.0
+811.0,2,2,7,11.3,Colombo 03,house,0,44900000.0
+802.0,1,1,0,2.7,Kelaniya,house,1,23600000.0
+1301.0,4,4,21,3.1,Kelaniya,house,1,44600000.0
+833.0,1,1,35,14.6,Kottawa,house,0,17600000.0
+870.0,2,2,9,2.9,Colombo 03,apartment,1,66700000.0
+1047.0,3,3,15,2.0,Kelaniya,house,0,34100000.0
+1012.0,2,2,39,7.7,Colombo 05,house,0,40200000.0
+735.0,1,1,33,9.6,Battaramulla,house,2,22200000.0
+1403.0,2,2,36,3.1,Dehiwala,apartment,1,58800000.0
+1622.0,4,3,24,14.5,Kottawa,house,1,36500000.0
+938.0,2,1,34,3.3,Colombo 03,house,0,52400000.0
+2362.0,6,5,31,10.5,Kottawa,house,1,60500000.0
+850.0,2,1,26,2.8,Maharagama,house,2,26200000.0
+1101.0,1,1,22,15.6,Kottawa,house,2,27200000.0
+696.0,1,1,0,15.7,Kelaniya,house,0,14700000.0
+927.0,2,1,18,7.5,Kottawa,house,2,26300000.0
+2084.0,6,5,38,17.4,Kottawa,house,1,36900000.0
+1239.0,3,2,22,20.2,Dehiwala,apartment,0,38900000.0
+1116.0,4,3,34,13.1,Nugegoda,house,0,33900000.0
+819.0,1,1,33,7.1,Kottawa,house,1,20300000.0
+672.0,2,2,12,3.9,Kelaniya,house,2,21800000.0
+1691.0,4,4,14,3.5,Kelaniya,house,1,56400000.0
+1260.0,2,2,2,7.5,Kelaniya,apartment,1,36300000.0
+822.0,1,1,39,6.1,Dehiwala,apartment,1,22500000.0
+800.0,3,3,19,3.0,Kottawa,house,0,28100000.0
+1328.0,2,2,16,2.5,Nugegoda,annex,0,32600000.0
+1561.0,4,4,2,9.0,Nugegoda,apartment,2,91500000.0
+661.0,1,1,36,21.4,Nugegoda,apartment,1,16100000.0
+1078.0,3,3,11,3.1,Maharagama,house,2,48100000.0
+1192.0,3,3,9,5.9,Kottawa,house,2,41900000.0
+1139.0,3,3,21,15.3,Colombo 03,house,2,57700000.0
+1048.0,3,3,2,16.5,Kottawa,house,1,23700000.0
+659.0,2,1,28,3.7,Dehiwala,house,0,22300000.0
+1124.0,3,3,2,3.4,Kottawa,house,1,35800000.0
+1443.0,4,3,44,1.3,Battaramulla,house,0,56200000.0
+668.0,1,1,19,5.8,Colombo 03,house,0,52900000.0
+1162.0,1,1,15,5.8,Dehiwala,house,2,38400000.0
+1271.0,3,3,44,9.7,Battaramulla,apartment,0,41700000.0
+743.0,1,1,14,6.1,Kottawa,house,0,21500000.0
+883.0,3,2,42,13.0,Colombo 05,annex,2,20800000.0
+811.0,3,3,22,1.1,Kelaniya,apartment,1,32200000.0
+1111.0,3,3,33,13.2,Dehiwala,house,1,37500000.0
+745.0,2,2,27,8.1,Kottawa,apartment,1,21700000.0
+606.0,3,2,1,4.3,Maharagama,annex,0,14400000.0
+1277.0,2,2,18,7.7,Kottawa,house,1,36500000.0
+1586.0,4,4,44,9.2,Maharagama,house,0,36400000.0
+985.0,2,1,8,10.7,Kottawa,house,2,24900000.0
+552.0,2,2,26,5.1,Colombo 05,apartment,1,34800000.0
+727.0,1,1,21,5.1,Kottawa,apartment,2,21100000.0
+917.0,1,1,18,1.9,Dehiwala,apartment,2,50100000.0
+1168.0,3,2,18,15.4,Maharagama,house,2,34200000.0
+834.0,2,2,27,6.4,Kelaniya,house,0,24300000.0
+1186.0,4,3,1,1.7,Colombo 05,apartment,1,79600000.0
+806.0,3,2,16,5.0,Maharagama,house,0,27600000.0
+1645.0,4,3,23,4.4,Kottawa,annex,0,28900000.0
+641.0,1,1,27,14.6,Battaramulla,house,2,27300000.0
+1009.0,3,3,40,19.3,Colombo 03,house,1,33600000.0
+890.0,2,1,3,7.9,Nugegoda,annex,1,26800000.0
+1160.0,4,4,40,10.4,Dehiwala,house,0,32600000.0
+681.0,2,2,19,7.3,Dehiwala,house,2,26400000.0
+1141.0,4,4,7,9.1,Colombo 05,annex,2,38000000.0
+902.0,2,1,35,0.7,Kottawa,house,0,21500000.0
+1173.0,4,4,26,20.0,Colombo 05,annex,0,24000000.0
+894.0,2,2,10,10.0,Maharagama,apartment,0,24200000.0
+1617.0,3,3,41,3.5,Nugegoda,annex,0,37900000.0
+1085.0,3,3,10,6.0,Maharagama,house,2,50100000.0
+967.0,1,1,4,4.5,Battaramulla,house,0,49300000.0
+982.0,3,2,9,9.0,Dehiwala,house,1,34500000.0
+992.0,3,3,42,19.7,Battaramulla,house,0,23400000.0
+1361.0,3,3,17,21.4,Nugegoda,apartment,1,36000000.0
+1115.0,2,1,17,6.5,Colombo 03,annex,0,34600000.0
+992.0,1,1,32,10.3,Colombo 03,apartment,0,54700000.0
+1413.0,4,3,42,5.8,Maharagama,apartment,2,42300000.0
+2274.0,5,4,12,4.9,Colombo 05,house,2,132700000.0
+865.0,1,1,4,5.0,Kottawa,apartment,0,26200000.0
+1189.0,2,2,19,17.9,Colombo 03,house,0,50700000.0
+826.0,1,1,35,9.0,Kelaniya,house,0,19800000.0
+1311.0,3,2,20,12.8,Battaramulla,house,0,38600000.0
+1725.0,3,2,25,4.7,Maharagama,house,2,56800000.0
+675.0,2,1,21,4.7,Nugegoda,house,2,23200000.0
+1230.0,2,2,33,5.0,Battaramulla,apartment,1,65800000.0
+611.0,2,2,19,6.6,Battaramulla,apartment,2,31400000.0
+893.0,1,1,1,3.4,Colombo 05,house,2,54800000.0
+1060.0,3,3,2,6.5,Nugegoda,house,1,44800000.0
+1355.0,4,4,6,3.6,Nugegoda,annex,2,50100000.0
+752.0,1,1,25,9.6,Colombo 03,house,0,44900000.0
+714.0,1,1,17,12.5,Kottawa,apartment,2,17500000.0
+843.0,2,1,14,2.8,Kottawa,annex,1,16500000.0
+1163.0,1,1,24,17.2,Kottawa,apartment,1,23200000.0
+652.0,1,1,37,13.0,Maharagama,house,0,16000000.0
+2539.0,5,5,2,4.6,Kelaniya,apartment,0,85000000.0
+855.0,2,2,1,14.3,Maharagama,apartment,1,29000000.0
+803.0,1,1,38,2.8,Kelaniya,house,1,22500000.0
+687.0,2,1,17,11.2,Battaramulla,apartment,2,27700000.0
+1306.0,3,3,40,5.6,Nugegoda,apartment,0,40900000.0
+905.0,2,1,9,8.4,Kelaniya,apartment,0,30900000.0
+1331.0,2,1,23,7.0,Kelaniya,apartment,2,41600000.0
+1234.0,1,1,21,6.3,Kottawa,apartment,1,36300000.0
+2124.0,5,5,2,20.6,Maharagama,house,0,49900000.0
+722.0,1,1,12,7.7,Dehiwala,apartment,1,26300000.0
+1072.0,3,2,44,13.0,Kottawa,apartment,2,21700000.0
+1002.0,1,1,15,2.1,Kelaniya,apartment,1,36500000.0
+532.0,2,2,10,7.0,Kelaniya,house,2,15200000.0
+1279.0,3,2,3,2.4,Maharagama,apartment,1,56500000.0
+984.0,2,2,44,12.4,Colombo 05,house,0,35200000.0
+1412.0,4,3,5,1.1,Battaramulla,apartment,1,67800000.0
+1158.0,1,1,2,8.7,Battaramulla,house,0,38700000.0
+1066.0,2,1,11,7.4,Colombo 03,house,1,72100000.0
+1735.0,4,4,1,10.4,Nugegoda,apartment,1,69700000.0
+845.0,2,2,30,12.1,Battaramulla,house,0,26000000.0
+1454.0,3,3,40,8.4,Kottawa,apartment,1,31100000.0
+1235.0,3,2,15,12.1,Colombo 05,apartment,1,72300000.0
+1928.0,3,2,25,13.4,Maharagama,apartment,2,47200000.0
+1007.0,3,2,22,6.0,Maharagama,house,0,33500000.0
+2404.0,5,5,12,7.9,Colombo 05,apartment,2,123500000.0
+933.0,2,1,2,4.5,Kottawa,house,2,32000000.0
+1272.0,3,3,32,20.8,Colombo 05,apartment,1,46100000.0
+883.0,3,3,32,18.8,Kottawa,house,0,15100000.0
+1466.0,5,4,7,10.8,Kelaniya,house,0,39600000.0
+907.0,1,1,26,10.0,Kottawa,house,1,20400000.0
+2779.0,6,5,0,7.8,Nugegoda,house,2,135100000.0
+1171.0,3,2,35,6.9,Nugegoda,house,1,38800000.0
+1062.0,3,2,42,15.6,Kottawa,apartment,1,17900000.0
+791.0,2,1,0,0.6,Nugegoda,house,2,40100000.0
+542.0,2,1,18,5.7,Dehiwala,apartment,1,22000000.0
+1228.0,2,1,30,7.0,Kelaniya,house,0,31000000.0
+751.0,4,4,26,2.5,Nugegoda,house,0,26200000.0
+1411.0,2,2,31,13.2,Maharagama,annex,2,27800000.0
+428.0,1,1,10,1.8,Dehiwala,house,0,21800000.0
+751.0,2,1,16,4.8,Nugegoda,house,1,30500000.0
+1124.0,2,1,12,6.0,Dehiwala,house,2,50100000.0
+1785.0,4,4,32,1.6,Colombo 05,apartment,2,142300000.0
+1064.0,3,3,2,4.9,Colombo 03,apartment,2,89900000.0
+1161.0,3,3,41,7.3,Nugegoda,house,2,34100000.0
+738.0,3,3,31,15.7,Kottawa,apartment,2,15600000.0
+1089.0,3,3,12,3.1,Nugegoda,house,1,45300000.0
+945.0,2,1,3,7.4,Kelaniya,annex,1,20600000.0
+1942.0,5,5,15,6.8,Battaramulla,apartment,2,107300000.0
+535.0,2,1,6,5.0,Colombo 05,house,1,25700000.0
+1412.0,2,1,3,3.4,Nugegoda,house,2,81400000.0
+852.0,2,1,18,11.1,Maharagama,apartment,0,26000000.0
+1020.0,2,1,35,13.4,Colombo 03,apartment,1,57300000.0
+1020.0,2,1,44,5.9,Dehiwala,apartment,1,37700000.0
+916.0,3,2,32,4.6,Colombo 05,annex,1,29900000.0
+747.0,2,2,16,11.0,Kelaniya,house,2,21000000.0
+635.0,2,1,6,4.3,Colombo 05,apartment,0,46000000.0
+2611.0,5,4,39,8.4,Kottawa,apartment,1,72200000.0
+1038.0,3,3,36,9.5,Colombo 05,house,2,53300000.0
+762.0,1,1,29,2.3,Battaramulla,house,1,30600000.0
+1404.0,3,3,35,20.4,Dehiwala,apartment,0,41500000.0
+1483.0,4,3,5,9.3,Battaramulla,apartment,2,80700000.0
+1106.0,3,3,25,3.6,Dehiwala,house,2,50100000.0
+766.0,1,1,7,8.3,Colombo 03,annex,0,28900000.0
+1521.0,3,3,41,8.0,Maharagama,house,2,38000000.0
+819.0,3,2,12,20.2,Maharagama,house,1,19400000.0
+795.0,1,1,19,14.3,Colombo 05,apartment,1,42000000.0
+749.0,2,2,7,23.1,Kelaniya,house,1,12600000.0
+745.0,1,1,19,21.5,Colombo 03,apartment,1,30700000.0
+1412.0,2,2,2,2.1,Nugegoda,apartment,2,80300000.0
+907.0,2,1,21,3.2,Battaramulla,house,1,35200000.0
+2563.0,6,5,29,2.0,Colombo 03,house,1,159800000.0
+1198.0,2,2,22,17.3,Kelaniya,apartment,1,27200000.0
+1149.0,4,4,33,2.6,Nugegoda,apartment,1,39100000.0
+1194.0,3,2,10,4.0,Dehiwala,apartment,1,57700000.0
+894.0,1,1,14,13.2,Battaramulla,apartment,2,35900000.0
+1472.0,3,3,35,20.5,Kottawa,house,0,19400000.0
+812.0,1,1,5,23.2,Colombo 05,house,0,27600000.0
+925.0,2,1,12,11.8,Battaramulla,apartment,1,42000000.0
+1488.0,3,2,3,6.0,Maharagama,apartment,2,57000000.0
+1764.0,3,3,0,15.2,Colombo 03,house,0,96100000.0
+2266.0,4,4,28,11.1,Nugegoda,house,2,80100000.0
+939.0,2,1,29,9.8,Battaramulla,apartment,0,27900000.0
+1327.0,2,2,40,8.5,Colombo 03,house,1,80000000.0
+581.0,3,3,40,6.8,Kottawa,house,1,13700000.0
+1903.0,5,4,15,1.4,Maharagama,house,2,75500000.0
+1034.0,1,1,39,9.7,Dehiwala,house,0,32300000.0
+1404.0,4,4,42,1.9,Colombo 05,house,0,66400000.0
+1373.0,3,3,3,7.3,Battaramulla,house,1,61000000.0
+1294.0,3,2,36,7.6,Dehiwala,house,2,57400000.0
+879.0,2,1,36,6.8,Kottawa,house,0,16400000.0
+847.0,2,1,1,1.9,Colombo 03,apartment,2,81700000.0
+1510.0,4,3,13,10.8,Colombo 05,house,2,67900000.0
+917.0,2,2,11,5.5,Battaramulla,house,2,49900000.0
+859.0,1,1,7,4.2,Colombo 05,apartment,0,55200000.0
+1056.0,2,1,38,7.7,Colombo 05,house,1,39700000.0
+1046.0,3,2,36,9.5,Dehiwala,house,1,34600000.0
+946.0,3,2,25,0.1,Colombo 05,house,0,61200000.0
+1043.0,2,1,5,4.2,Maharagama,apartment,1,43300000.0
+1207.0,2,2,0,9.1,Colombo 05,house,2,77500000.0
+770.0,3,3,21,11.7,Nugegoda,house,2,32400000.0
+729.0,1,1,26,3.2,Nugegoda,house,2,34000000.0
+1338.0,3,2,2,4.1,Kottawa,house,0,38000000.0
+1265.0,4,3,15,13.2,Battaramulla,house,1,53100000.0
+973.0,3,3,26,5.5,Kelaniya,house,1,28100000.0
+902.0,2,2,13,8.3,Maharagama,apartment,1,29100000.0
+1449.0,3,3,4,1.5,Colombo 05,house,0,96500000.0
+726.0,2,1,0,15.2,Colombo 05,annex,0,24500000.0
+737.0,1,1,1,2.2,Dehiwala,apartment,1,38900000.0
+838.0,1,1,9,4.0,Colombo 03,house,2,52700000.0
+466.0,1,1,35,3.6,Nugegoda,house,1,20300000.0
+2196.0,4,4,15,3.4,Nugegoda,house,0,101300000.0
+695.0,3,3,37,8.0,Colombo 05,house,1,28800000.0
+1567.0,4,4,35,10.5,Maharagama,house,2,43600000.0
+1212.0,4,4,28,9.8,Battaramulla,apartment,1,49400000.0
+1252.0,3,2,32,4.4,Nugegoda,house,1,39400000.0
+1962.0,5,5,17,3.9,Maharagama,house,2,68200000.0
+1286.0,3,2,31,10.2,Colombo 05,house,0,56700000.0
+1076.0,2,2,43,2.7,Dehiwala,house,0,44000000.0
+1845.0,3,3,18,3.8,Maharagama,house,1,62800000.0
+517.0,1,1,23,13.9,Dehiwala,apartment,2,22200000.0
+1715.0,3,3,0,8.5,Colombo 03,annex,2,81000000.0
+1134.0,3,2,17,11.2,Dehiwala,house,2,39200000.0
+1066.0,2,1,40,18.0,Kelaniya,house,1,15800000.0
+1007.0,3,3,36,3.1,Battaramulla,annex,1,27800000.0
+1242.0,2,1,7,2.5,Maharagama,apartment,0,46900000.0
+922.0,2,1,29,5.2,Battaramulla,house,0,32900000.0
+783.0,2,1,39,15.3,Battaramulla,apartment,2,24000000.0
+1126.0,2,2,40,3.2,Dehiwala,house,2,36800000.0
+1405.0,3,3,12,12.3,Maharagama,house,2,37100000.0
+1050.0,3,2,37,0.4,Kelaniya,apartment,1,33100000.0
+1299.0,3,3,33,9.9,Maharagama,house,1,36400000.0
+1411.0,4,4,35,1.2,Kottawa,house,1,44600000.0
+1383.0,3,3,28,7.4,Maharagama,house,1,41600000.0
+1339.0,3,2,30,24.0,Battaramulla,house,2,28300000.0
+1363.0,3,2,41,11.3,Dehiwala,apartment,0,42800000.0
+1214.0,2,1,38,17.3,Colombo 05,annex,1,34900000.0
+520.0,2,1,34,6.7,Colombo 05,apartment,1,27900000.0
+853.0,1,1,37,11.3,Colombo 03,apartment,0,50900000.0
+997.0,3,2,12,10.7,Kottawa,apartment,2,27200000.0
+1462.0,3,3,21,1.7,Kottawa,house,2,41500000.0
+926.0,2,2,21,2.8,Colombo 05,apartment,1,54500000.0
+1545.0,3,3,20,1.6,Kottawa,house,0,46700000.0
+1811.0,5,5,14,21.0,Dehiwala,apartment,2,50500000.0
+2366.0,5,5,29,16.2,Colombo 03,apartment,1,114900000.0
+1368.0,2,1,12,6.2,Colombo 03,house,0,91000000.0
+869.0,3,2,12,3.3,Kottawa,apartment,1,33600000.0
+1258.0,4,4,10,3.9,Colombo 05,apartment,0,71800000.0
+1467.0,3,3,41,4.3,Kelaniya,house,1,43800000.0
+649.0,1,1,16,0.6,Kottawa,annex,2,17600000.0
+1666.0,3,2,28,1.4,Maharagama,house,1,48900000.0
+919.0,2,2,40,3.4,Kottawa,house,2,22000000.0
+1178.0,3,2,5,16.1,Kottawa,apartment,0,26400000.0
+765.0,3,2,0,16.4,Nugegoda,house,2,24500000.0
+1594.0,4,4,39,4.6,Kottawa,apartment,0,41500000.0
+573.0,1,1,35,21.8,Nugegoda,apartment,2,17400000.0
+1074.0,2,1,14,10.5,Kottawa,apartment,1,29300000.0
+921.0,2,2,28,24.1,Battaramulla,apartment,1,25000000.0
+1444.0,4,4,36,13.7,Kelaniya,house,0,34800000.0
+945.0,1,1,10,2.2,Dehiwala,annex,1,27800000.0
+1696.0,4,4,8,8.6,Maharagama,house,0,52800000.0
+991.0,3,3,28,10.1,Dehiwala,house,0,30600000.0
+1357.0,3,2,40,6.7,Nugegoda,apartment,0,44400000.0
+1401.0,3,2,34,2.1,Battaramulla,house,2,54600000.0
+1256.0,3,3,2,6.2,Dehiwala,house,0,53400000.0
+1325.0,3,3,28,10.8,Colombo 03,house,1,84800000.0
+629.0,1,1,9,9.4,Nugegoda,house,0,25000000.0
+897.0,3,2,32,0.5,Battaramulla,house,0,33300000.0
+921.0,2,2,15,22.8,Dehiwala,apartment,1,24100000.0
+1383.0,2,1,17,5.6,Nugegoda,apartment,2,66200000.0
+1656.0,4,3,41,4.1,Kottawa,house,2,37800000.0
+1209.0,2,2,21,4.6,Colombo 05,apartment,2,78300000.0
+986.0,3,3,31,3.3,Colombo 05,house,1,55200000.0
+1106.0,2,1,38,6.8,Kottawa,house,2,25100000.0
+1220.0,3,2,8,4.9,Battaramulla,apartment,2,49200000.0
+1065.0,3,3,38,14.8,Colombo 05,apartment,1,43500000.0
+870.0,1,1,44,5.8,Dehiwala,house,0,30200000.0
+731.0,2,2,36,7.2,Kottawa,house,2,18300000.0
+770.0,3,2,12,5.0,Dehiwala,house,1,38200000.0
+734.0,3,2,0,2.9,Kelaniya,house,1,27800000.0
+1164.0,2,1,26,7.1,Battaramulla,house,1,42400000.0
+878.0,3,3,24,15.7,Kottawa,annex,1,11600000.0
+1368.0,2,2,2,10.4,Colombo 05,house,2,73300000.0
+504.0,2,2,6,5.1,Maharagama,house,1,16900000.0
+827.0,3,2,37,18.4,Kelaniya,apartment,1,17000000.0
+1031.0,3,2,3,12.8,Colombo 05,apartment,2,51100000.0
+1164.0,2,2,38,16.3,Colombo 05,house,2,39800000.0
+1127.0,2,1,10,12.4,Battaramulla,house,1,40900000.0
+1544.0,4,4,21,19.5,Kottawa,house,1,29000000.0
+1844.0,4,3,31,1.1,Kottawa,house,1,56100000.0
+1287.0,3,3,20,4.5,Maharagama,house,2,41300000.0
+1145.0,3,2,34,4.3,Colombo 03,annex,2,38200000.0
+1323.0,3,2,36,4.0,Nugegoda,house,0,53300000.0
+1058.0,2,1,33,7.1,Nugegoda,apartment,2,41200000.0
+1669.0,4,3,6,8.8,Kottawa,apartment,0,46500000.0
+1080.0,3,2,39,5.3,Maharagama,house,2,34300000.0
+1026.0,2,2,34,1.4,Nugegoda,house,1,47200000.0
+1305.0,2,1,38,21.9,Dehiwala,apartment,2,35200000.0
+868.0,2,1,39,6.6,Nugegoda,house,1,29600000.0
+1878.0,4,4,27,6.0,Kelaniya,house,0,46900000.0
+647.0,1,1,28,3.7,Maharagama,apartment,1,19800000.0
+764.0,1,1,36,13.4,Nugegoda,apartment,2,26500000.0
+1610.0,3,2,11,16.9,Kottawa,house,0,28800000.0
+1941.0,4,3,13,3.0,Colombo 05,apartment,2,131900000.0
+2200.0,5,5,12,8.6,Battaramulla,house,2,117300000.0
+909.0,1,1,27,17.7,Kelaniya,house,2,15900000.0
+1065.0,2,1,21,3.0,Battaramulla,annex,0,33400000.0
+1228.0,4,4,30,11.6,Nugegoda,house,0,36200000.0
+1284.0,3,2,36,12.0,Battaramulla,apartment,1,40900000.0
+1597.0,4,4,7,6.1,Kottawa,house,1,43300000.0
+1285.0,2,2,8,3.7,Battaramulla,annex,0,41500000.0
+2720.0,6,5,26,6.6,Battaramulla,apartment,1,154300000.0
+1627.0,3,3,0,2.8,Maharagama,house,2,72200000.0
+1680.0,3,2,34,3.8,Dehiwala,apartment,0,69600000.0
+810.0,1,1,43,5.1,Maharagama,apartment,0,21800000.0
+1512.0,4,4,34,0.4,Nugegoda,house,0,52900000.0
+1647.0,2,1,18,5.9,Kottawa,house,0,39000000.0
+1533.0,5,4,32,7.7,Dehiwala,apartment,1,65600000.0
+610.0,1,1,32,8.8,Battaramulla,house,1,20300000.0
+846.0,3,2,41,8.2,Battaramulla,apartment,0,30900000.0
+850.0,2,2,26,18.2,Battaramulla,annex,0,16800000.0
+1043.0,3,2,9,0.4,Kottawa,house,0,33400000.0
+998.0,3,2,34,4.6,Nugegoda,house,1,36700000.0
+3280.0,6,5,27,5.0,Battaramulla,house,0,135400000.0
+934.0,2,2,3,2.9,Kelaniya,apartment,0,30700000.0
+1130.0,3,2,35,6.1,Kelaniya,apartment,1,33800000.0
+1387.0,3,2,34,1.9,Battaramulla,house,2,76100000.0
+1156.0,3,2,41,1.8,Kelaniya,house,0,29900000.0
+2191.0,5,5,39,11.3,Maharagama,house,1,50500000.0
+1334.0,4,3,8,15.1,Colombo 03,house,2,73700000.0
+1020.0,1,1,2,7.4,Battaramulla,apartment,0,53000000.0
+1007.0,3,2,40,4.6,Nugegoda,apartment,1,34100000.0
+1564.0,3,3,21,4.8,Kottawa,apartment,1,54000000.0
+1777.0,4,3,44,2.1,Battaramulla,annex,1,48100000.0
+1377.0,5,4,38,4.6,Maharagama,house,2,42700000.0
+935.0,3,3,21,5.0,Colombo 05,house,0,48000000.0
+915.0,1,1,27,5.8,Battaramulla,house,0,34900000.0
+1387.0,3,3,9,8.4,Nugegoda,annex,0,33700000.0
+1976.0,4,4,9,5.8,Dehiwala,house,0,70100000.0
+1472.0,4,4,15,22.9,Kottawa,house,0,21900000.0
+996.0,3,3,8,2.9,Colombo 05,house,1,52000000.0
+1057.0,2,2,0,9.3,Colombo 05,house,2,70500000.0
+555.0,1,1,12,11.8,Nugegoda,apartment,2,22600000.0
+1671.0,4,4,4,7.8,Battaramulla,house,1,76800000.0
+745.0,1,1,26,3.5,Colombo 05,annex,1,29600000.0
+1662.0,4,4,21,8.6,Kelaniya,house,2,45900000.0
+1164.0,3,3,33,6.6,Kelaniya,house,1,32100000.0
+2317.0,6,5,42,2.7,Dehiwala,house,0,92000000.0
+1625.0,3,2,26,7.4,Kelaniya,house,1,43000000.0
+1273.0,4,3,1,11.4,Kelaniya,house,0,31300000.0
+1129.0,1,1,23,10.0,Kottawa,house,1,30600000.0
+902.0,1,1,20,5.9,Maharagama,house,1,23900000.0
+1150.0,2,1,16,1.9,Nugegoda,apartment,1,61900000.0
+1075.0,3,3,15,12.8,Nugegoda,apartment,0,40100000.0
+668.0,1,1,3,4.9,Dehiwala,apartment,0,33300000.0
+1754.0,6,5,14,3.0,Colombo 03,house,0,104500000.0
+1015.0,2,1,39,11.7,Battaramulla,house,1,34400000.0
+1006.0,2,1,14,4.4,Dehiwala,apartment,2,45700000.0
+595.0,2,1,7,8.9,Nugegoda,annex,1,15700000.0
+964.0,1,1,0,9.6,Maharagama,apartment,1,41700000.0
+1445.0,4,4,24,15.4,Kottawa,apartment,1,36600000.0
+853.0,1,1,24,5.5,Maharagama,annex,2,20300000.0
+787.0,1,1,40,6.9,Nugegoda,apartment,2,31200000.0
+1017.0,2,1,5,4.2,Maharagama,house,1,33400000.0
+1158.0,2,1,4,1.5,Maharagama,apartment,2,47200000.0
+1583.0,4,3,2,6.7,Nugegoda,house,2,76800000.0
+1726.0,4,4,18,8.1,Nugegoda,house,0,55200000.0
+1080.0,3,2,19,6.7,Battaramulla,house,1,50500000.0
+700.0,2,1,5,17.4,Nugegoda,house,2,27800000.0
+906.0,2,2,38,2.4,Kelaniya,apartment,2,31700000.0
+1573.0,4,3,32,4.9,Battaramulla,house,0,63600000.0
+745.0,1,1,13,8.9,Kelaniya,house,2,19100000.0
+1386.0,3,2,29,10.7,Kelaniya,apartment,2,33300000.0
+2505.0,6,5,24,14.4,Nugegoda,apartment,2,104900000.0
+1537.0,4,4,17,6.8,Dehiwala,house,0,58900000.0
+1251.0,3,3,39,0.6,Kelaniya,house,2,39800000.0
+1767.0,3,3,35,9.8,Colombo 03,house,2,109700000.0
+1279.0,3,2,15,5.0,Kelaniya,apartment,0,51600000.0
+964.0,2,2,43,22.0,Nugegoda,apartment,1,21600000.0
+1185.0,4,4,22,9.3,Colombo 03,house,0,75800000.0
+756.0,2,2,31,6.7,Colombo 03,house,0,34100000.0
+701.0,3,2,9,2.4,Battaramulla,apartment,1,36200000.0
+1049.0,2,1,43,6.0,Maharagama,annex,0,16200000.0
+859.0,2,2,17,11.1,Battaramulla,house,2,35300000.0
+855.0,2,2,19,3.2,Colombo 03,apartment,2,82200000.0
+759.0,1,1,3,6.3,Colombo 05,house,0,39300000.0
+997.0,3,2,15,22.0,Maharagama,house,1,17700000.0
+855.0,1,1,3,4.9,Dehiwala,house,1,33200000.0
+1109.0,2,1,8,7.6,Kelaniya,apartment,1,30900000.0
+869.0,1,1,15,11.6,Dehiwala,annex,1,15400000.0
+859.0,3,2,32,6.2,Colombo 05,house,0,42500000.0
+1021.0,2,2,43,9.2,Kelaniya,house,0,22400000.0
+616.0,1,1,43,10.9,Colombo 05,apartment,2,25900000.0
+805.0,1,1,29,8.4,Colombo 05,house,2,41400000.0
+1690.0,3,3,16,6.9,Colombo 03,annex,1,80800000.0
+1392.0,3,2,9,9.0,Nugegoda,house,2,69200000.0
+1102.0,2,2,15,2.3,Nugegoda,annex,1,36000000.0
+646.0,2,2,10,4.1,Colombo 03,house,1,40200000.0
+761.0,1,1,3,4.3,Maharagama,house,0,29300000.0
+1003.0,3,2,0,4.3,Maharagama,apartment,0,35000000.0
+1257.0,3,3,38,12.6,Colombo 05,apartment,0,54600000.0
+881.0,1,1,8,18.4,Colombo 03,annex,2,39000000.0
+1335.0,3,2,12,10.2,Kottawa,apartment,0,36500000.0
+1037.0,2,2,28,25.5,Maharagama,annex,0,13900000.0
+1486.0,3,2,1,6.7,Maharagama,house,0,41600000.0
+1272.0,3,2,21,1.7,Kottawa,apartment,0,46300000.0
+1494.0,3,2,19,12.8,Dehiwala,house,0,33700000.0
+1101.0,3,3,38,7.6,Colombo 05,house,0,58200000.0
+913.0,2,1,21,11.7,Colombo 03,apartment,1,69900000.0
+1477.0,4,4,4,20.1,Nugegoda,house,0,42500000.0
+1159.0,2,1,35,9.1,Kottawa,house,0,23200000.0
+1172.0,2,1,15,14.3,Kelaniya,annex,0,18300000.0
+1295.0,3,2,32,5.1,Nugegoda,annex,2,40400000.0
+1647.0,4,3,23,10.3,Nugegoda,apartment,2,54400000.0
+1272.0,3,3,37,13.4,Nugegoda,house,1,36200000.0
+1588.0,4,3,32,10.2,Nugegoda,house,0,52200000.0
+489.0,2,1,33,13.5,Kottawa,house,1,11900000.0
+1312.0,3,3,8,4.2,Nugegoda,annex,0,35300000.0
+1804.0,3,3,2,8.5,Kelaniya,house,2,59700000.0
+1590.0,5,4,39,13.2,Colombo 03,apartment,0,79400000.0
+776.0,3,3,35,12.9,Dehiwala,apartment,1,27700000.0
+872.0,3,2,1,7.1,Maharagama,house,2,35000000.0
+2016.0,4,3,30,13.1,Kottawa,house,1,38600000.0
+2550.0,5,4,35,8.0,Kelaniya,apartment,1,97400000.0
+1303.0,3,3,28,16.8,Kottawa,apartment,0,31600000.0
+3782.0,6,5,20,9.2,Dehiwala,house,2,121000000.0
+1022.0,3,3,28,1.1,Dehiwala,apartment,1,42000000.0
+1703.0,4,3,9,2.5,Dehiwala,apartment,2,95100000.0
+804.0,1,1,21,3.2,Colombo 05,house,0,41200000.0
+1303.0,2,1,0,11.6,Battaramulla,apartment,0,55400000.0
+716.0,1,1,34,3.7,Battaramulla,house,2,36200000.0
+1374.0,5,5,36,10.4,Colombo 05,house,0,64100000.0
+888.0,1,1,12,3.3,Colombo 05,house,2,52900000.0
+790.0,2,1,40,7.6,Battaramulla,house,2,27400000.0
+1856.0,4,4,13,3.7,Colombo 03,house,2,105200000.0
+1345.0,3,2,25,1.7,Battaramulla,house,0,60800000.0
+834.0,1,1,1,17.2,Colombo 05,apartment,2,33300000.0
+872.0,1,1,15,2.4,Dehiwala,apartment,1,36500000.0
+645.0,1,1,40,1.6,Kelaniya,apartment,2,17300000.0
+880.0,1,1,44,1.4,Dehiwala,house,1,35600000.0
+865.0,1,1,11,5.0,Kelaniya,apartment,2,31500000.0
+1261.0,3,2,13,2.9,Kelaniya,apartment,1,47500000.0
+1178.0,4,3,44,9.8,Kelaniya,house,1,21300000.0
+787.0,2,2,17,3.7,Colombo 05,house,2,54600000.0
+775.0,1,1,35,10.1,Dehiwala,house,2,24900000.0
+2064.0,5,4,39,12.3,Nugegoda,apartment,2,59800000.0
+1491.0,4,3,36,6.5,Battaramulla,apartment,2,59000000.0
+1519.0,3,2,2,22.0,Dehiwala,annex,1,37600000.0
+1084.0,2,2,5,7.6,Battaramulla,apartment,1,47800000.0
+727.0,1,1,42,2.5,Nugegoda,apartment,0,29500000.0
+1255.0,3,2,27,5.1,Nugegoda,apartment,2,55900000.0
+885.0,2,1,3,8.5,Kelaniya,house,2,25000000.0
+2844.0,6,5,4,2.5,Kottawa,apartment,2,111500000.0
+840.0,2,2,21,16.9,Kelaniya,house,2,19700000.0
+1798.0,4,3,8,6.1,Colombo 05,house,0,97300000.0
+997.0,2,2,43,0.7,Nugegoda,apartment,0,39500000.0
+1095.0,1,1,44,13.0,Nugegoda,apartment,2,31000000.0
+1816.0,4,3,11,18.8,Battaramulla,annex,0,32200000.0
+746.0,1,1,12,5.2,Colombo 03,house,1,55900000.0
+1701.0,3,2,4,2.2,Dehiwala,house,2,75700000.0
+934.0,3,3,31,11.5,Kelaniya,apartment,0,23700000.0
+1389.0,3,3,18,4.3,Colombo 05,annex,1,56700000.0
+1539.0,3,2,24,12.6,Dehiwala,apartment,1,53800000.0
+1450.0,4,4,6,4.1,Kottawa,house,1,56100000.0
+712.0,2,2,15,12.5,Colombo 03,house,2,34900000.0
+930.0,1,1,21,2.8,Dehiwala,apartment,1,40600000.0
+1163.0,1,1,39,22.9,Maharagama,house,1,20800000.0
+775.0,2,2,29,6.8,Colombo 05,apartment,0,42600000.0
+1258.0,3,2,37,27.2,Colombo 05,house,2,35500000.0
+1586.0,4,3,9,9.5,Battaramulla,apartment,2,67400000.0
+922.0,3,2,36,3.5,Kottawa,annex,1,13700000.0
+1513.0,4,4,24,4.0,Colombo 03,house,2,97200000.0
+1099.0,4,4,43,31.3,Kelaniya,house,0,11500000.0
+1205.0,2,2,12,3.2,Dehiwala,house,1,56900000.0
+1393.0,4,4,18,1.2,Dehiwala,house,0,49300000.0
+1664.0,3,3,21,1.9,Dehiwala,house,2,74200000.0
+777.0,1,1,16,8.6,Nugegoda,apartment,0,37800000.0
+1520.0,2,1,5,9.5,Dehiwala,house,1,67600000.0
+1501.0,3,2,36,11.7,Colombo 05,house,0,61100000.0
+1162.0,3,2,4,3.5,Dehiwala,house,1,51200000.0
+763.0,1,1,20,2.4,Kottawa,apartment,0,25900000.0
+1320.0,3,2,13,23.9,Dehiwala,house,2,42800000.0
+1279.0,3,3,42,12.2,Maharagama,house,0,25000000.0
+1026.0,2,2,34,2.4,Colombo 05,apartment,1,50000000.0
+1439.0,2,2,0,5.4,Colombo 03,house,0,88400000.0
+869.0,2,2,30,5.0,Kelaniya,annex,1,15400000.0
+1374.0,4,4,23,3.7,Battaramulla,house,1,57300000.0
+1121.0,2,1,9,10.8,Dehiwala,house,0,48200000.0
+1451.0,2,1,3,1.6,Battaramulla,house,1,76500000.0
+693.0,3,2,18,27.8,Kottawa,annex,2,7400000.0
+417.0,1,1,42,19.5,Dehiwala,house,1,11800000.0
+698.0,1,1,24,7.1,Nugegoda,house,1,25800000.0
+1125.0,4,3,18,3.9,Kottawa,apartment,0,37400000.0
+2218.0,4,4,22,9.9,Kottawa,apartment,0,49700000.0
+1247.0,3,2,39,3.9,Kelaniya,house,2,38800000.0
+1843.0,3,2,39,0.8,Maharagama,house,2,58200000.0
+1447.0,3,2,20,9.0,Colombo 05,house,0,66000000.0
+539.0,1,1,37,14.6,Colombo 03,house,0,18700000.0
+1139.0,2,2,35,6.7,Nugegoda,house,1,37200000.0
+879.0,2,1,14,8.0,Dehiwala,apartment,1,31000000.0
+801.0,2,1,13,2.4,Kottawa,house,1,24800000.0
+1117.0,3,2,31,12.2,Battaramulla,apartment,0,34300000.0
+1255.0,3,3,13,7.6,Kelaniya,house,0,27900000.0
+596.0,1,1,8,5.5,Colombo 05,house,1,37100000.0
+815.0,2,1,36,7.9,Battaramulla,house,0,25200000.0
+893.0,2,2,10,5.1,Colombo 03,house,2,57900000.0
+1045.0,3,3,1,7.0,Colombo 05,apartment,1,91000000.0
+1421.0,3,3,41,20.9,Maharagama,house,1,24400000.0
+855.0,1,1,9,8.0,Battaramulla,apartment,1,44800000.0
+1297.0,3,2,28,13.0,Dehiwala,house,0,32600000.0
+2239.0,6,5,6,8.4,Dehiwala,apartment,2,104000000.0
+1109.0,2,2,36,12.5,Colombo 05,house,2,49600000.0
+1243.0,2,2,30,8.4,Maharagama,house,2,28600000.0
+1009.0,2,1,26,14.3,Colombo 05,apartment,0,37500000.0
+845.0,1,1,19,7.9,Colombo 05,apartment,0,52400000.0
+911.0,1,1,6,6.4,Nugegoda,apartment,1,41000000.0
+1432.0,4,4,39,6.4,Kottawa,annex,1,23100000.0
+746.0,2,1,12,3.9,Nugegoda,apartment,2,42700000.0
+867.0,2,1,18,6.8,Maharagama,house,2,32900000.0
+886.0,2,1,22,11.8,Maharagama,apartment,1,24200000.0
+1292.0,2,1,37,6.2,Colombo 03,apartment,1,78300000.0
+982.0,2,2,40,6.4,Maharagama,annex,2,18000000.0
+967.0,2,1,12,2.1,Colombo 05,apartment,2,66300000.0
+978.0,3,2,36,21.1,Dehiwala,house,0,20200000.0
+1180.0,2,2,21,12.5,Dehiwala,apartment,0,38100000.0
+1728.0,4,4,38,12.9,Dehiwala,house,0,59200000.0
+1790.0,3,2,21,13.6,Colombo 05,house,1,73000000.0
+727.0,3,3,14,10.1,Colombo 05,apartment,1,28700000.0
+1140.0,3,2,32,5.4,Colombo 03,house,0,62200000.0
+1453.0,3,2,34,6.3,Maharagama,house,2,34400000.0
+2104.0,5,5,32,6.8,Dehiwala,apartment,1,82400000.0
+741.0,1,1,24,1.3,Kelaniya,house,0,21400000.0
+1171.0,3,3,15,2.5,Kottawa,annex,1,31500000.0
+1533.0,3,2,11,6.3,Kelaniya,house,2,53100000.0
+896.0,2,1,29,3.9,Kelaniya,apartment,1,21200000.0
+914.0,2,1,2,8.4,Dehiwala,house,0,30200000.0
+937.0,2,1,20,16.5,Nugegoda,apartment,1,30300000.0
+1248.0,4,4,36,4.2,Kelaniya,house,1,33700000.0
+994.0,3,2,34,8.7,Colombo 05,house,2,51600000.0
+1293.0,3,3,15,4.2,Colombo 05,apartment,2,90500000.0
+888.0,3,3,42,2.0,Kelaniya,house,1,24900000.0
+1673.0,3,3,22,0.7,Kelaniya,house,0,47900000.0
+1299.0,2,2,9,5.7,Maharagama,house,2,43900000.0
+588.0,2,2,12,15.4,Kelaniya,house,2,14900000.0
+1364.0,2,2,26,3.1,Kelaniya,house,2,42700000.0
+647.0,1,1,21,2.7,Dehiwala,house,2,29100000.0
+899.0,2,2,40,11.7,Kottawa,annex,1,11200000.0
+1067.0,2,2,41,16.0,Dehiwala,house,2,27900000.0
+920.0,2,1,30,4.5,Colombo 05,house,1,52900000.0
+1401.0,4,3,41,13.5,Nugegoda,apartment,2,41900000.0
+2222.0,6,5,1,6.0,Dehiwala,house,2,105200000.0
+533.0,2,2,26,5.2,Kelaniya,apartment,1,14500000.0
+896.0,2,1,18,8.1,Battaramulla,apartment,1,38900000.0
+1170.0,2,2,6,3.7,Colombo 03,apartment,2,104900000.0
+1039.0,2,1,14,13.5,Kelaniya,apartment,0,29400000.0
+561.0,1,1,13,9.6,Kelaniya,apartment,2,15500000.0
+1692.0,4,3,40,6.0,Colombo 03,apartment,1,69400000.0
+1154.0,3,3,4,2.2,Dehiwala,house,2,65400000.0
+1432.0,3,3,24,6.1,Nugegoda,apartment,0,67900000.0
+1336.0,3,2,42,11.8,Battaramulla,annex,1,22500000.0
+991.0,3,3,8,17.7,Kottawa,apartment,1,24700000.0
+700.0,2,1,22,4.3,Kelaniya,house,2,21300000.0
+1131.0,2,1,22,6.2,Maharagama,house,2,42700000.0
+684.0,2,2,13,9.9,Colombo 03,house,1,47600000.0
+1594.0,4,3,29,2.4,Nugegoda,house,0,69900000.0
+1658.0,3,2,23,2.3,Maharagama,apartment,1,59300000.0
+1267.0,2,1,17,4.6,Kottawa,house,0,25500000.0
+1031.0,2,2,27,10.6,Battaramulla,house,1,38100000.0
+1586.0,3,3,6,0.8,Colombo 05,apartment,0,96700000.0
+1700.0,3,2,7,5.7,Kottawa,apartment,0,42000000.0
+1355.0,3,3,18,15.3,Battaramulla,apartment,0,67400000.0
+1738.0,4,4,5,8.1,Battaramulla,annex,2,50100000.0
+1762.0,4,4,5,5.5,Maharagama,apartment,0,69700000.0
+1878.0,4,4,20,32.3,Kottawa,apartment,0,30200000.0
+1737.0,3,3,39,5.6,Battaramulla,house,2,69100000.0
+439.0,1,1,6,11.0,Dehiwala,annex,1,8000000.0
+1300.0,3,2,26,8.8,Battaramulla,house,0,55300000.0
+1155.0,3,3,22,4.5,Maharagama,apartment,2,42200000.0
+1461.0,3,3,3,3.8,Maharagama,apartment,2,65300000.0
+648.0,1,1,5,8.0,Kottawa,house,1,16500000.0
+728.0,1,1,29,2.5,Colombo 03,house,1,42000000.0
+2085.0,4,3,6,28.0,Colombo 03,apartment,0,79100000.0
+1379.0,2,1,19,2.4,Colombo 03,house,0,83400000.0
+1229.0,2,2,41,18.6,Nugegoda,apartment,2,32400000.0
+908.0,2,2,10,3.5,Kelaniya,house,0,32300000.0
+769.0,3,3,14,4.1,Battaramulla,house,2,34200000.0
+855.0,2,2,8,7.3,Kottawa,apartment,1,27800000.0
+857.0,1,1,9,17.0,Colombo 03,apartment,2,46800000.0
+1398.0,4,4,0,10.3,Nugegoda,house,2,61700000.0
+1227.0,3,3,44,2.6,Colombo 03,apartment,2,79800000.0
+805.0,2,2,15,24.8,Maharagama,apartment,1,16700000.0
+1518.0,3,3,40,9.0,Battaramulla,house,1,42500000.0
+410.0,2,1,40,10.6,Dehiwala,house,2,13100000.0
+410.0,1,1,0,5.1,Colombo 03,house,1,26600000.0
+1435.0,4,3,16,7.7,Colombo 03,house,0,90600000.0
+2002.0,5,5,32,0.4,Colombo 05,house,2,96200000.0
+415.0,1,1,32,8.1,Maharagama,house,2,10800000.0
+923.0,2,2,27,27.9,Kottawa,house,2,10700000.0
+2053.0,5,5,1,9.3,Maharagama,house,2,61600000.0
+626.0,2,1,13,13.8,Battaramulla,house,1,21100000.0
+1526.0,4,4,25,5.2,Colombo 05,apartment,0,98600000.0
+975.0,4,4,37,6.4,Colombo 03,apartment,2,72700000.0
+1544.0,3,2,33,8.4,Dehiwala,apartment,1,62600000.0
+1680.0,4,4,31,10.6,Kottawa,apartment,1,43200000.0
+1251.0,2,1,38,5.7,Dehiwala,apartment,0,45400000.0
+811.0,1,1,11,7.5,Maharagama,house,1,24200000.0
+777.0,1,1,15,1.7,Colombo 03,apartment,1,60000000.0
+921.0,2,1,19,10.2,Kelaniya,apartment,0,22800000.0
+610.0,1,1,10,3.3,Dehiwala,apartment,1,33100000.0
+1424.0,3,2,30,1.6,Kottawa,apartment,0,39400000.0
+561.0,1,1,17,17.8,Battaramulla,apartment,2,23000000.0
+1848.0,4,4,35,1.7,Nugegoda,house,1,61900000.0
+829.0,2,2,7,7.8,Colombo 03,apartment,2,74300000.0
+1003.0,1,1,14,2.1,Colombo 03,annex,0,44500000.0
+891.0,3,2,23,1.2,Colombo 05,annex,1,34600000.0
+1984.0,4,3,24,5.9,Kelaniya,house,0,53900000.0
+1320.0,3,3,4,4.4,Kelaniya,apartment,2,41400000.0
+1587.0,3,2,16,9.8,Battaramulla,house,1,61100000.0
+912.0,1,1,24,16.5,Nugegoda,house,2,26600000.0
+1409.0,4,3,22,10.2,Maharagama,house,1,45300000.0
+1435.0,2,2,17,7.8,Colombo 03,apartment,2,92900000.0
+1122.0,3,2,13,7.0,Maharagama,annex,2,31000000.0
+1190.0,4,3,40,12.3,Kelaniya,house,0,24100000.0
+1220.0,2,1,9,22.5,Nugegoda,house,2,32500000.0
+1200.0,1,1,34,2.9,Battaramulla,house,0,48200000.0
+1453.0,3,3,0,6.9,Kelaniya,apartment,1,50800000.0
+811.0,2,1,5,14.8,Colombo 03,apartment,1,43600000.0
+388.0,1,1,4,3.3,Kelaniya,house,0,11800000.0
+858.0,1,1,42,5.9,Colombo 05,apartment,2,44600000.0
+870.0,2,1,32,5.0,Colombo 03,house,2,62000000.0
+1195.0,3,3,36,12.4,Battaramulla,annex,0,29700000.0
+1131.0,2,1,23,9.0,Kelaniya,house,0,26700000.0
+891.0,2,2,34,12.1,Maharagama,house,1,24200000.0
+565.0,1,1,7,4.7,Maharagama,apartment,2,27900000.0
+881.0,3,2,13,13.1,Colombo 05,house,1,38700000.0
+1235.0,3,3,12,13.8,Nugegoda,apartment,2,45200000.0
+1686.0,5,4,29,11.1,Kottawa,house,0,34700000.0
+853.0,3,3,21,4.3,Kelaniya,house,0,26700000.0
+1059.0,1,1,25,16.0,Kottawa,house,1,22800000.0
+990.0,2,2,7,0.7,Battaramulla,house,2,52100000.0
+749.0,2,2,2,15.2,Colombo 05,house,2,39300000.0
+1461.0,3,3,42,14.5,Colombo 03,house,2,55100000.0
+1248.0,3,2,34,5.1,Dehiwala,apartment,0,40500000.0
+2712.0,6,5,38,10.2,Nugegoda,apartment,2,106000000.0
+726.0,2,2,44,3.0,Kelaniya,apartment,1,15900000.0
+1036.0,4,4,21,5.3,Maharagama,apartment,0,31900000.0
+1121.0,2,1,13,9.2,Colombo 05,house,1,66100000.0
+823.0,1,1,32,0.9,Battaramulla,house,0,35400000.0
+1644.0,3,2,23,6.2,Kottawa,annex,2,34300000.0
+959.0,2,1,23,2.5,Colombo 05,apartment,2,61400000.0
+859.0,2,1,35,1.1,Kelaniya,apartment,0,35000000.0
+1492.0,4,4,26,5.6,Kottawa,house,1,47600000.0
+772.0,1,1,40,3.9,Colombo 03,apartment,1,45500000.0
+1200.0,2,2,29,2.7,Kottawa,apartment,0,25300000.0
+806.0,2,2,0,27.2,Kelaniya,apartment,1,15700000.0
+970.0,3,3,13,10.3,Maharagama,apartment,0,42000000.0
+1091.0,3,2,27,4.8,Kottawa,apartment,2,32600000.0
+1351.0,4,3,28,7.3,Nugegoda,annex,2,30300000.0
+1101.0,2,2,31,2.9,Kelaniya,house,2,33300000.0
+901.0,1,1,11,12.2,Kottawa,house,2,21400000.0
+1254.0,3,3,25,8.0,Nugegoda,apartment,1,44100000.0
+798.0,1,1,27,8.6,Colombo 03,apartment,2,41200000.0
+1595.0,5,5,16,3.2,Kottawa,house,2,45100000.0
+2975.0,6,5,28,6.7,Maharagama,apartment,1,93800000.0
+1124.0,3,2,23,7.6,Maharagama,apartment,2,43000000.0
+1318.0,1,1,44,5.4,Kelaniya,apartment,1,34500000.0
+717.0,1,1,16,5.6,Kelaniya,house,0,20500000.0
+1069.0,2,2,5,9.3,Colombo 03,house,0,57000000.0
+1388.0,3,3,41,4.8,Kottawa,apartment,0,32300000.0
+1264.0,3,3,17,1.4,Colombo 03,apartment,2,104500000.0
+856.0,3,2,35,6.2,Kottawa,house,0,18900000.0
+916.0,3,2,36,5.2,Kelaniya,house,1,24400000.0
+991.0,3,2,27,10.9,Colombo 05,house,1,40100000.0
+991.0,2,2,12,10.4,Colombo 03,house,1,64100000.0
+829.0,2,1,16,16.7,Battaramulla,house,1,31900000.0
+1642.0,4,3,21,4.1,Dehiwala,apartment,1,57000000.0
+1504.0,3,3,10,13.7,Battaramulla,apartment,1,59000000.0
+706.0,1,1,1,2.8,Colombo 03,house,1,67300000.0
+2244.0,6,5,12,10.6,Dehiwala,house,2,67000000.0
+1461.0,4,4,32,3.2,Kottawa,apartment,2,39500000.0
+904.0,3,3,18,2.8,Kottawa,annex,2,21700000.0
+1013.0,2,2,24,7.1,Nugegoda,house,1,38900000.0
+1039.0,3,3,19,3.1,Dehiwala,house,1,42600000.0
+729.0,2,1,38,6.5,Kottawa,house,2,14800000.0
+595.0,3,3,12,8.2,Dehiwala,apartment,2,27400000.0
+884.0,2,1,18,2.1,Kelaniya,house,2,33300000.0
+1519.0,3,2,12,1.8,Colombo 05,house,2,102100000.0
+619.0,1,1,39,6.0,Battaramulla,house,1,20800000.0
+1038.0,2,2,24,4.6,Dehiwala,annex,2,28300000.0
+965.0,3,2,39,7.0,Maharagama,apartment,2,26400000.0
+916.0,3,2,34,14.8,Colombo 05,house,0,32300000.0
+968.0,2,1,27,27.1,Maharagama,apartment,1,15600000.0
+1401.0,4,4,12,15.0,Colombo 05,house,2,61200000.0
+803.0,2,1,19,7.4,Colombo 03,house,0,51700000.0
+946.0,1,1,37,10.2,Kelaniya,house,0,20400000.0
+1289.0,3,2,18,6.5,Colombo 03,annex,0,53400000.0
+806.0,1,1,27,9.9,Battaramulla,house,2,26900000.0
+1416.0,3,3,4,5.7,Maharagama,house,0,48500000.0
+1707.0,5,5,19,8.0,Maharagama,house,1,53400000.0
+898.0,3,2,27,3.1,Colombo 03,house,2,54700000.0
+1636.0,4,4,32,4.1,Battaramulla,house,1,61100000.0
+835.0,1,1,40,6.2,Battaramulla,house,2,25600000.0
+632.0,1,1,9,14.5,Kelaniya,apartment,0,18000000.0
+1962.0,5,4,3,6.7,Nugegoda,apartment,2,119100000.0
+1109.0,3,3,27,6.6,Colombo 05,apartment,1,56900000.0
+1177.0,2,1,1,7.5,Kelaniya,house,0,37300000.0
+888.0,2,1,31,6.0,Kottawa,house,1,24500000.0
+784.0,2,2,38,9.3,Maharagama,annex,2,14300000.0
+1089.0,2,1,43,7.6,Kelaniya,annex,2,19100000.0
+2301.0,4,4,8,6.0,Nugegoda,house,0,86100000.0
+953.0,2,1,22,8.8,Colombo 05,apartment,2,58400000.0
+1588.0,3,3,13,5.5,Dehiwala,apartment,0,63000000.0
+2288.0,5,4,27,6.2,Kottawa,house,0,57000000.0
+1042.0,2,2,25,19.4,Kottawa,house,2,21200000.0
+1127.0,3,2,29,5.2,Kottawa,annex,2,21400000.0
+985.0,2,1,26,5.1,Colombo 03,house,2,69800000.0
+900.0,2,2,5,1.3,Kottawa,apartment,2,29100000.0
+908.0,2,2,6,4.1,Battaramulla,house,0,44200000.0
+474.0,1,1,41,5.8,Colombo 05,apartment,0,22400000.0
+933.0,1,1,41,4.7,Kelaniya,house,0,22300000.0
+842.0,2,1,31,8.4,Kelaniya,house,2,21200000.0
+1125.0,3,3,24,4.1,Kottawa,house,2,30900000.0
+2590.0,5,4,19,10.6,Colombo 03,apartment,1,190600000.0
+1285.0,4,4,20,1.5,Kottawa,house,2,42500000.0
+1209.0,3,2,3,3.9,Dehiwala,house,1,39700000.0
+945.0,2,2,43,6.8,Battaramulla,house,0,34000000.0
+1359.0,3,3,21,6.4,Colombo 03,apartment,2,102200000.0
+1103.0,2,2,35,7.0,Colombo 03,house,2,57800000.0
+818.0,2,1,31,0.6,Kottawa,apartment,2,27300000.0
+1281.0,2,1,19,8.1,Dehiwala,house,2,48200000.0
+785.0,2,2,14,4.5,Nugegoda,house,1,34500000.0
+967.0,2,2,29,7.7,Kelaniya,apartment,2,25400000.0
+1029.0,3,2,27,8.0,Dehiwala,house,0,28800000.0
+997.0,2,1,2,19.6,Dehiwala,house,0,34100000.0
+1929.0,4,4,10,7.4,Dehiwala,apartment,1,78500000.0
+1546.0,3,3,17,21.4,Kottawa,house,2,27200000.0
+729.0,2,2,5,4.6,Colombo 03,apartment,0,58800000.0
+787.0,2,2,30,11.7,Nugegoda,apartment,0,25300000.0
+1194.0,2,1,40,2.2,Colombo 05,house,2,64200000.0
+1815.0,3,2,12,6.1,Colombo 03,annex,0,73600000.0
+973.0,2,2,9,10.8,Kelaniya,house,2,28700000.0
+688.0,2,1,44,5.7,Kelaniya,apartment,0,19400000.0
+1195.0,2,2,28,12.0,Battaramulla,apartment,0,43500000.0
+980.0,2,2,35,1.3,Maharagama,house,0,26400000.0
+2226.0,6,5,29,4.1,Battaramulla,apartment,1,104500000.0
+822.0,1,1,44,4.2,Nugegoda,house,1,26100000.0
+771.0,2,2,38,2.0,Colombo 05,apartment,0,43000000.0
+937.0,1,1,21,3.7,Battaramulla,house,0,31100000.0
+775.0,1,1,17,3.1,Nugegoda,house,2,39200000.0
+1248.0,3,2,26,6.8,Dehiwala,house,2,47900000.0
+1003.0,3,3,12,7.0,Colombo 03,apartment,2,75900000.0
+1560.0,3,3,2,11.1,Nugegoda,annex,0,46500000.0
+2695.0,5,5,4,9.7,Dehiwala,house,1,84700000.0
+991.0,2,1,40,6.0,Nugegoda,house,1,30800000.0
+685.0,1,1,35,31.7,Dehiwala,apartment,2,13400000.0
+927.0,3,3,7,10.6,Colombo 03,house,0,41400000.0
+841.0,1,1,41,27.8,Kottawa,house,0,11000000.0
+1393.0,3,3,11,1.1,Kelaniya,house,1,41300000.0
+1335.0,3,2,17,0.6,Kottawa,house,0,46000000.0
+1339.0,3,3,19,8.1,Battaramulla,house,2,49400000.0
+1058.0,2,2,13,8.3,Nugegoda,house,0,45700000.0
+981.0,2,2,0,4.2,Nugegoda,house,0,39500000.0
+1528.0,3,2,11,4.1,Nugegoda,house,2,80700000.0
+1616.0,4,4,27,6.6,Maharagama,apartment,1,50900000.0
+2088.0,5,4,40,1.9,Kottawa,apartment,1,53500000.0
+1601.0,4,3,19,15.6,Kelaniya,house,0,42500000.0
+1184.0,2,1,17,8.3,Maharagama,house,1,40200000.0
+805.0,3,2,44,11.5,Dehiwala,house,1,21900000.0
+1558.0,4,3,32,3.2,Battaramulla,house,0,49800000.0
+1103.0,3,3,39,3.5,Dehiwala,apartment,0,36600000.0
+1213.0,2,2,27,8.4,Colombo 03,apartment,0,73400000.0
+1105.0,3,2,20,7.0,Battaramulla,annex,2,30200000.0
+521.0,1,1,22,12.8,Maharagama,apartment,0,12800000.0
+1500.0,4,4,4,6.1,Dehiwala,house,0,59600000.0
+866.0,2,1,12,9.7,Colombo 05,apartment,2,56000000.0
+1229.0,2,2,17,5.3,Nugegoda,house,0,60500000.0
+1279.0,2,2,32,19.9,Maharagama,annex,1,16400000.0
+954.0,2,1,31,2.9,Colombo 05,apartment,2,53400000.0
+1509.0,3,3,19,0.8,Dehiwala,house,2,77600000.0
+2205.0,4,3,30,2.5,Kelaniya,apartment,1,61200000.0
+1014.0,3,3,6,10.3,Maharagama,apartment,1,32400000.0
+966.0,2,2,6,15.9,Dehiwala,apartment,0,33800000.0
+1088.0,2,1,20,3.8,Maharagama,house,0,39800000.0
+1333.0,1,1,8,12.7,Nugegoda,apartment,0,42500000.0
+877.0,1,1,40,6.6,Kelaniya,apartment,0,21700000.0
+915.0,4,4,10,9.3,Battaramulla,house,2,34100000.0
+1075.0,2,1,22,4.9,Colombo 05,apartment,2,75900000.0
+859.0,1,1,29,1.9,Battaramulla,apartment,2,44200000.0
+879.0,2,2,37,14.1,Battaramulla,house,1,25600000.0
+1317.0,2,1,1,10.6,Kottawa,apartment,0,36100000.0
+850.0,1,1,19,11.3,Kelaniya,house,2,23200000.0
+1208.0,3,2,3,10.2,Maharagama,apartment,1,38500000.0
+774.0,2,1,1,7.5,Maharagama,apartment,2,29200000.0
+1153.0,2,1,13,4.9,Colombo 03,annex,2,53800000.0
+830.0,2,1,21,16.0,Nugegoda,house,2,26300000.0
+1061.0,2,2,12,4.7,Battaramulla,house,2,56200000.0
+1780.0,4,3,1,3.0,Maharagama,apartment,1,68100000.0
+838.0,2,2,13,6.1,Maharagama,house,2,30900000.0
+797.0,2,2,9,3.0,Colombo 03,house,0,57300000.0
+1201.0,2,1,10,10.7,Maharagama,apartment,2,39900000.0
+982.0,2,2,8,10.8,Colombo 03,house,1,64400000.0
+3033.0,6,5,35,8.4,Nugegoda,apartment,1,112100000.0
+639.0,2,1,10,10.7,Dehiwala,house,1,24200000.0
+1097.0,1,1,33,16.7,Maharagama,apartment,2,31500000.0
+2709.0,6,5,10,9.2,Battaramulla,apartment,1,115400000.0
+1218.0,3,2,32,10.1,Battaramulla,house,0,37900000.0
+1215.0,3,3,38,5.8,Dehiwala,apartment,1,47700000.0
+639.0,3,2,13,5.1,Kelaniya,apartment,1,21000000.0
+969.0,2,2,17,3.7,Battaramulla,house,1,48700000.0
+1128.0,3,3,9,4.8,Kottawa,apartment,0,44600000.0
+526.0,2,2,35,7.1,Kelaniya,apartment,0,16400000.0
+1517.0,3,2,0,5.7,Nugegoda,house,1,61600000.0
+764.0,3,2,2,3.8,Kelaniya,annex,1,19300000.0
+1695.0,4,4,16,6.3,Kelaniya,apartment,1,43000000.0
+563.0,1,1,4,6.2,Kottawa,apartment,1,18800000.0
+1355.0,4,3,33,12.0,Maharagama,house,2,33700000.0
+1520.0,3,2,7,13.5,Nugegoda,apartment,1,63200000.0
+743.0,1,1,41,16.5,Colombo 05,house,0,24800000.0
+1463.0,4,4,13,1.6,Dehiwala,house,2,63900000.0
+1027.0,2,1,9,8.2,Kottawa,apartment,1,31000000.0
+742.0,2,1,1,0.8,Colombo 05,apartment,2,66100000.0
+754.0,2,1,4,6.3,Colombo 03,house,0,65500000.0
+1050.0,2,2,1,15.6,Kottawa,house,2,29900000.0
+1153.0,2,1,0,12.1,Dehiwala,apartment,2,53700000.0
+1390.0,4,3,29,16.5,Kelaniya,house,2,32600000.0
+1049.0,2,1,40,1.2,Maharagama,house,0,30300000.0
+1393.0,3,3,44,9.9,Battaramulla,apartment,2,49500000.0
+1182.0,2,1,40,1.5,Kottawa,house,2,34200000.0
+1104.0,3,2,26,5.5,Dehiwala,annex,1,23400000.0
+698.0,1,1,43,19.2,Maharagama,apartment,0,14800000.0
+775.0,1,1,26,10.7,Colombo 05,annex,0,23100000.0
+1136.0,3,2,5,12.5,Colombo 05,house,2,56900000.0
+1348.0,2,1,2,8.4,Maharagama,apartment,2,44900000.0
+1689.0,4,3,26,2.7,Dehiwala,house,1,68500000.0
+1344.0,3,3,31,10.5,Nugegoda,house,0,38900000.0
+1417.0,3,2,44,15.0,Nugegoda,apartment,2,44000000.0
+1547.0,4,3,32,4.6,Colombo 05,house,1,78600000.0
+1022.0,2,1,19,16.5,Battaramulla,apartment,0,32000000.0
+1540.0,4,3,18,0.7,Maharagama,annex,2,46400000.0
+1406.0,3,2,8,2.6,Battaramulla,apartment,0,70500000.0
+1437.0,4,3,35,2.6,Battaramulla,house,0,59400000.0
+1191.0,2,1,20,4.9,Kottawa,apartment,0,30300000.0
+1314.0,3,2,23,12.4,Colombo 03,apartment,1,73500000.0
+1176.0,4,3,28,0.5,Colombo 05,apartment,1,66200000.0
+644.0,1,1,1,12.6,Dehiwala,apartment,0,24900000.0
+1822.0,4,3,38,11.3,Colombo 05,house,2,80000000.0
+1567.0,3,2,0,2.1,Colombo 03,apartment,0,135500000.0
+1184.0,4,3,30,3.0,Colombo 05,apartment,2,87800000.0
+1442.0,4,4,3,2.3,Dehiwala,house,0,71900000.0
+917.0,3,3,34,1.3,Maharagama,apartment,1,27000000.0
+863.0,2,2,5,3.5,Kottawa,house,2,30700000.0
+957.0,2,1,40,1.2,Colombo 03,apartment,1,59200000.0
+1038.0,2,1,35,7.2,Dehiwala,house,0,36300000.0
+1115.0,2,1,6,3.4,Colombo 05,apartment,2,64400000.0
+690.0,2,1,42,4.1,Colombo 05,house,2,33100000.0
+555.0,1,1,13,1.3,Battaramulla,apartment,2,32200000.0
+705.0,2,2,3,6.3,Battaramulla,house,1,28800000.0
+827.0,1,1,12,7.7,Battaramulla,house,0,38900000.0
+1705.0,4,4,30,1.7,Nugegoda,annex,0,60100000.0
+561.0,1,1,22,6.2,Nugegoda,house,2,22500000.0
+1391.0,3,2,26,7.0,Colombo 05,house,1,75700000.0
+763.0,3,2,39,48.7,Battaramulla,house,1,10500000.0
+957.0,3,3,4,7.1,Colombo 05,house,0,48800000.0
+1177.0,2,2,38,15.8,Colombo 05,apartment,2,45300000.0
+1120.0,2,2,17,13.5,Colombo 05,house,2,54300000.0
+1385.0,3,3,32,11.4,Dehiwala,house,0,48500000.0
+415.0,1,1,26,4.2,Kottawa,apartment,2,14200000.0
+2234.0,5,5,3,12.7,Maharagama,house,0,53200000.0
+1509.0,3,3,4,3.1,Kelaniya,annex,0,39300000.0
+863.0,2,2,4,2.7,Battaramulla,house,2,51300000.0
+1414.0,3,3,8,11.8,Kottawa,apartment,0,26300000.0
+1723.0,3,2,19,15.0,Dehiwala,house,0,55500000.0
+3394.0,6,5,16,4.7,Kelaniya,apartment,2,116300000.0
+1499.0,4,3,7,4.8,Colombo 03,house,0,119000000.0
+1034.0,3,2,0,6.8,Kelaniya,house,2,37900000.0
+1014.0,3,2,12,12.8,Colombo 03,apartment,1,66800000.0
+733.0,2,2,29,9.3,Dehiwala,apartment,1,27100000.0
+1650.0,5,4,10,18.9,Colombo 03,house,1,84000000.0
+1312.0,3,3,12,10.0,Dehiwala,apartment,2,45300000.0
+1358.0,2,1,18,0.4,Dehiwala,annex,1,34800000.0
+1242.0,2,1,3,4.4,Nugegoda,house,2,64000000.0
+452.0,1,1,7,4.9,Nugegoda,house,1,20400000.0
+782.0,1,1,4,6.4,Colombo 03,house,0,56200000.0
+412.0,1,1,39,3.6,Colombo 03,apartment,1,25000000.0
+1281.0,4,4,10,3.7,Battaramulla,apartment,1,60500000.0
+861.0,3,2,21,9.8,Colombo 05,house,0,37400000.0
+1066.0,3,3,16,11.3,Battaramulla,apartment,0,38100000.0
+1015.0,2,2,20,5.5,Nugegoda,apartment,2,52900000.0
+2115.0,4,4,27,14.5,Battaramulla,house,2,76200000.0
+906.0,2,1,15,4.8,Kelaniya,apartment,2,33100000.0
+941.0,3,2,39,5.8,Maharagama,house,0,29500000.0
+778.0,2,1,5,3.7,Kottawa,house,1,21900000.0
+763.0,2,1,42,3.6,Battaramulla,apartment,2,27900000.0
+964.0,3,3,24,2.4,Nugegoda,house,2,41200000.0
+925.0,2,1,31,2.6,Colombo 05,apartment,1,57000000.0
+1207.0,2,2,14,1.3,Colombo 05,house,2,71500000.0
+616.0,3,3,26,6.9,Kottawa,house,1,13400000.0
+721.0,2,1,14,7.4,Maharagama,apartment,2,23600000.0
+1209.0,2,2,1,9.2,Maharagama,apartment,0,46200000.0
+699.0,1,1,16,4.5,Maharagama,house,0,24200000.0
+1053.0,3,2,0,6.8,Dehiwala,apartment,0,55900000.0
+1187.0,2,1,30,7.0,Nugegoda,house,0,49000000.0
+1017.0,2,2,6,5.0,Maharagama,house,2,38600000.0
+987.0,1,1,32,3.0,Colombo 03,apartment,0,51800000.0
+1155.0,3,2,4,3.8,Maharagama,house,2,45600000.0
+803.0,2,1,11,20.0,Colombo 03,apartment,0,40300000.0
+2113.0,6,5,20,11.9,Kelaniya,house,2,55100000.0
+850.0,1,1,27,4.6,Maharagama,house,1,24400000.0
+1535.0,3,2,20,2.9,Maharagama,apartment,0,47800000.0
+1418.0,3,3,30,23.2,Colombo 05,house,0,45100000.0
+533.0,1,1,44,9.7,Kelaniya,annex,0,6400000.0
+721.0,1,1,17,3.1,Kelaniya,house,1,25000000.0
+1242.0,3,3,41,18.6,Kottawa,apartment,0,18400000.0
+2346.0,6,5,21,6.7,Maharagama,house,1,56700000.0
+1438.0,4,4,6,9.0,Maharagama,house,1,48300000.0
+1740.0,3,3,17,12.2,Dehiwala,house,0,53300000.0
+1004.0,2,2,41,6.7,Colombo 05,apartment,2,40600000.0
+1921.0,4,4,19,1.4,Colombo 05,house,2,109500000.0
+1671.0,3,2,37,2.3,Colombo 03,house,0,106200000.0
+352.0,2,2,14,3.5,Nugegoda,house,1,15900000.0
+934.0,3,3,32,10.0,Kelaniya,house,1,20800000.0
+872.0,2,2,23,14.9,Battaramulla,house,1,28200000.0
+750.0,2,2,21,8.0,Colombo 05,house,2,38000000.0
+1182.0,2,1,26,11.7,Nugegoda,apartment,2,38800000.0
+1899.0,4,4,42,3.5,Maharagama,house,0,43000000.0
+1031.0,2,2,35,4.7,Kelaniya,house,2,27300000.0
+856.0,2,2,8,3.3,Colombo 05,annex,0,38100000.0
+1205.0,3,3,29,7.9,Colombo 05,apartment,0,58000000.0
+1259.0,2,1,2,15.0,Dehiwala,house,0,42900000.0
+1232.0,3,3,33,10.4,Colombo 05,apartment,2,69400000.0
+696.0,2,2,34,3.4,Colombo 03,apartment,2,41100000.0
+1711.0,4,3,8,3.6,Colombo 03,house,1,134700000.0
+629.0,2,1,21,7.0,Nugegoda,annex,0,13500000.0
+744.0,1,1,14,5.3,Colombo 03,apartment,0,68000000.0
+1438.0,3,3,21,1.6,Kottawa,house,2,41100000.0
+1719.0,4,3,20,3.5,Kottawa,apartment,0,58400000.0
+925.0,1,1,17,11.4,Kelaniya,apartment,2,26800000.0
+883.0,1,1,1,2.2,Colombo 03,house,2,63600000.0
+881.0,1,1,44,5.3,Battaramulla,house,0,23300000.0
+739.0,1,1,14,12.2,Kelaniya,apartment,2,21900000.0
+891.0,1,1,18,5.6,Kottawa,apartment,2,27900000.0
+792.0,1,1,11,2.0,Colombo 05,house,0,48800000.0
+792.0,1,1,10,6.6,Nugegoda,house,0,29500000.0
+975.0,2,1,28,1.2,Kelaniya,annex,0,19700000.0
+1134.0,2,2,19,1.4,Maharagama,apartment,2,48800000.0
+1423.0,3,3,15,11.6,Kelaniya,house,2,41700000.0
+1071.0,3,2,26,9.0,Kottawa,house,1,25200000.0
+1089.0,3,3,18,3.1,Colombo 03,house,2,61900000.0
+994.0,1,1,2,8.2,Colombo 05,apartment,2,62700000.0
+799.0,2,2,40,10.1,Kelaniya,house,2,16900000.0
+1047.0,2,1,16,3.8,Kottawa,house,0,29700000.0
+1309.0,3,3,31,16.2,Maharagama,house,1,30000000.0
+1291.0,3,2,15,7.2,Maharagama,annex,0,29600000.0
+863.0,2,1,1,1.2,Maharagama,house,2,32900000.0
+1048.0,4,3,26,6.4,Nugegoda,house,1,36200000.0
+1444.0,3,3,16,3.8,Battaramulla,house,0,70200000.0
+1226.0,3,3,27,7.0,Kottawa,house,0,25500000.0
+854.0,2,1,22,10.7,Maharagama,house,0,22300000.0
+696.0,2,1,18,2.1,Battaramulla,annex,2,23400000.0
+456.0,1,1,32,8.0,Colombo 03,house,0,18700000.0
+1740.0,3,3,35,17.7,Kottawa,house,0,29800000.0
+2449.0,6,5,28,5.9,Colombo 05,annex,2,89300000.0
+1420.0,4,3,31,2.8,Colombo 03,house,1,90200000.0
+812.0,1,1,16,8.9,Battaramulla,house,2,29800000.0
+982.0,2,2,42,1.1,Kelaniya,house,2,23900000.0
+878.0,2,2,36,2.3,Nugegoda,apartment,2,33100000.0
+980.0,2,2,31,2.9,Colombo 05,house,2,61700000.0
+1224.0,3,3,39,4.5,Dehiwala,house,1,43100000.0
+1286.0,3,3,40,6.5,Nugegoda,apartment,1,44000000.0
+785.0,2,1,31,13.1,Kelaniya,house,2,15400000.0
+1228.0,4,3,14,8.8,Battaramulla,house,1,42100000.0
+429.0,1,1,2,10.4,Battaramulla,apartment,1,19600000.0
+1820.0,4,4,41,11.8,Colombo 03,house,0,80500000.0
+678.0,1,1,38,4.0,Colombo 03,apartment,0,34100000.0
+1120.0,2,1,32,11.4,Maharagama,house,2,25400000.0
+1308.0,4,3,8,3.2,Maharagama,house,2,44800000.0
+1182.0,3,3,14,4.6,Dehiwala,annex,1,37400000.0
+1313.0,3,2,35,6.4,Nugegoda,apartment,0,44000000.0
+1732.0,4,3,26,6.0,Battaramulla,apartment,0,71600000.0
+885.0,1,1,8,12.3,Maharagama,apartment,1,31600000.0
+1187.0,4,3,42,18.9,Dehiwala,house,0,29800000.0
+878.0,2,2,36,6.8,Colombo 05,house,0,41900000.0
+1632.0,3,2,33,25.2,Kelaniya,apartment,1,33700000.0
+1040.0,2,2,9,7.9,Battaramulla,house,2,46800000.0
+1048.0,2,1,29,8.2,Maharagama,house,2,27600000.0
+1014.0,3,3,28,9.2,Kottawa,house,1,28400000.0
+1234.0,2,2,37,10.7,Kottawa,house,0,26100000.0
+1061.0,2,1,30,14.0,Kelaniya,apartment,0,21900000.0
+1060.0,3,2,11,6.0,Dehiwala,house,0,43700000.0
+956.0,2,2,30,7.8,Dehiwala,apartment,2,29300000.0
+999.0,2,2,44,2.7,Colombo 03,apartment,0,61200000.0
+1132.0,3,3,39,6.4,Maharagama,house,1,23500000.0
+1560.0,2,2,0,2.5,Maharagama,apartment,0,58200000.0
+1238.0,3,2,5,3.8,Maharagama,apartment,2,48000000.0
+925.0,2,2,42,12.2,Colombo 05,apartment,2,35300000.0
+953.0,3,3,30,14.8,Nugegoda,apartment,2,32100000.0
+1910.0,6,5,22,3.0,Kottawa,apartment,2,55600000.0
+641.0,2,1,30,2.1,Kelaniya,apartment,2,21100000.0
+683.0,1,1,43,13.2,Dehiwala,house,1,21000000.0
+840.0,1,1,44,11.5,Dehiwala,house,2,21400000.0
+1369.0,3,2,5,5.2,Colombo 05,house,2,91500000.0
+802.0,2,1,2,2.1,Colombo 03,house,2,84200000.0
+794.0,2,1,40,21.1,Colombo 05,apartment,0,26400000.0
+1531.0,3,2,4,13.0,Battaramulla,house,1,48400000.0
+658.0,1,1,28,22.9,Dehiwala,house,0,15500000.0
+1396.0,3,2,16,14.0,Kottawa,house,2,31200000.0
+1689.0,3,2,42,16.7,Colombo 03,house,0,78100000.0
+1415.0,3,3,7,7.4,Dehiwala,house,2,50900000.0
+1182.0,3,2,0,8.2,Maharagama,apartment,0,41000000.0
+1406.0,2,1,16,11.6,Colombo 03,annex,1,53200000.0
+2745.0,6,5,27,9.8,Battaramulla,apartment,0,101500000.0
+1111.0,3,3,36,3.1,Colombo 03,house,1,61800000.0
+1112.0,3,3,32,2.0,Kottawa,apartment,0,31400000.0
+2312.0,6,5,39,15.9,Battaramulla,house,0,68200000.0
+898.0,1,1,31,4.6,Kelaniya,house,0,23100000.0
+1004.0,2,1,4,10.9,Kottawa,house,0,27000000.0
+2083.0,4,4,42,10.6,Dehiwala,house,2,70300000.0
+1534.0,3,2,32,14.2,Battaramulla,house,2,47000000.0
+708.0,1,1,8,5.5,Nugegoda,apartment,0,26300000.0
+1143.0,2,1,33,10.0,Dehiwala,apartment,0,36000000.0
+1416.0,3,2,23,15.9,Colombo 03,house,1,58500000.0
+1069.0,2,1,2,6.2,Dehiwala,house,0,49400000.0
+1053.0,3,3,30,2.0,Colombo 05,house,2,59400000.0
+693.0,2,2,44,5.9,Colombo 05,house,2,34200000.0
+1377.0,3,2,19,4.8,Kelaniya,house,0,41300000.0
+2285.0,6,5,27,2.8,Battaramulla,house,1,111200000.0
+1264.0,2,2,13,3.3,Kelaniya,house,2,46200000.0
+1537.0,3,3,26,8.5,Maharagama,house,2,39500000.0
+808.0,3,2,21,15.5,Kelaniya,apartment,2,18300000.0
+756.0,2,2,1,16.1,Dehiwala,apartment,0,26400000.0
+833.0,3,3,26,6.3,Kottawa,house,1,25200000.0
+1219.0,4,4,26,1.8,Kottawa,house,1,28900000.0
+1144.0,4,3,37,7.0,Battaramulla,apartment,2,46400000.0
+623.0,1,1,7,7.4,Kelaniya,house,0,19200000.0
+971.0,2,1,14,3.4,Dehiwala,house,1,39200000.0
+1115.0,3,3,39,9.5,Battaramulla,apartment,0,47600000.0
+1238.0,2,1,20,13.2,Colombo 05,house,1,50000000.0
+1124.0,2,2,34,11.2,Dehiwala,annex,1,22600000.0
+1494.0,5,4,8,3.4,Kottawa,annex,2,35600000.0
+680.0,1,1,34,6.4,Nugegoda,house,2,24000000.0
+2085.0,5,4,27,4.7,Nugegoda,house,0,83100000.0
+542.0,1,1,9,5.3,Battaramulla,annex,2,20900000.0
+1604.0,4,4,25,20.2,Colombo 03,annex,2,47300000.0
+1760.0,3,2,37,1.8,Battaramulla,house,1,52900000.0
+780.0,2,1,26,1.0,Nugegoda,apartment,0,41700000.0
+2150.0,4,4,18,7.0,Colombo 03,house,1,156200000.0
+1045.0,2,2,6,9.2,Colombo 03,house,0,51000000.0
+1034.0,2,1,22,2.5,Colombo 03,house,2,71700000.0
+1506.0,4,4,25,3.9,Nugegoda,apartment,1,67100000.0

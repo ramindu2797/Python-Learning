@@ -6,10 +6,10 @@ Goal: a working environment and the habits you'll use every day — running code
 
 | # | Lesson | Practice | Sessions |
 |---|---|---|---|
-| 0.01 | [Notebooks, scripts and the terminal](lessons/0.01_notebooks_scripts_terminal.md) | [practice/0.01_first_steps.ipynb](practice/0.01_first_steps.ipynb) | 1 |
-| 0.02 | [Reading error messages](lessons/0.02_reading_errors.md) | [practice/0.02_reading_errors.ipynb](practice/0.02_reading_errors.ipynb) | 1 |
-| 0.03 | [The debugger](lessons/0.03_debugger.md) | [practice/0.03_debugger.ipynb](practice/0.03_debugger.ipynb) | 1 |
-| 0.04 | [Git as a daily habit](lessons/0.04_git_daily.md) | — | ½ |
+| 0.01 | [Notebooks, scripts and the terminal](0.01_notebooks_scripts_terminal/0.01_notebooks_scripts_terminal_lesson.ipynb) | [practice](0.01_notebooks_scripts_terminal/0.01_notebooks_scripts_terminal_practice.ipynb) | 1 |
+| 0.02 | [Reading error messages](0.02_reading_errors/0.02_reading_errors_lesson.ipynb) | [practice](0.02_reading_errors/0.02_reading_errors_practice.ipynb) | 1 |
+| 0.03 | [The debugger](0.03_debugger/0.03_debugger_lesson.ipynb) | [practice](0.03_debugger/0.03_debugger_practice.ipynb) | 1 |
+| 0.04 | [Git as a daily habit](0.04_git_daily/0.04_git_daily_lesson.ipynb) | — | ½ |
 | ✔ | [Checkpoint 0](checkpoint/checkpoint0.md) | | ½ |
 
 Before starting: finish [`SETUP.md`](../SETUP.md) and read the main [`README.md`](../README.md), especially the 5-step routine and the hint ladder.

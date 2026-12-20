@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Mahesh Dissanayake",
+    "email": "mahesh.dissanayake1@example.com",
+    "city": "Kurunegala",
+    "segment": "sme"
+  },
+  {
+    "id": 2,
+    "name": "Kasun Dissanayake",
+    "email": "kasun.dissanayake2@example.com",
+    "city": "Jaffna",
+    "segment": "retail"
+  },
+  {
+    "id": 3,
+    "name": "Dilani Silva",
+    "email": "dilani.silva3@example.com",
+    "city": "Negombo",
+    "segment": "sme"
+  },
+  {
+    "id": 4,
+    "name": "Sanduni Jayasinghe",
+    "email": "sanduni.jayasinghe4@example.com",
+    "city": "Colombo",
+    "segment": "sme"
+  },
+  {
+    "id": 5,
+    "name": "Sahan Jayasinghe",
+    "email": "sahan.jayasinghe5@example.com",
+    "city": "Negombo",
+    "segment": "sme"
+  },
+  {
+    "id": 6,
+    "name": "Tharushi Wickramasinghe",
+    "email": "tharushi.wickramasinghe6@example.com",
+    "city": "Kurunegala",
+    "segment": "premium"
+  },
+  {
+    "id": 7,
+    "name": "Pradeep Perera",
+    "email": "pradeep.perera7@example.com",
+    "city": "Galle",
+    "segment": "premium"
+  },
+  {
+    "id": 8,
+    "name": "Tharushi Jayasinghe",
+    "email": "tharushi.jayasinghe8@example.com",
+    "city": "Colombo",
+    "segment": "premium"
+  },
+  {
+    "id": 9,
+    "name": "Kasun Gunawardena",
+    "email": "kasun.gunawardena9@example.com",
+    "city": "Galle",
+    "segment": "retail"
+  },
+  {
+    "id": 10,
+    "name": "Sahan Wickramasinghe",
+    "email": "sahan.wickramasinghe10@example.com",
+    "city": "Jaffna",
+    "segment": "retail"
+  },
+  {
+    "id": 11,
+    "name": "Hasini Wickramasinghe",
+    "email": "hasini.wickramasinghe11@example.com",
+    "city": "Galle",
+    "segment": "premium"
+  },
+  {
+    "id": 12,
+    "name": "Ayesha Jayasinghe",
+    "email": "ayesha.jayasinghe12@example.com",
+    "city": "Kandy",
+    "segment": "sme"
+  },
+  {
+    "id": 13,
+    "name": "Dilani Gunawardena",
+    "email": "dilani.gunawardena13@example.com",
+    "city": "Jaffna",
+    "segment": "premium"
+  },
+  {
+    "id": 14,
+    "name": "Tharushi Dissanayake",
+    "email": "tharushi.dissanayake14@example.com",
+    "city": "Jaffna",
+    "segment": "premium"
+  },
+  {
+    "id": 15,
+    "name": "Sanduni Gunawardena",
+    "email": "sanduni.gunawardena15@example.com",
+    "city": "Matara",
+    "segment": "premium"
+  },
+  {
+    "id": 16,
+    "name": "Nadeesha Jayasinghe",
+    "email": "nadeesha.jayasinghe16@example.com",
+    "city": "Matara",
+    "segment": "retail"
+  },
+  {
+    "id": 17,
+    "name": "Hasini Fernando",
+    "email": "hasini.fernando17@example.com",
+    "city": "Kurunegala",
+    "segment": "sme"
+  },
+  {
+    "id": 18,
+    "name": "Chamari Bandara",
+    "email": "chamari.bandara18@example.com",
+    "city": "Colombo",
+    "segment": "premium"
+  },
+  {
+    "id": 19,
+    "name": "Kasun Perera",
+    "email": "kasun.perera19@example.com",
+    "city": "Matara",
+    "segment": "premium"
+  },
+  {
+    "id": 20,
+    "name": "Sanduni Jayasinghe",
+    "email": "sanduni.jayasinghe20@example.com",
+    "city": "Kurunegala",
+    "segment": "premium"
+  },
+  {
+    "id": 21,
+    "name": "Dilani Silva",
+    "email": "dilani.silva21@example.com",
+    "city": "Galle",
+    "segment": "premium"
+  },
+  {
+    "id": 22,
+    "name": "Ishara Fernando",
+    "email": "ishara.fernando22@example.com",
+    "city": "Jaffna",
+    "segment": "retail"
+  },
+  {
+    "id": 23,
+    "name": "Janith Gunawardena",
+    "email": "janith.gunawardena23@example.com",
+    "city": "Colombo",
+    "segment": "premium"
+  },
+  {
+    "id": 24,
+    "name": "Ishara Perera",
+    "email": "ishara.perera24@example.com",
+    "city": "Negombo",
+    "segment": "retail"
+  },
+  {
+    "id": 25,
+    "name": "Chamari Dissanayake",
+    "email": "chamari.dissanayake25@example.com",
+    "city": "Negombo",
+    "segment": "premium"
+  },
+  {
+    "id": 26,
+    "name": "Nimal Gunawardena",
+    "email": "nimal.gunawardena26@example.com",
+    "city": "Jaffna",
+    "segment": "sme"
+  },
+  {
+    "id": 27,
+    "name": "Janith Perera",
+    "email": "janith.perera27@example.com",
+    "city": "Negombo",
+    "segment": "sme"
+  },
+  {
+    "id": 28,
+    "name": "Mahesh Perera",
+    "email": "mahesh.perera28@example.com",
+    "city": "Jaffna",
+    "segment": "retail"
+  },
+  {
+    "id": 29,
+    "name": "Pradeep Fernando",
+    "email": "pradeep.fernando29@example.com",
+    "city": "Colombo",
+    "segment": "sme"
+  },
+  {
+    "id": 30,
+    "name": "Tharushi Fernando",
+    "email": "tharushi.fernando30@example.com",
+    "city": "Kurunegala",
+    "segment": "retail"
+  }
+]
