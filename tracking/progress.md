@@ -2,6 +2,8 @@
 
 Tick a module when its practice notebook passes **Restart → Run All** with your own code. Add the date so you can see your pace against the roadmap in the main README.
 
+`python tools/progress.py` does this for you: it runs your practice notebooks fresh and ticks (with today's date) every module whose checked problems all pass. Modules without automatic checks (0.04, 5.04, Checkpoint 0, the capstone) stay manual.
+
 ## Phase 0 — Setup and method
 
 - [ ] 0.01 Notebooks, scripts and the terminal — date: 

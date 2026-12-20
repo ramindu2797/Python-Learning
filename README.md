@@ -16,7 +16,7 @@ So every module in this pack ends with problems you solve in an empty cell, with
 
 | Minutes | What you do |
 |---|---|
-| 0–3 | **Warm-up recall.** Re-solve one problem from an earlier session from memory (pick from `tracking/redo.md`). |
+| 0–3 | **Warm-up recall.** Re-solve one problem from an earlier session from memory — pick from `tracking/redo.md`, or generate a mixed sheet with `python tools/make_review.py`. |
 | 3–10 | **Learn.** Open the module's `_lesson.ipynb` notebook. *Type* (never paste) the examples into a new cell below them rather than just running the given cells. Predict the output before running; change one thing and predict again. |
 | 10–20 | **Solve.** Open the `_practice.ipynb` notebook in the same module folder and work the next problems using the routine below. |
 
@@ -106,6 +106,7 @@ python-zero-to-fluent/
 ├── .vscode/settings.json    ← turns off AI inline suggestions for this folder
 ├── requirements/            ← extra packages per phase (ML, DL, agents)
 ├── tracking/                ← progress.md, redo.md, patterns.md
+├── tools/                   ← progress.py, make_review.py, run_checks.py (see below)
 ├── templates/               ← blank 5-step problem notebook
 ├── data/                    ← synthetic datasets used across phases (see data/README.md)
 └── phaseNN_name/
@@ -121,6 +122,14 @@ python-zero-to-fluent/
 **Using a practice notebook:** run the first cell (it defines `check()`), then for each problem write your code in the stub cell and run the check cell under it. `✅ all passed` means you're done; `✗` lines show the input, what you returned and what was expected.
 
 **Tip:** open the lesson and practice notebooks side by side (right-click the practice notebook's tab → *Split Right*).
+
+**Tools** (run from the course folder in a terminal with `pyfluent` active):
+
+| Command | What it does |
+|---|---|
+| `python tools/progress.py` | Runs your practice notebooks fresh (like Restart → Run All, without changing them) and ticks every module whose checked problems all pass in `tracking/progress.md`. `--dry-run` only reports. |
+| `python tools/make_review.py` | Writes `review/review_<date>.ipynb`: 6 problems from modules you've finished and your redo list, mixed together, with blank stubs and their checks. `--phase 1` works before anything is ticked. |
+| `python tools/run_checks.py --kind solutions --phase 8` | Checks that a phase's reference solutions pass their own checks — run it once when you install a new phase's packages. |
 
 ## 8. Progress signals
 
